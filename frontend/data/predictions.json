@@ -1,1 +1,1127 @@
-[]
+[
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Chelsea",
+    "away_team": "Crystal Palace",
+    "home_odds": 1.55,
+    "draw_odds": 4.33,
+    "away_odds": 5.07,
+    "home_xg": 2.0,
+    "away_xg": 0.91,
+    "home_win_prob": 0.6257,
+    "draw_prob": 0.2099,
+    "away_win_prob": 0.1644,
+    "over_25_prob": 0.5543,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-25",
+          "home": "Crystal Palace",
+          "away": "Chelsea",
+          "score": "1–3"
+        },
+        {
+          "date": "2025-08-17",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "score": "0–0"
+        },
+        {
+          "date": "2025-01-04",
+          "home": "Crystal Palace",
+          "away": "Chelsea",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-09-01",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-02-12",
+          "home": "Crystal Palace",
+          "away": "Chelsea",
+          "score": "1–3"
+        },
+        {
+          "date": "2023-12-27",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "score": "2–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Tottenham",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Man United",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Man City",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "1–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Brentford",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Man City",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Liverpool",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Man United",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Hull",
+    "away_team": "Nott'm Forest",
+    "home_odds": 3.8,
+    "draw_odds": 3.48,
+    "away_odds": 1.93,
+    "home_xg": 1.42,
+    "away_xg": 1.35,
+    "home_win_prob": 0.3886,
+    "draw_prob": 0.2545,
+    "away_win_prob": 0.3569,
+    "over_25_prob": 0.5228,
+    "value_home": 0.1255,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Norwich",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Birmingham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Coventry",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Sheffield Weds",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Derby",
+          "score": "4–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Man United",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "0–5"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Man City",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "home_odds": 1.3,
+    "draw_odds": 5.51,
+    "away_odds": 9.25,
+    "home_xg": 1.72,
+    "away_xg": 1.25,
+    "home_win_prob": 0.4835,
+    "draw_prob": 0.2377,
+    "away_win_prob": 0.2788,
+    "over_25_prob": 0.5691,
+    "value_home": 0,
+    "value_draw": 0.0562,
+    "value_away": 0.1707,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-11",
+          "home": "Sunderland",
+          "away": "Liverpool",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-12-03",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "score": "1–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Brentford",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Fulham",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "5–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Everton",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "4–3"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Man City",
+    "away_team": "Leeds",
+    "home_odds": 1.63,
+    "draw_odds": 4.14,
+    "away_odds": 4.75,
+    "home_xg": 1.59,
+    "away_xg": 1.38,
+    "home_win_prob": 0.4243,
+    "draw_prob": 0.2434,
+    "away_win_prob": 0.3323,
+    "over_25_prob": 0.5693,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1217,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-28",
+          "home": "Leeds",
+          "away": "Man City",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-11-29",
+          "home": "Man City",
+          "away": "Leeds",
+          "score": "3–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Aston Villa",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "2–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "West Ham",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Man United",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Aston Villa",
+    "away_team": "Everton",
+    "home_odds": 1.95,
+    "draw_odds": 3.64,
+    "away_odds": 3.59,
+    "home_xg": 1.45,
+    "away_xg": 1.55,
+    "home_win_prob": 0.3566,
+    "draw_prob": 0.2431,
+    "away_win_prob": 0.4003,
+    "over_25_prob": 0.576,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1217,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-18",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-09-13",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "score": "0–0"
+        },
+        {
+          "date": "2025-01-15",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "score": "0–1"
+        },
+        {
+          "date": "2024-09-14",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "score": "3–2"
+        },
+        {
+          "date": "2024-01-14",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "score": "0–0"
+        },
+        {
+          "date": "2023-08-20",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "score": "4–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Liverpool",
+          "score": "4–2"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "4–3"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "1–4"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "1–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Tottenham",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "2–2"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "2–3"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Bournemouth",
+    "away_team": "Brighton",
+    "home_odds": 2.13,
+    "draw_odds": 3.53,
+    "away_odds": 3.14,
+    "home_xg": 1.72,
+    "away_xg": 1.42,
+    "home_win_prob": 0.4466,
+    "draw_prob": 0.2346,
+    "away_win_prob": 0.3188,
+    "over_25_prob": 0.6064,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-19",
+          "home": "Brighton",
+          "away": "Bournemouth",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-09-13",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-02-25",
+          "home": "Brighton",
+          "away": "Bournemouth",
+          "score": "2–1"
+        },
+        {
+          "date": "2024-11-23",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "score": "1–2"
+        },
+        {
+          "date": "2024-04-28",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "score": "3–0"
+        },
+        {
+          "date": "2023-09-24",
+          "home": "Brighton",
+          "away": "Bournemouth",
+          "score": "3–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Man City",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Man United",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "1–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Leeds",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "0–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Brentford",
+    "away_team": "Arsenal",
+    "home_odds": 3.76,
+    "draw_odds": 3.59,
+    "away_odds": 1.91,
+    "home_xg": 1.1,
+    "away_xg": 0.95,
+    "home_win_prob": 0.3874,
+    "draw_prob": 0.3028,
+    "away_win_prob": 0.3098,
+    "over_25_prob": 0.3367,
+    "value_home": 0.1214,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-12",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-12-03",
+          "home": "Arsenal",
+          "away": "Brentford",
+          "score": "2–0"
+        },
+        {
+          "date": "2025-04-12",
+          "home": "Arsenal",
+          "away": "Brentford",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-01-01",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "score": "1–3"
+        },
+        {
+          "date": "2024-03-09",
+          "home": "Arsenal",
+          "away": "Brentford",
+          "score": "2–1"
+        },
+        {
+          "date": "2023-11-25",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "score": "0–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Crystal Palace",
+          "score": "2–2"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Fulham",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Everton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "0–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Crystal Palace",
+          "score": "1–2"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Man City",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–4"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "2–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-02 00:00",
+    "home_team": "Newcastle",
+    "away_team": "Man United",
+    "home_odds": 2.26,
+    "draw_odds": 3.8,
+    "away_odds": 2.77,
+    "home_xg": 1.61,
+    "away_xg": 1.62,
+    "home_win_prob": 0.381,
+    "draw_prob": 0.2337,
+    "away_win_prob": 0.3853,
+    "over_25_prob": 0.6253,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-03-04",
+          "home": "Newcastle",
+          "away": "Man United",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-12-26",
+          "home": "Man United",
+          "away": "Newcastle",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-04-13",
+          "home": "Newcastle",
+          "away": "Man United",
+          "score": "4–1"
+        },
+        {
+          "date": "2024-12-30",
+          "home": "Man United",
+          "away": "Newcastle",
+          "score": "0–2"
+        },
+        {
+          "date": "2024-05-15",
+          "home": "Man United",
+          "away": "Newcastle",
+          "score": "3–2"
+        },
+        {
+          "date": "2023-12-02",
+          "home": "Newcastle",
+          "away": "Man United",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "West Ham",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Man United",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Everton",
+          "score": "2–3"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Brighton",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Everton",
+          "score": "0–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-03 00:00",
+    "home_team": "Tottenham",
+    "away_team": "Fulham",
+    "home_odds": 1.71,
+    "draw_odds": 3.79,
+    "away_odds": 4.5,
+    "home_xg": 1.58,
+    "away_xg": 1.3,
+    "home_win_prob": 0.439,
+    "draw_prob": 0.2464,
+    "away_win_prob": 0.3146,
+    "over_25_prob": 0.5487,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.0924,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-03-01",
+          "home": "Fulham",
+          "away": "Tottenham",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-11-29",
+          "home": "Tottenham",
+          "away": "Fulham",
+          "score": "1–2"
+        },
+        {
+          "date": "2025-03-16",
+          "home": "Fulham",
+          "away": "Tottenham",
+          "score": "2–0"
+        },
+        {
+          "date": "2024-12-01",
+          "home": "Tottenham",
+          "away": "Fulham",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-03-16",
+          "home": "Fulham",
+          "away": "Tottenham",
+          "score": "3–0"
+        },
+        {
+          "date": "2023-10-23",
+          "home": "Tottenham",
+          "away": "Fulham",
+          "score": "2–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Everton",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "1–4"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Wolves",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Liverpool",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "1–3"
+        }
+      ]
+    }
+  },
+  {
+    "league": "SP1",
+    "date": "2026-12-02 00:00",
+    "home_team": "Sociedad",
+    "away_team": "Real Madrid",
+    "home_odds": 5.81,
+    "draw_odds": 5.19,
+    "away_odds": 1.43,
+    "home_xg": 1.41,
+    "away_xg": 1.09,
+    "home_win_prob": 0.4427,
+    "draw_prob": 0.266,
+    "away_win_prob": 0.2912,
+    "over_25_prob": 0.4558,
+    "value_home": 0.2706,
+    "value_draw": 0.0734,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-14",
+          "home": "Real Madrid",
+          "away": "Sociedad",
+          "score": "4–1"
+        },
+        {
+          "date": "2025-09-13",
+          "home": "Sociedad",
+          "away": "Real Madrid",
+          "score": "1–2"
+        },
+        {
+          "date": "2025-05-24",
+          "home": "Real Madrid",
+          "away": "Sociedad",
+          "score": "2–0"
+        },
+        {
+          "date": "2024-09-14",
+          "home": "Sociedad",
+          "away": "Real Madrid",
+          "score": "0–2"
+        },
+        {
+          "date": "2024-04-26",
+          "home": "Sociedad",
+          "away": "Real Madrid",
+          "score": "0–1"
+        },
+        {
+          "date": "2023-09-17",
+          "home": "Real Madrid",
+          "away": "Sociedad",
+          "score": "2–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Valencia",
+          "score": "3–4"
+        },
+        {
+          "opponent": "Betis",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Getafe",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Alaves",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Levante",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Osasuna",
+          "score": "3–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Sevilla",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Barcelona",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Espanol",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Betis",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Mallorca",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Celta",
+          "score": "1–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "SP1",
+    "date": "2026-12-02 00:00",
+    "home_team": "Barcelona",
+    "away_team": "Ath Madrid",
+    "home_odds": 1.38,
+    "draw_odds": 5.43,
+    "away_odds": 6.24,
+    "home_xg": 1.71,
+    "away_xg": 1.32,
+    "home_win_prob": 0.4657,
+    "draw_prob": 0.2373,
+    "away_win_prob": 0.297,
+    "over_25_prob": 0.5825,
+    "value_home": 0,
+    "value_draw": 0.0531,
+    "value_away": 0.1368,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-04-04",
+          "home": "Ath Madrid",
+          "away": "Barcelona",
+          "score": "1–2"
+        },
+        {
+          "date": "2025-12-02",
+          "home": "Barcelona",
+          "away": "Ath Madrid",
+          "score": "3–1"
+        },
+        {
+          "date": "2025-03-16",
+          "home": "Ath Madrid",
+          "away": "Barcelona",
+          "score": "2–4"
+        },
+        {
+          "date": "2024-12-21",
+          "home": "Barcelona",
+          "away": "Ath Madrid",
+          "score": "1–2"
+        },
+        {
+          "date": "2024-03-17",
+          "home": "Ath Madrid",
+          "away": "Barcelona",
+          "score": "0–3"
+        },
+        {
+          "date": "2023-12-03",
+          "home": "Barcelona",
+          "away": "Ath Madrid",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Betis",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Real Madrid",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Celta",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Espanol",
+          "score": "4–1"
+        },
+        {
+          "opponent": "Vallecano",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Sevilla",
+          "score": "5–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Villarreal",
+          "score": "5–1"
+        },
+        {
+          "opponent": "Osasuna",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Valencia",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Elche",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Sevilla",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Real Madrid",
+          "score": "3–2"
+        }
+      ]
+    }
+  }
+]
