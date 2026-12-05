@@ -1,91 +1,18 @@
 [
   {
     "league": "D1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Bayern Munich",
-    "away_team": "Paderborn",
-    "home_odds": 1.15,
-    "draw_odds": 8.94,
-    "away_odds": 12.66,
-    "home_xg": 1.61,
-    "away_xg": 1.42,
-    "home_win_prob": 0.4208,
-    "draw_prob": 0.241,
-    "away_win_prob": 0.3383,
-    "over_25_prob": 0.5826,
-    "value_home": 0,
-    "value_draw": 0.1291,
-    "value_away": 0.2593,
-    "details": {
-      "h2h": [],
-      "home_form": [
-        {
-          "opponent": "FC Koln",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Heidenheim",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Stuttgart",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Union Berlin",
-          "score": "4–0"
-        },
-        {
-          "opponent": "M'gladbach",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Ein Frankfurt",
-          "score": "3–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Darmstadt",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Elversberg",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Hannover",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Greuther Furth",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Bielefeld",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Kaiserslautern",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
     "date": "2026-12-05 00:00",
     "home_team": "Augsburg",
     "away_team": "FC Koln",
     "home_odds": 2.0,
     "draw_odds": 3.9,
     "away_odds": 3.21,
-    "home_xg": 1.47,
-    "away_xg": 1.26,
-    "home_win_prob": 0.4203,
-    "draw_prob": 0.2552,
-    "away_win_prob": 0.3245,
-    "over_25_prob": 0.5131,
+    "home_xg": 1.49,
+    "away_xg": 1.27,
+    "home_win_prob": 0.4232,
+    "draw_prob": 0.2535,
+    "away_win_prob": 0.3234,
+    "over_25_prob": 0.5204,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -178,15 +105,15 @@
     "home_odds": 1.82,
     "draw_odds": 3.93,
     "away_odds": 3.78,
-    "home_xg": 1.59,
-    "away_xg": 1.33,
-    "home_win_prob": 0.4349,
-    "draw_prob": 0.2449,
-    "away_win_prob": 0.3201,
-    "over_25_prob": 0.5579,
+    "home_xg": 1.83,
+    "away_xg": 1.24,
+    "home_win_prob": 0.511,
+    "draw_prob": 0.2296,
+    "away_win_prob": 0.2593,
+    "over_25_prob": 0.591,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0556,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -288,15 +215,15 @@
     "home_odds": 1.29,
     "draw_odds": 6.13,
     "away_odds": 7.95,
-    "home_xg": 1.81,
-    "away_xg": 1.2,
-    "home_win_prob": 0.5156,
-    "draw_prob": 0.2313,
-    "away_win_prob": 0.2532,
-    "over_25_prob": 0.5778,
+    "home_xg": 1.76,
+    "away_xg": 1.42,
+    "home_win_prob": 0.4558,
+    "draw_prob": 0.2323,
+    "away_win_prob": 0.3119,
+    "over_25_prob": 0.6148,
     "value_home": 0,
-    "value_draw": 0.0681,
-    "value_away": 0.1274,
+    "value_draw": 0.0692,
+    "value_away": 0.1861,
     "details": {
       "h2h": [
         {
@@ -398,15 +325,15 @@
     "home_odds": 1.51,
     "draw_odds": 4.77,
     "away_odds": 5.08,
-    "home_xg": 1.44,
-    "away_xg": 1.18,
-    "home_win_prob": 0.4302,
-    "draw_prob": 0.2604,
-    "away_win_prob": 0.3095,
-    "over_25_prob": 0.4861,
+    "home_xg": 1.55,
+    "away_xg": 0.97,
+    "home_win_prob": 0.5076,
+    "draw_prob": 0.2556,
+    "away_win_prob": 0.2368,
+    "over_25_prob": 0.4607,
     "value_home": 0,
-    "value_draw": 0.0507,
-    "value_away": 0.1126,
+    "value_draw": 0,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -508,13 +435,13 @@
     "home_odds": 2.42,
     "draw_odds": 3.37,
     "away_odds": 2.79,
-    "home_xg": 1.05,
-    "away_xg": 1.2,
-    "home_win_prob": 0.3195,
-    "draw_prob": 0.2865,
-    "away_win_prob": 0.3941,
-    "over_25_prob": 0.3904,
-    "value_home": 0,
+    "home_xg": 1.63,
+    "away_xg": 1.06,
+    "home_win_prob": 0.5058,
+    "draw_prob": 0.2471,
+    "away_win_prob": 0.2471,
+    "over_25_prob": 0.5031,
+    "value_home": 0.0926,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -594,12 +521,12 @@
     "home_odds": 2.04,
     "draw_odds": 3.87,
     "away_odds": 3.12,
-    "home_xg": 1.61,
-    "away_xg": 1.07,
-    "home_win_prob": 0.4985,
-    "draw_prob": 0.2488,
-    "away_win_prob": 0.2527,
-    "over_25_prob": 0.5007,
+    "home_xg": 1.79,
+    "away_xg": 1.13,
+    "home_win_prob": 0.5272,
+    "draw_prob": 0.2329,
+    "away_win_prob": 0.2399,
+    "over_25_prob": 0.5575,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -704,13 +631,13 @@
     "home_odds": 4.8,
     "draw_odds": 4.19,
     "away_odds": 1.61,
-    "home_xg": 1.25,
-    "away_xg": 1.06,
-    "home_win_prob": 0.406,
-    "draw_prob": 0.2814,
-    "away_win_prob": 0.3126,
-    "over_25_prob": 0.4064,
-    "value_home": 0.1976,
+    "home_xg": 1.26,
+    "away_xg": 1.4,
+    "home_win_prob": 0.3377,
+    "draw_prob": 0.2599,
+    "away_win_prob": 0.4024,
+    "over_25_prob": 0.496,
+    "value_home": 0.1294,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -777,13 +704,13 @@
     "home_odds": 3.5,
     "draw_odds": 4.2,
     "away_odds": 1.84,
-    "home_xg": 1.61,
-    "away_xg": 0.86,
-    "home_win_prob": 0.5502,
-    "draw_prob": 0.2494,
-    "away_win_prob": 0.2004,
-    "over_25_prob": 0.4477,
-    "value_home": 0.2645,
+    "home_xg": 1.96,
+    "away_xg": 1.24,
+    "home_win_prob": 0.5397,
+    "draw_prob": 0.22,
+    "away_win_prob": 0.2404,
+    "over_25_prob": 0.6184,
+    "value_home": 0.2539,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -844,152 +771,18 @@
   },
   {
     "league": "D2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Bielefeld",
-    "away_team": "Dresden",
-    "home_odds": 1.8,
-    "draw_odds": 3.65,
-    "away_odds": 3.86,
-    "home_xg": 1.6,
-    "away_xg": 1.31,
-    "home_win_prob": 0.4417,
-    "draw_prob": 0.2448,
-    "away_win_prob": 0.3135,
-    "over_25_prob": 0.5556,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.0544,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-01",
-          "home": "Dresden",
-          "away": "Bielefeld",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-08-24",
-          "home": "Bielefeld",
-          "away": "Dresden",
-          "score": "1–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Hertha",
-          "score": "6–1"
-        },
-        {
-          "opponent": "Bochum",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Nurnberg",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Darmstadt",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Paderborn",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Hannover",
-          "score": "0–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Braunschweig",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Fortuna Dusseldorf",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Nurnberg",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Paderborn",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Karlsruhe",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Hannover",
-          "score": "0–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Cottbus",
-    "away_team": "Osnabruck",
-    "home_odds": 2.45,
-    "draw_odds": 3.51,
-    "away_odds": 2.53,
-    "home_xg": 1.56,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4234,
-    "draw_prob": 0.2462,
-    "away_win_prob": 0.3304,
-    "over_25_prob": 0.5556,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": [
-        {
-          "opponent": "St Pauli",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Magdeburg",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Holstein Kiel",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Wehen",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Kaiserslautern",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Hamburg",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D2",
     "date": "2026-12-05 00:00",
     "home_team": "Kaiserslautern",
     "away_team": "Greuther Furth",
     "home_odds": 1.89,
     "draw_odds": 3.59,
     "away_odds": 3.55,
-    "home_xg": 1.43,
-    "away_xg": 0.83,
-    "home_win_prob": 0.5114,
-    "draw_prob": 0.2704,
-    "away_win_prob": 0.2182,
-    "over_25_prob": 0.3929,
+    "home_xg": 1.72,
+    "away_xg": 1.31,
+    "home_win_prob": 0.4702,
+    "draw_prob": 0.2368,
+    "away_win_prob": 0.293,
+    "over_25_prob": 0.5825,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -1094,13 +887,13 @@
     "home_odds": 2.57,
     "draw_odds": 3.53,
     "away_odds": 2.41,
-    "home_xg": 1.72,
+    "home_xg": 1.33,
     "away_xg": 1.21,
-    "home_win_prob": 0.4925,
-    "draw_prob": 0.2382,
-    "away_win_prob": 0.2694,
-    "over_25_prob": 0.5599,
-    "value_home": 0.1034,
+    "home_win_prob": 0.3947,
+    "draw_prob": 0.2672,
+    "away_win_prob": 0.3381,
+    "over_25_prob": 0.466,
+    "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -1192,12 +985,12 @@
     "home_odds": 2.06,
     "draw_odds": 3.51,
     "away_odds": 3.13,
-    "home_xg": 1.72,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4615,
-    "draw_prob": 0.2361,
-    "away_win_prob": 0.3024,
-    "over_25_prob": 0.5913,
+    "home_xg": 1.39,
+    "away_xg": 1.02,
+    "home_win_prob": 0.4537,
+    "draw_prob": 0.2703,
+    "away_win_prob": 0.276,
+    "over_25_prob": 0.4325,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -1278,13 +1071,13 @@
     "home_odds": 2.83,
     "draw_odds": 3.5,
     "away_odds": 2.22,
-    "home_xg": 1.4,
-    "away_xg": 1.23,
-    "home_win_prob": 0.4088,
-    "draw_prob": 0.2613,
-    "away_win_prob": 0.3299,
-    "over_25_prob": 0.4886,
-    "value_home": 0.0555,
+    "home_xg": 1.44,
+    "away_xg": 1.34,
+    "home_win_prob": 0.3957,
+    "draw_prob": 0.2538,
+    "away_win_prob": 0.3505,
+    "over_25_prob": 0.5252,
+    "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -1388,12 +1181,12 @@
     "home_odds": 2.36,
     "draw_odds": 3.48,
     "away_odds": 2.65,
-    "home_xg": 1.69,
-    "away_xg": 1.48,
-    "home_win_prob": 0.4272,
-    "draw_prob": 0.2348,
-    "away_win_prob": 0.338,
-    "over_25_prob": 0.6128,
+    "home_xg": 1.35,
+    "away_xg": 1.53,
+    "home_win_prob": 0.3359,
+    "draw_prob": 0.248,
+    "away_win_prob": 0.4161,
+    "over_25_prob": 0.5487,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -1486,15 +1279,15 @@
     "home_odds": 2.09,
     "draw_odds": 3.59,
     "away_odds": 3.02,
-    "home_xg": 1.6,
-    "away_xg": 1.46,
-    "home_win_prob": 0.4102,
-    "draw_prob": 0.2402,
-    "away_win_prob": 0.3496,
-    "over_25_prob": 0.5892,
+    "home_xg": 1.25,
+    "away_xg": 1.35,
+    "home_win_prob": 0.3448,
+    "draw_prob": 0.2637,
+    "away_win_prob": 0.3915,
+    "over_25_prob": 0.4811,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0604,
     "details": {
       "h2h": [
         {
@@ -1584,15 +1377,15 @@
     "home_odds": 1.72,
     "draw_odds": 3.98,
     "away_odds": 3.87,
-    "home_xg": 1.51,
-    "away_xg": 1.49,
-    "home_win_prob": 0.3827,
-    "draw_prob": 0.2434,
-    "away_win_prob": 0.3739,
-    "over_25_prob": 0.576,
+    "home_xg": 1.35,
+    "away_xg": 1.39,
+    "home_win_prob": 0.3628,
+    "draw_prob": 0.2562,
+    "away_win_prob": 0.381,
+    "over_25_prob": 0.5156,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1155,
+    "value_away": 0.1226,
     "details": {
       "h2h": [],
       "home_form": [
@@ -1657,13 +1450,13 @@
     "home_odds": 3.26,
     "draw_odds": 3.79,
     "away_odds": 2.03,
-    "home_xg": 1.38,
-    "away_xg": 1.03,
-    "home_win_prob": 0.4487,
-    "draw_prob": 0.2709,
-    "away_win_prob": 0.2805,
-    "over_25_prob": 0.4325,
-    "value_home": 0.1419,
+    "home_xg": 1.75,
+    "away_xg": 1.1,
+    "home_win_prob": 0.525,
+    "draw_prob": 0.2363,
+    "away_win_prob": 0.2388,
+    "over_25_prob": 0.5413,
+    "value_home": 0.2182,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -1767,15 +1560,15 @@
     "home_odds": 1.67,
     "draw_odds": 4.09,
     "away_odds": 4.58,
-    "home_xg": 1.64,
-    "away_xg": 1.16,
-    "home_win_prob": 0.4848,
-    "draw_prob": 0.2451,
-    "away_win_prob": 0.2701,
-    "over_25_prob": 0.5297,
+    "home_xg": 1.46,
+    "away_xg": 1.22,
+    "home_win_prob": 0.4265,
+    "draw_prob": 0.2574,
+    "away_win_prob": 0.3161,
+    "over_25_prob": 0.5009,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0518,
+    "value_away": 0.0978,
     "details": {
       "h2h": [
         {
@@ -1877,15 +1670,15 @@
     "home_odds": 1.38,
     "draw_odds": 4.92,
     "away_odds": 7.28,
-    "home_xg": 1.95,
-    "away_xg": 1.14,
-    "home_win_prob": 0.5604,
-    "draw_prob": 0.2198,
-    "away_win_prob": 0.2198,
-    "over_25_prob": 0.595,
+    "home_xg": 1.53,
+    "away_xg": 1.21,
+    "home_win_prob": 0.4464,
+    "draw_prob": 0.2526,
+    "away_win_prob": 0.3011,
+    "over_25_prob": 0.5155,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0825,
+    "value_away": 0.1637,
     "details": {
       "h2h": [],
       "home_form": [
@@ -1950,15 +1743,15 @@
     "home_odds": 1.44,
     "draw_odds": 4.62,
     "away_odds": 6.57,
-    "home_xg": 1.56,
-    "away_xg": 1.11,
-    "home_win_prob": 0.4767,
-    "draw_prob": 0.2526,
-    "away_win_prob": 0.2708,
-    "over_25_prob": 0.4983,
+    "home_xg": 1.29,
+    "away_xg": 1.47,
+    "home_win_prob": 0.3321,
+    "draw_prob": 0.254,
+    "away_win_prob": 0.4138,
+    "over_25_prob": 0.5204,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1185,
+    "value_away": 0.2616,
     "details": {
       "h2h": [
         {
@@ -2036,15 +1829,15 @@
     "home_odds": 1.52,
     "draw_odds": 4.53,
     "away_odds": 5.48,
-    "home_xg": 1.52,
-    "away_xg": 1.54,
-    "home_win_prob": 0.3753,
-    "draw_prob": 0.2408,
-    "away_win_prob": 0.3839,
-    "over_25_prob": 0.5893,
+    "home_xg": 1.79,
+    "away_xg": 1.12,
+    "home_win_prob": 0.5295,
+    "draw_prob": 0.2329,
+    "away_win_prob": 0.2376,
+    "over_25_prob": 0.5552,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.2015,
+    "value_away": 0.0551,
     "details": {
       "h2h": [],
       "home_form": [
@@ -2109,13 +1902,13 @@
     "home_odds": 2.86,
     "draw_odds": 3.38,
     "away_odds": 2.39,
-    "home_xg": 1.22,
-    "away_xg": 1.07,
-    "home_win_prob": 0.3953,
-    "draw_prob": 0.2835,
-    "away_win_prob": 0.3212,
-    "over_25_prob": 0.4011,
-    "value_home": 0,
+    "home_xg": 1.63,
+    "away_xg": 1.45,
+    "home_win_prob": 0.4193,
+    "draw_prob": 0.2389,
+    "away_win_prob": 0.3418,
+    "over_25_prob": 0.5936,
+    "value_home": 0.0697,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -2219,13 +2012,13 @@
     "home_odds": 3.28,
     "draw_odds": 3.87,
     "away_odds": 2.0,
-    "home_xg": 1.56,
-    "away_xg": 1.15,
-    "home_win_prob": 0.4674,
-    "draw_prob": 0.2517,
-    "away_win_prob": 0.2808,
-    "over_25_prob": 0.5082,
-    "value_home": 0.1626,
+    "home_xg": 1.67,
+    "away_xg": 1.35,
+    "home_win_prob": 0.4498,
+    "draw_prob": 0.2393,
+    "away_win_prob": 0.3109,
+    "over_25_prob": 0.5804,
+    "value_home": 0.1449,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -2329,15 +2122,15 @@
     "home_odds": 2.31,
     "draw_odds": 3.31,
     "away_odds": 3.02,
-    "home_xg": 1.27,
-    "away_xg": 1.5,
-    "home_win_prob": 0.3215,
-    "draw_prob": 0.2528,
-    "away_win_prob": 0.4257,
-    "over_25_prob": 0.5228,
-    "value_home": 0,
+    "home_xg": 1.94,
+    "away_xg": 1.27,
+    "home_win_prob": 0.5286,
+    "draw_prob": 0.2216,
+    "away_win_prob": 0.2498,
+    "over_25_prob": 0.6206,
+    "value_home": 0.0957,
     "value_draw": 0,
-    "value_away": 0.0946,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -2439,15 +2232,15 @@
     "home_odds": 1.76,
     "draw_odds": 3.74,
     "away_odds": 4.35,
-    "home_xg": 1.58,
-    "away_xg": 1.8,
-    "home_win_prob": 0.3414,
-    "draw_prob": 0.2267,
-    "away_win_prob": 0.4319,
-    "over_25_prob": 0.6551,
+    "home_xg": 1.44,
+    "away_xg": 1.22,
+    "home_win_prob": 0.4213,
+    "draw_prob": 0.2588,
+    "away_win_prob": 0.3198,
+    "over_25_prob": 0.496,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.202,
+    "value_away": 0.0899,
     "details": {
       "h2h": [
         {
@@ -2525,13 +2318,13 @@
     "home_odds": 3.83,
     "draw_odds": 3.46,
     "away_odds": 1.94,
-    "home_xg": 1.16,
-    "away_xg": 1.36,
-    "home_win_prob": 0.319,
-    "draw_prob": 0.2673,
-    "away_win_prob": 0.4136,
-    "over_25_prob": 0.4609,
-    "value_home": 0.0579,
+    "home_xg": 1.45,
+    "away_xg": 1.4,
+    "home_win_prob": 0.3859,
+    "draw_prob": 0.2505,
+    "away_win_prob": 0.3636,
+    "over_25_prob": 0.5417,
+    "value_home": 0.1248,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -2629,105 +2422,19 @@
   },
   {
     "league": "E1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Sheffield United",
-    "away_team": "West Ham",
-    "home_odds": 2.94,
-    "draw_odds": 3.33,
-    "away_odds": 2.35,
-    "home_xg": 1.38,
-    "away_xg": 1.47,
-    "home_win_prob": 0.3547,
-    "draw_prob": 0.2503,
-    "away_win_prob": 0.395,
-    "over_25_prob": 0.5417,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2024-01-21",
-          "home": "Sheffield United",
-          "away": "West Ham",
-          "score": "2–2"
-        },
-        {
-          "date": "2023-09-30",
-          "home": "West Ham",
-          "away": "Sheffield United",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Preston",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Blackburn",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Hull",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Swansea",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Wrexham",
-          "score": "1–2"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Newcastle",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Brentford",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Crystal Palace",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Aston Villa",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Fulham",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Liverpool",
-          "score": "5–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
     "date": "2026-12-05 00:00",
     "home_team": "Bolton",
     "away_team": "Blackburn",
     "home_odds": 2.31,
     "draw_odds": 3.56,
     "away_odds": 2.84,
-    "home_xg": 1.62,
-    "away_xg": 1.26,
-    "home_win_prob": 0.4574,
-    "draw_prob": 0.2447,
-    "away_win_prob": 0.2978,
-    "over_25_prob": 0.5486,
-    "value_home": 0,
+    "home_xg": 1.65,
+    "away_xg": 0.97,
+    "home_win_prob": 0.5324,
+    "draw_prob": 0.2455,
+    "away_win_prob": 0.222,
+    "over_25_prob": 0.4857,
+    "value_home": 0.0995,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -2794,12 +2501,12 @@
     "home_odds": 2.63,
     "draw_odds": 3.38,
     "away_odds": 2.56,
-    "home_xg": 1.57,
-    "away_xg": 1.36,
-    "home_win_prob": 0.4237,
-    "draw_prob": 0.2452,
-    "away_win_prob": 0.3311,
-    "over_25_prob": 0.5602,
+    "home_xg": 1.72,
+    "away_xg": 1.63,
+    "home_win_prob": 0.4042,
+    "draw_prob": 0.2289,
+    "away_win_prob": 0.3669,
+    "over_25_prob": 0.6493,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -2904,15 +2611,15 @@
     "home_odds": 1.23,
     "draw_odds": 6.2,
     "away_odds": 10.27,
-    "home_xg": 1.5,
-    "away_xg": 1.34,
-    "home_win_prob": 0.4107,
-    "draw_prob": 0.2502,
-    "away_win_prob": 0.3391,
-    "over_25_prob": 0.5394,
+    "home_xg": 1.46,
+    "away_xg": 1.5,
+    "home_win_prob": 0.3686,
+    "draw_prob": 0.2452,
+    "away_win_prob": 0.3862,
+    "over_25_prob": 0.567,
     "value_home": 0,
-    "value_draw": 0.0889,
-    "value_away": 0.2417,
+    "value_draw": 0.0839,
+    "value_away": 0.2888,
     "details": {
       "h2h": [
         {
@@ -3002,13 +2709,13 @@
     "home_odds": 2.89,
     "draw_odds": 3.43,
     "away_odds": 2.32,
-    "home_xg": 1.74,
-    "away_xg": 1.26,
-    "home_win_prob": 0.4859,
-    "draw_prob": 0.2361,
-    "away_win_prob": 0.278,
-    "over_25_prob": 0.5758,
-    "value_home": 0.1399,
+    "home_xg": 1.71,
+    "away_xg": 1.6,
+    "home_win_prob": 0.4078,
+    "draw_prob": 0.2303,
+    "away_win_prob": 0.362,
+    "over_25_prob": 0.6414,
+    "value_home": 0.0618,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -3112,12 +2819,12 @@
     "home_odds": 1.72,
     "draw_odds": 4.16,
     "away_odds": 4.07,
-    "home_xg": 2.03,
-    "away_xg": 1.29,
-    "home_win_prob": 0.5433,
-    "draw_prob": 0.2153,
-    "away_win_prob": 0.2414,
-    "over_25_prob": 0.6427,
+    "home_xg": 1.67,
+    "away_xg": 1.06,
+    "home_win_prob": 0.5155,
+    "draw_prob": 0.2434,
+    "away_win_prob": 0.2411,
+    "over_25_prob": 0.5128,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -3198,13 +2905,13 @@
     "home_odds": 3.87,
     "draw_odds": 3.52,
     "away_odds": 1.9,
-    "home_xg": 1.67,
-    "away_xg": 1.37,
-    "home_win_prob": 0.4455,
-    "draw_prob": 0.2388,
-    "away_win_prob": 0.3157,
-    "over_25_prob": 0.5848,
-    "value_home": 0.1871,
+    "home_xg": 1.56,
+    "away_xg": 1.56,
+    "home_win_prob": 0.3809,
+    "draw_prob": 0.2382,
+    "away_win_prob": 0.3809,
+    "over_25_prob": 0.6022,
+    "value_home": 0.1225,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -3296,15 +3003,15 @@
     "home_odds": 1.76,
     "draw_odds": 3.75,
     "away_odds": 4.26,
-    "home_xg": 1.81,
-    "away_xg": 1.27,
-    "home_win_prob": 0.4998,
-    "draw_prob": 0.231,
-    "away_win_prob": 0.2693,
-    "over_25_prob": 0.5933,
+    "home_xg": 1.22,
+    "away_xg": 1.38,
+    "home_win_prob": 0.3311,
+    "draw_prob": 0.2631,
+    "away_win_prob": 0.4058,
+    "over_25_prob": 0.4811,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.171,
     "details": {
       "h2h": [
         {
@@ -3382,13 +3089,13 @@
     "home_odds": 3.13,
     "draw_odds": 3.26,
     "away_odds": 2.26,
-    "home_xg": 1.31,
-    "away_xg": 1.49,
-    "home_win_prob": 0.3334,
-    "draw_prob": 0.252,
-    "away_win_prob": 0.4146,
-    "over_25_prob": 0.5299,
-    "value_home": 0,
+    "home_xg": 1.71,
+    "away_xg": 1.12,
+    "home_win_prob": 0.5109,
+    "draw_prob": 0.2397,
+    "away_win_prob": 0.2495,
+    "over_25_prob": 0.5367,
+    "value_home": 0.1914,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -3480,13 +3187,13 @@
     "home_odds": 2.5,
     "draw_odds": 3.04,
     "away_odds": 2.93,
-    "home_xg": 1.69,
-    "away_xg": 1.24,
-    "home_win_prob": 0.4787,
-    "draw_prob": 0.24,
-    "away_win_prob": 0.2813,
-    "over_25_prob": 0.56,
-    "value_home": 0.0787,
+    "home_xg": 1.8,
+    "away_xg": 1.26,
+    "home_win_prob": 0.4997,
+    "draw_prob": 0.2318,
+    "away_win_prob": 0.2685,
+    "over_25_prob": 0.5889,
+    "value_home": 0.0997,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -3591,14 +3298,14 @@
     "draw_odds": 3.78,
     "away_odds": 3.97,
     "home_xg": 1.6,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4331,
-    "draw_prob": 0.2437,
-    "away_win_prob": 0.3232,
-    "over_25_prob": 0.5647,
+    "away_xg": 1.2,
+    "home_win_prob": 0.466,
+    "draw_prob": 0.2475,
+    "away_win_prob": 0.2865,
+    "over_25_prob": 0.5298,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0713,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -3676,12 +3383,12 @@
     "home_odds": 1.67,
     "draw_odds": 3.97,
     "away_odds": 4.55,
-    "home_xg": 1.6,
-    "away_xg": 1.09,
-    "home_win_prob": 0.4913,
-    "draw_prob": 0.2494,
-    "away_win_prob": 0.2593,
-    "over_25_prob": 0.5032,
+    "home_xg": 1.59,
+    "away_xg": 0.92,
+    "home_win_prob": 0.5301,
+    "draw_prob": 0.2517,
+    "away_win_prob": 0.2182,
+    "over_25_prob": 0.458,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -3762,13 +3469,13 @@
     "home_odds": 2.75,
     "draw_odds": 3.61,
     "away_odds": 2.3,
-    "home_xg": 1.26,
-    "away_xg": 1.12,
-    "home_win_prob": 0.3953,
-    "draw_prob": 0.2773,
-    "away_win_prob": 0.3274,
-    "over_25_prob": 0.4248,
-    "value_home": 0,
+    "home_xg": 1.7,
+    "away_xg": 1.26,
+    "home_win_prob": 0.4766,
+    "draw_prob": 0.239,
+    "away_win_prob": 0.2845,
+    "over_25_prob": 0.5668,
+    "value_home": 0.1129,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -3842,131 +3549,21 @@
   },
   {
     "league": "F1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Toulouse",
-    "away_team": "Paris SG",
-    "home_odds": 6.41,
-    "draw_odds": 5.06,
-    "away_odds": 1.4,
-    "home_xg": 1.61,
-    "away_xg": 1.49,
-    "home_win_prob": 0.4065,
-    "draw_prob": 0.2386,
-    "away_win_prob": 0.3549,
-    "over_25_prob": 0.5979,
-    "value_home": 0.2505,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-03",
-          "home": "Paris SG",
-          "away": "Toulouse",
-          "score": "3–1"
-        },
-        {
-          "date": "2025-08-30",
-          "home": "Toulouse",
-          "away": "Paris SG",
-          "score": "3–6"
-        },
-        {
-          "date": "2025-02-15",
-          "home": "Toulouse",
-          "away": "Paris SG",
-          "score": "0–1"
-        },
-        {
-          "date": "2024-11-22",
-          "home": "Paris SG",
-          "away": "Toulouse",
-          "score": "3–0"
-        },
-        {
-          "date": "2024-05-12",
-          "home": "Paris SG",
-          "away": "Toulouse",
-          "score": "1–3"
-        },
-        {
-          "date": "2023-08-19",
-          "home": "Toulouse",
-          "away": "Paris SG",
-          "score": "1–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Lyon",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Monaco",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Lille",
-          "score": "0–4"
-        },
-        {
-          "opponent": "Lorient",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Marseille",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Paris FC",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Paris FC",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Lens",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Angers",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Nice",
-          "score": "0–4"
-        },
-        {
-          "opponent": "Le Havre",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Rennes",
-          "score": "3–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F1",
     "date": "2026-12-05 00:00",
     "home_team": "Lille",
     "away_team": "Auxerre",
     "home_odds": 1.45,
     "draw_odds": 4.33,
     "away_odds": 6.65,
-    "home_xg": 1.41,
-    "away_xg": 1.04,
-    "home_win_prob": 0.4544,
-    "draw_prob": 0.2677,
-    "away_win_prob": 0.2779,
-    "over_25_prob": 0.4429,
+    "home_xg": 1.77,
+    "away_xg": 1.03,
+    "home_win_prob": 0.5463,
+    "draw_prob": 0.2343,
+    "away_win_prob": 0.2195,
+    "over_25_prob": 0.5294,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1276,
+    "value_away": 0.0691,
     "details": {
       "h2h": [
         {
@@ -4056,15 +3653,15 @@
     "home_odds": 1.31,
     "draw_odds": 5.43,
     "away_odds": 8.13,
-    "home_xg": 1.58,
-    "away_xg": 1.45,
-    "home_win_prob": 0.4075,
-    "draw_prob": 0.2416,
-    "away_win_prob": 0.351,
-    "over_25_prob": 0.5827,
+    "home_xg": 1.9,
+    "away_xg": 1.23,
+    "home_win_prob": 0.5289,
+    "draw_prob": 0.2244,
+    "away_win_prob": 0.2467,
+    "over_25_prob": 0.6038,
     "value_home": 0,
-    "value_draw": 0.0574,
-    "value_away": 0.228,
+    "value_draw": 0,
+    "value_away": 0.1237,
     "details": {
       "h2h": [
         {
@@ -4166,15 +3763,15 @@
     "home_odds": 1.25,
     "draw_odds": 5.95,
     "away_odds": 9.97,
-    "home_xg": 1.54,
-    "away_xg": 1.05,
-    "home_win_prob": 0.4858,
-    "draw_prob": 0.2554,
-    "away_win_prob": 0.2588,
-    "over_25_prob": 0.4784,
+    "home_xg": 1.61,
+    "away_xg": 1.23,
+    "home_win_prob": 0.4617,
+    "draw_prob": 0.2461,
+    "away_win_prob": 0.2922,
+    "over_25_prob": 0.5393,
     "value_home": 0,
-    "value_draw": 0.0874,
-    "value_away": 0.1585,
+    "value_draw": 0.078,
+    "value_away": 0.1919,
     "details": {
       "h2h": [
         {
@@ -4264,15 +3861,15 @@
     "home_odds": 1.44,
     "draw_odds": 4.61,
     "away_odds": 6.31,
-    "home_xg": 1.76,
-    "away_xg": 0.99,
-    "home_win_prob": 0.5536,
-    "draw_prob": 0.2349,
-    "away_win_prob": 0.2115,
-    "over_25_prob": 0.5174,
+    "home_xg": 1.83,
+    "away_xg": 1.47,
+    "home_win_prob": 0.4611,
+    "draw_prob": 0.2273,
+    "away_win_prob": 0.3116,
+    "over_25_prob": 0.6393,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.053,
+    "value_away": 0.1531,
     "details": {
       "h2h": [],
       "home_form": [
@@ -4337,15 +3934,15 @@
     "home_odds": 2.03,
     "draw_odds": 3.36,
     "away_odds": 3.58,
-    "home_xg": 1.94,
-    "away_xg": 1.06,
-    "home_win_prob": 0.577,
-    "draw_prob": 0.2194,
-    "away_win_prob": 0.2036,
-    "over_25_prob": 0.5751,
-    "value_home": 0.0844,
+    "home_xg": 1.37,
+    "away_xg": 1.34,
+    "home_win_prob": 0.3779,
+    "draw_prob": 0.2579,
+    "away_win_prob": 0.3642,
+    "over_25_prob": 0.5083,
+    "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0849,
     "details": {
       "h2h": [
         {
@@ -4435,13 +4032,13 @@
     "home_odds": 3.67,
     "draw_odds": 3.55,
     "away_odds": 1.94,
-    "home_xg": 1.47,
-    "away_xg": 1.38,
-    "home_win_prob": 0.395,
-    "draw_prob": 0.2503,
-    "away_win_prob": 0.3547,
-    "over_25_prob": 0.5417,
-    "value_home": 0.1225,
+    "home_xg": 1.28,
+    "away_xg": 1.3,
+    "home_win_prob": 0.3627,
+    "draw_prob": 0.2653,
+    "away_win_prob": 0.372,
+    "over_25_prob": 0.4761,
+    "value_home": 0.0902,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -4508,12 +4105,12 @@
     "home_odds": 2.0,
     "draw_odds": 3.61,
     "away_odds": 3.41,
-    "home_xg": 1.67,
-    "away_xg": 1.07,
-    "home_win_prob": 0.5131,
-    "draw_prob": 0.2434,
-    "away_win_prob": 0.2435,
-    "over_25_prob": 0.5152,
+    "home_xg": 1.36,
+    "away_xg": 1.16,
+    "home_win_prob": 0.4136,
+    "draw_prob": 0.2673,
+    "away_win_prob": 0.319,
+    "over_25_prob": 0.4609,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -4618,15 +4215,15 @@
     "home_odds": 1.96,
     "draw_odds": 3.78,
     "away_odds": 3.39,
-    "home_xg": 1.21,
-    "away_xg": 1.43,
-    "home_win_prob": 0.3191,
-    "draw_prob": 0.26,
-    "away_win_prob": 0.4209,
-    "over_25_prob": 0.4911,
+    "home_xg": 1.78,
+    "away_xg": 1.14,
+    "home_win_prob": 0.5225,
+    "draw_prob": 0.2337,
+    "away_win_prob": 0.2437,
+    "over_25_prob": 0.5575,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.126,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -4722,544 +4319,19 @@
   },
   {
     "league": "F2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Annecy",
-    "away_team": "Laval",
-    "home_odds": 2.21,
-    "draw_odds": 3.31,
-    "away_odds": 2.95,
-    "home_xg": 1.47,
-    "away_xg": 1.07,
-    "home_win_prob": 0.4631,
-    "draw_prob": 0.2614,
-    "away_win_prob": 0.2756,
-    "over_25_prob": 0.4659,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-13",
-          "home": "Laval",
-          "away": "Annecy",
-          "score": "2–2"
-        },
-        {
-          "date": "2025-10-03",
-          "home": "Annecy",
-          "away": "Laval",
-          "score": "0–0"
-        },
-        {
-          "date": "2025-02-07",
-          "home": "Laval",
-          "away": "Annecy",
-          "score": "0–1"
-        },
-        {
-          "date": "2024-10-25",
-          "home": "Annecy",
-          "away": "Laval",
-          "score": "2–0"
-        },
-        {
-          "date": "2024-04-13",
-          "home": "Laval",
-          "away": "Annecy",
-          "score": "0–3"
-        },
-        {
-          "date": "2023-11-04",
-          "home": "Annecy",
-          "away": "Laval",
-          "score": "1–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Rodez",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Pau FC",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Montpellier",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Guingamp",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Troyes",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Troyes",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Dunkerque",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Montpellier",
-          "score": "2–0"
-        },
-        {
-          "opponent": "St Etienne",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Le Mans",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Boulogne",
-    "away_team": "Pau FC",
-    "home_odds": 2.24,
-    "draw_odds": 3.03,
-    "away_odds": 3.11,
-    "home_xg": 1.47,
-    "away_xg": 1.12,
-    "home_win_prob": 0.4515,
-    "draw_prob": 0.26,
-    "away_win_prob": 0.2886,
-    "over_25_prob": 0.4785,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-13",
-          "home": "Pau FC",
-          "away": "Boulogne",
-          "score": "1–2"
-        },
-        {
-          "date": "2025-09-19",
-          "home": "Boulogne",
-          "away": "Pau FC",
-          "score": "0–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Annecy",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Dunkerque",
-          "score": "2–6"
-        },
-        {
-          "opponent": "Le Mans",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Nancy",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Amiens",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Clermont",
-          "score": "0–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Reims",
-          "score": "5–3"
-        },
-        {
-          "opponent": "Annecy",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Amiens",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Le Mans",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Clermont",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Troyes",
-          "score": "4–3"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Clermont",
-    "away_team": "Metz",
-    "home_odds": 3.02,
-    "draw_odds": 3.26,
-    "away_odds": 2.2,
-    "home_xg": 1.2,
-    "away_xg": 1.29,
-    "home_win_prob": 0.3433,
-    "draw_prob": 0.2705,
-    "away_win_prob": 0.3862,
-    "over_25_prob": 0.4533,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2025-02-08",
-          "home": "Metz",
-          "away": "Clermont",
-          "score": "3–1"
-        },
-        {
-          "date": "2024-11-22",
-          "home": "Clermont",
-          "away": "Metz",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-03-10",
-          "home": "Metz",
-          "away": "Clermont",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-08-27",
-          "home": "Clermont",
-          "away": "Metz",
-          "score": "0–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Guingamp",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Bastia",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Nancy",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Pau FC",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Dunkerque",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Nice",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Le Havre",
-          "score": "4–4"
-        },
-        {
-          "opponent": "Marseille",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Rennes",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Lens",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Paris SG",
-          "score": "3–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Dijon",
-    "away_team": "Sochaux",
-    "home_odds": 1.82,
-    "draw_odds": 3.55,
-    "away_odds": 3.81,
-    "home_xg": 1.71,
-    "away_xg": 1.58,
-    "home_win_prob": 0.4117,
-    "draw_prob": 0.2309,
-    "away_win_prob": 0.3574,
-    "over_25_prob": 0.6374,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.0949,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "F2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Grenoble",
-    "away_team": "Guingamp",
-    "home_odds": 3.36,
-    "draw_odds": 3.26,
-    "away_odds": 2.03,
-    "home_xg": 1.68,
-    "away_xg": 0.91,
-    "home_win_prob": 0.5546,
-    "draw_prob": 0.2422,
-    "away_win_prob": 0.2032,
-    "over_25_prob": 0.4781,
-    "value_home": 0.257,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-10",
-          "home": "Guingamp",
-          "away": "Grenoble",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-10-28",
-          "home": "Grenoble",
-          "away": "Guingamp",
-          "score": "0–0"
-        },
-        {
-          "date": "2025-02-21",
-          "home": "Grenoble",
-          "away": "Guingamp",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-11-02",
-          "home": "Guingamp",
-          "away": "Grenoble",
-          "score": "3–0"
-        },
-        {
-          "date": "2024-03-30",
-          "home": "Grenoble",
-          "away": "Guingamp",
-          "score": "0–0"
-        },
-        {
-          "date": "2023-10-07",
-          "home": "Guingamp",
-          "away": "Grenoble",
-          "score": "2–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Troyes",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Le Mans",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Clermont",
-          "score": "2–2"
-        },
-        {
-          "opponent": "St Etienne",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Boulogne",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Reims",
-          "score": "0–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Clermont",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Pau FC",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Annecy",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Laval",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Le Mans",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
-    "date": "2026-12-04 00:00",
-    "home_team": "Montpellier",
-    "away_team": "Nantes",
-    "home_odds": 2.53,
-    "draw_odds": 3.17,
-    "away_odds": 2.59,
-    "home_xg": 1.72,
-    "away_xg": 1.22,
-    "home_win_prob": 0.4902,
-    "draw_prob": 0.238,
-    "away_win_prob": 0.2717,
-    "over_25_prob": 0.5622,
-    "value_home": 0.095,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2025-05-17",
-          "home": "Nantes",
-          "away": "Montpellier",
-          "score": "3–0"
-        },
-        {
-          "date": "2024-08-31",
-          "home": "Montpellier",
-          "away": "Nantes",
-          "score": "1–3"
-        },
-        {
-          "date": "2024-04-26",
-          "home": "Montpellier",
-          "away": "Nantes",
-          "score": "1–1"
-        },
-        {
-          "date": "2023-10-22",
-          "home": "Nantes",
-          "away": "Montpellier",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Clermont",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Grenoble",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Troyes",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Laval",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Reims",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Le Mans",
-          "score": "4–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Lens",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Rennes",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Paris SG",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Auxerre",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Metz",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Lille",
-          "score": "1–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
     "date": "2026-12-05 00:00",
     "home_team": "Dunkerque",
     "away_team": "Red Star",
     "home_odds": 2.68,
     "draw_odds": 3.35,
     "away_odds": 2.36,
-    "home_xg": 1.43,
-    "away_xg": 1.3,
-    "home_win_prob": 0.4016,
-    "draw_prob": 0.2562,
-    "away_win_prob": 0.3422,
-    "over_25_prob": 0.5132,
-    "value_home": 0,
+    "home_xg": 1.83,
+    "away_xg": 1.4,
+    "home_win_prob": 0.4759,
+    "draw_prob": 0.2284,
+    "away_win_prob": 0.2958,
+    "over_25_prob": 0.625,
+    "value_home": 0.1027,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -5351,15 +4423,15 @@
     "home_odds": 1.75,
     "draw_odds": 3.44,
     "away_odds": 4.31,
-    "home_xg": 1.19,
-    "away_xg": 1.34,
-    "home_win_prob": 0.3308,
-    "draw_prob": 0.2674,
-    "away_win_prob": 0.4017,
-    "over_25_prob": 0.4635,
+    "home_xg": 1.44,
+    "away_xg": 1.22,
+    "home_win_prob": 0.4213,
+    "draw_prob": 0.2588,
+    "away_win_prob": 0.3198,
+    "over_25_prob": 0.496,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1697,
+    "value_away": 0.0878,
     "details": {
       "h2h": [
         {
@@ -5437,13 +4509,13 @@
     "home_odds": 2.89,
     "draw_odds": 3.44,
     "away_odds": 2.16,
-    "home_xg": 1.62,
-    "away_xg": 1.07,
-    "home_win_prob": 0.501,
-    "draw_prob": 0.2479,
-    "away_win_prob": 0.2512,
-    "over_25_prob": 0.5031,
-    "value_home": 0.1549,
+    "home_xg": 1.56,
+    "away_xg": 1.25,
+    "home_win_prob": 0.445,
+    "draw_prob": 0.2492,
+    "away_win_prob": 0.3058,
+    "over_25_prob": 0.5322,
+    "value_home": 0.099,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -5517,129 +4589,19 @@
   },
   {
     "league": "I1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Bologna",
-    "away_team": "Roma",
-    "home_odds": 4.55,
-    "draw_odds": 3.7,
-    "away_odds": 1.75,
-    "home_xg": 1.47,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4012,
-    "draw_prob": 0.2516,
-    "away_win_prob": 0.3472,
-    "over_25_prob": 0.5347,
-    "value_home": 0.1814,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-25",
-          "home": "Bologna",
-          "away": "Roma",
-          "score": "0–2"
-        },
-        {
-          "date": "2025-08-23",
-          "home": "Roma",
-          "away": "Bologna",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-01-12",
-          "home": "Bologna",
-          "away": "Roma",
-          "score": "2–2"
-        },
-        {
-          "date": "2024-11-10",
-          "home": "Roma",
-          "away": "Bologna",
-          "score": "2–3"
-        },
-        {
-          "date": "2024-04-22",
-          "home": "Roma",
-          "away": "Bologna",
-          "score": "1–3"
-        },
-        {
-          "date": "2023-12-17",
-          "home": "Bologna",
-          "away": "Roma",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Inter",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Cagliari",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Roma",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Lecce",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Lazio",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Verona",
-          "score": "1–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Verona",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Parma",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Bologna",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Inter",
-          "score": "5–2"
-        },
-        {
-          "opponent": "Como",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Genoa",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "I1",
     "date": "2026-12-05 00:00",
     "home_team": "Monza",
     "away_team": "Como",
     "home_odds": 7.02,
     "draw_odds": 4.92,
     "away_odds": 1.39,
-    "home_xg": 1.52,
+    "home_xg": 1.75,
     "away_xg": 1.29,
-    "home_win_prob": 0.4264,
-    "draw_prob": 0.2508,
-    "away_win_prob": 0.3229,
-    "over_25_prob": 0.5323,
-    "value_home": 0.2839,
+    "home_win_prob": 0.4816,
+    "draw_prob": 0.235,
+    "away_win_prob": 0.2834,
+    "over_25_prob": 0.5846,
+    "value_home": 0.3391,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -5719,14 +4681,14 @@
     "home_odds": 5.16,
     "draw_odds": 5.04,
     "away_odds": 1.49,
-    "home_xg": 1.65,
-    "away_xg": 1.19,
-    "home_win_prob": 0.4804,
-    "draw_prob": 0.2438,
-    "away_win_prob": 0.2758,
-    "over_25_prob": 0.5392,
-    "value_home": 0.2866,
-    "value_draw": 0,
+    "home_xg": 1.35,
+    "away_xg": 1.31,
+    "home_win_prob": 0.3789,
+    "draw_prob": 0.2606,
+    "away_win_prob": 0.3605,
+    "over_25_prob": 0.4961,
+    "value_home": 0.1851,
+    "value_draw": 0.0622,
     "value_away": 0,
     "details": {
       "h2h": [
@@ -5805,15 +4767,15 @@
     "home_odds": 1.33,
     "draw_odds": 5.28,
     "away_odds": 8.08,
-    "home_xg": 1.62,
-    "away_xg": 1.25,
-    "home_win_prob": 0.4597,
-    "draw_prob": 0.2449,
-    "away_win_prob": 0.2954,
-    "over_25_prob": 0.5463,
+    "home_xg": 1.97,
+    "away_xg": 1.06,
+    "home_win_prob": 0.5834,
+    "draw_prob": 0.2168,
+    "away_win_prob": 0.1998,
+    "over_25_prob": 0.5817,
     "value_home": 0,
-    "value_draw": 0.0555,
-    "value_away": 0.1716,
+    "value_draw": 0,
+    "value_away": 0.0761,
     "details": {
       "h2h": [
         {
@@ -5915,15 +4877,15 @@
     "home_odds": 2.23,
     "draw_odds": 3.11,
     "away_odds": 3.41,
-    "home_xg": 1.97,
-    "away_xg": 1.04,
-    "home_win_prob": 0.5881,
-    "draw_prob": 0.2163,
-    "away_win_prob": 0.1955,
-    "over_25_prob": 0.5772,
-    "value_home": 0.1397,
+    "home_xg": 1.44,
+    "away_xg": 1.35,
+    "home_win_prob": 0.3937,
+    "draw_prob": 0.2533,
+    "away_win_prob": 0.353,
+    "over_25_prob": 0.5276,
+    "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0597,
     "details": {
       "h2h": [
         {
@@ -6025,12 +4987,12 @@
     "home_odds": 1.97,
     "draw_odds": 3.83,
     "away_odds": 3.37,
-    "home_xg": 1.39,
-    "away_xg": 1.09,
-    "home_win_prob": 0.4374,
-    "draw_prob": 0.2678,
-    "away_win_prob": 0.2948,
-    "over_25_prob": 0.4506,
+    "home_xg": 1.6,
+    "away_xg": 1.18,
+    "home_win_prob": 0.4705,
+    "draw_prob": 0.2479,
+    "away_win_prob": 0.2816,
+    "over_25_prob": 0.525,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -6135,15 +5097,15 @@
     "home_odds": 1.42,
     "draw_odds": 4.49,
     "away_odds": 7.11,
-    "home_xg": 1.92,
-    "away_xg": 1.16,
-    "home_win_prob": 0.5493,
-    "draw_prob": 0.2224,
-    "away_win_prob": 0.2283,
-    "over_25_prob": 0.5929,
+    "home_xg": 1.47,
+    "away_xg": 1.1,
+    "home_win_prob": 0.4561,
+    "draw_prob": 0.2605,
+    "away_win_prob": 0.2834,
+    "over_25_prob": 0.4735,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0877,
+    "value_away": 0.1427,
     "details": {
       "h2h": [
         {
@@ -6245,15 +5207,15 @@
     "home_odds": 1.21,
     "draw_odds": 6.55,
     "away_odds": 12.38,
-    "home_xg": 1.62,
-    "away_xg": 1.44,
-    "home_win_prob": 0.419,
-    "draw_prob": 0.2398,
-    "away_win_prob": 0.3412,
-    "over_25_prob": 0.5892,
+    "home_xg": 1.56,
+    "away_xg": 1.63,
+    "home_win_prob": 0.3676,
+    "draw_prob": 0.2352,
+    "away_win_prob": 0.3973,
+    "over_25_prob": 0.617,
     "value_home": 0,
-    "value_draw": 0.0871,
-    "value_away": 0.2604,
+    "value_draw": 0.0825,
+    "value_away": 0.3165,
     "details": {
       "h2h": [
         {
@@ -6343,15 +5305,15 @@
     "home_odds": 2.17,
     "draw_odds": 3.44,
     "away_odds": 3.16,
-    "home_xg": 1.16,
-    "away_xg": 1.45,
-    "home_win_prob": 0.3025,
-    "draw_prob": 0.2603,
-    "away_win_prob": 0.4372,
-    "over_25_prob": 0.4836,
-    "value_home": 0,
+    "home_xg": 1.62,
+    "away_xg": 0.93,
+    "home_win_prob": 0.535,
+    "draw_prob": 0.2486,
+    "away_win_prob": 0.2164,
+    "over_25_prob": 0.4682,
+    "value_home": 0.0742,
     "value_draw": 0,
-    "value_away": 0.1208,
+    "value_away": 0,
     "details": {
       "h2h": [],
       "home_form": [
@@ -6416,15 +5378,15 @@
     "home_odds": 1.65,
     "draw_odds": 3.96,
     "away_odds": 4.85,
-    "home_xg": 1.33,
-    "away_xg": 1.12,
-    "home_win_prob": 0.4145,
-    "draw_prob": 0.2716,
-    "away_win_prob": 0.3139,
-    "over_25_prob": 0.4429,
+    "home_xg": 1.6,
+    "away_xg": 1.13,
+    "home_win_prob": 0.482,
+    "draw_prob": 0.2488,
+    "away_win_prob": 0.2692,
+    "over_25_prob": 0.513,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1078,
+    "value_away": 0.063,
     "details": {
       "h2h": [
         {
@@ -6520,43 +5482,20 @@
   },
   {
     "league": "N1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Telstar",
-    "away_team": "Groningen",
-    "home_odds": 2.99,
-    "draw_odds": 3.69,
-    "away_odds": 2.13,
-    "home_xg": 1.48,
-    "away_xg": 1.25,
-    "home_win_prob": 0.425,
-    "draw_prob": 0.2549,
-    "away_win_prob": 0.3201,
-    "over_25_prob": 0.5131,
-    "value_home": 0.0905,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "N1",
     "date": "2026-12-05 00:00",
     "home_team": "Willem II",
     "away_team": "Feyenoord",
     "home_odds": 11.28,
     "draw_odds": 7.18,
     "away_odds": 1.18,
-    "home_xg": 1.84,
-    "away_xg": 1.39,
-    "home_win_prob": 0.4803,
-    "draw_prob": 0.2279,
-    "away_win_prob": 0.2919,
-    "over_25_prob": 0.625,
-    "value_home": 0.3916,
-    "value_draw": 0.0886,
+    "home_xg": 1.37,
+    "away_xg": 1.48,
+    "home_win_prob": 0.3503,
+    "draw_prob": 0.2502,
+    "away_win_prob": 0.3995,
+    "over_25_prob": 0.5417,
+    "value_home": 0.2616,
+    "value_draw": 0.1109,
     "value_away": 0,
     "details": {
       "h2h": [],
@@ -6572,13 +5511,13 @@
     "home_odds": 3.1,
     "draw_odds": 3.87,
     "away_odds": 2.02,
-    "home_xg": 1.64,
-    "away_xg": 1.24,
-    "home_win_prob": 0.4667,
-    "draw_prob": 0.2437,
-    "away_win_prob": 0.2896,
-    "over_25_prob": 0.5486,
-    "value_home": 0.1441,
+    "home_xg": 1.67,
+    "away_xg": 0.95,
+    "home_win_prob": 0.5422,
+    "draw_prob": 0.2435,
+    "away_win_prob": 0.2143,
+    "over_25_prob": 0.4857,
+    "value_home": 0.2196,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6595,13 +5534,13 @@
     "home_odds": 2.76,
     "draw_odds": 3.81,
     "away_odds": 2.21,
-    "home_xg": 1.25,
-    "away_xg": 1.26,
-    "home_win_prob": 0.3628,
-    "draw_prob": 0.2696,
-    "away_win_prob": 0.3676,
-    "over_25_prob": 0.4584,
-    "value_home": 0,
+    "home_xg": 1.49,
+    "away_xg": 1.12,
+    "home_win_prob": 0.4566,
+    "draw_prob": 0.2583,
+    "away_win_prob": 0.2851,
+    "over_25_prob": 0.4835,
+    "value_home": 0.0943,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6618,15 +5557,15 @@
     "home_odds": 2.13,
     "draw_odds": 3.53,
     "away_odds": 3.1,
-    "home_xg": 1.11,
-    "away_xg": 1.22,
-    "home_win_prob": 0.3325,
-    "draw_prob": 0.2811,
-    "away_win_prob": 0.3864,
-    "over_25_prob": 0.4116,
+    "home_xg": 1.36,
+    "away_xg": 1.12,
+    "home_win_prob": 0.4226,
+    "draw_prob": 0.2691,
+    "away_win_prob": 0.3083,
+    "over_25_prob": 0.4507,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0638,
+    "value_away": 0,
     "details": {
       "h2h": [],
       "home_form": [],
@@ -6641,15 +5580,15 @@
     "home_odds": 1.54,
     "draw_odds": 4.55,
     "away_odds": 4.83,
-    "home_xg": 1.49,
-    "away_xg": 1.37,
-    "home_win_prob": 0.402,
-    "draw_prob": 0.2496,
-    "away_win_prob": 0.3484,
-    "over_25_prob": 0.5441,
+    "home_xg": 1.3,
+    "away_xg": 1.1,
+    "home_win_prob": 0.4108,
+    "draw_prob": 0.275,
+    "away_win_prob": 0.3142,
+    "over_25_prob": 0.43,
     "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1414,
+    "value_draw": 0.0553,
+    "value_away": 0.1071,
     "details": {
       "h2h": [],
       "home_form": [],
@@ -6664,15 +5603,15 @@
     "home_odds": 1.31,
     "draw_odds": 5.69,
     "away_odds": 7.27,
-    "home_xg": 1.29,
-    "away_xg": 1.06,
-    "home_win_prob": 0.4171,
-    "draw_prob": 0.2779,
-    "away_win_prob": 0.305,
-    "over_25_prob": 0.4169,
+    "home_xg": 1.39,
+    "away_xg": 1.31,
+    "home_win_prob": 0.3893,
+    "draw_prob": 0.2582,
+    "away_win_prob": 0.3525,
+    "over_25_prob": 0.5059,
     "value_home": 0,
-    "value_draw": 0.1021,
-    "value_away": 0.1675,
+    "value_draw": 0.0825,
+    "value_away": 0.215,
     "details": {
       "h2h": [],
       "home_form": [],
@@ -6687,13 +5626,13 @@
     "home_odds": 4.71,
     "draw_odds": 4.44,
     "away_odds": 1.56,
-    "home_xg": 1.34,
-    "away_xg": 1.18,
-    "home_win_prob": 0.4039,
-    "draw_prob": 0.2679,
-    "away_win_prob": 0.3282,
-    "over_25_prob": 0.4609,
-    "value_home": 0.1916,
+    "home_xg": 1.79,
+    "away_xg": 1.12,
+    "home_win_prob": 0.5295,
+    "draw_prob": 0.2329,
+    "away_win_prob": 0.2376,
+    "over_25_prob": 0.5552,
+    "value_home": 0.3172,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6710,66 +5649,18 @@
     "home_odds": 2.32,
     "draw_odds": 3.53,
     "away_odds": 2.75,
-    "home_xg": 1.26,
-    "away_xg": 1.04,
-    "home_win_prob": 0.4133,
-    "draw_prob": 0.2816,
-    "away_win_prob": 0.3051,
-    "over_25_prob": 0.4037,
-    "value_home": 0,
+    "home_xg": 1.76,
+    "away_xg": 1.25,
+    "home_win_prob": 0.4928,
+    "draw_prob": 0.2348,
+    "away_win_prob": 0.2724,
+    "over_25_prob": 0.578,
+    "value_home": 0.0618,
     "value_draw": 0,
     "value_away": 0,
     "details": {
       "h2h": [],
       "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "P1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Sp Lisbon",
-    "away_team": "Maritimo",
-    "home_odds": 1.15,
-    "draw_odds": 7.37,
-    "away_odds": 14.78,
-    "home_xg": 1.59,
-    "away_xg": 1.43,
-    "home_win_prob": 0.414,
-    "draw_prob": 0.2417,
-    "away_win_prob": 0.3443,
-    "over_25_prob": 0.5804,
-    "value_home": 0,
-    "value_draw": 0.106,
-    "value_away": 0.2767,
-    "details": {
-      "h2h": [],
-      "home_form": [
-        {
-          "opponent": "Gil Vicente",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Guimaraes",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Tondela",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Benfica",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Santa Clara",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Estoril",
-          "score": "3–0"
-        }
-      ],
       "away_form": []
     }
   },
@@ -6781,14 +5672,14 @@
     "home_odds": 14.19,
     "draw_odds": 7.8,
     "away_odds": 1.14,
-    "home_xg": 1.34,
-    "away_xg": 1.18,
-    "home_win_prob": 0.4039,
-    "draw_prob": 0.2679,
-    "away_win_prob": 0.3282,
-    "over_25_prob": 0.4609,
-    "value_home": 0.3334,
-    "value_draw": 0.1397,
+    "home_xg": 1.57,
+    "away_xg": 1.27,
+    "home_win_prob": 0.4431,
+    "draw_prob": 0.248,
+    "away_win_prob": 0.309,
+    "over_25_prob": 0.5393,
+    "value_home": 0.3726,
+    "value_draw": 0.1198,
     "value_away": 0,
     "details": {
       "h2h": [
@@ -6879,13 +5770,13 @@
     "home_odds": 7.34,
     "draw_odds": 4.24,
     "away_odds": 1.42,
-    "home_xg": 1.49,
-    "away_xg": 1.25,
-    "home_win_prob": 0.4275,
-    "draw_prob": 0.2542,
-    "away_win_prob": 0.3183,
-    "over_25_prob": 0.5155,
-    "value_home": 0.2913,
+    "home_xg": 1.45,
+    "away_xg": 1.38,
+    "home_win_prob": 0.39,
+    "draw_prob": 0.2514,
+    "away_win_prob": 0.3586,
+    "over_25_prob": 0.537,
+    "value_home": 0.2538,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6977,15 +5868,15 @@
     "home_odds": 1.55,
     "draw_odds": 3.91,
     "away_odds": 5.55,
-    "home_xg": 1.5,
-    "away_xg": 1.13,
-    "home_win_prob": 0.4569,
-    "draw_prob": 0.2572,
-    "away_win_prob": 0.2859,
-    "over_25_prob": 0.4885,
+    "home_xg": 1.48,
+    "away_xg": 1.19,
+    "home_win_prob": 0.4382,
+    "draw_prob": 0.257,
+    "away_win_prob": 0.3048,
+    "over_25_prob": 0.4984,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1058,
+    "value_away": 0.1247,
     "details": {
       "h2h": [
         {
@@ -7087,13 +5978,13 @@
     "home_odds": 2.76,
     "draw_odds": 3.21,
     "away_odds": 2.46,
-    "home_xg": 1.72,
-    "away_xg": 1.38,
-    "home_win_prob": 0.4551,
-    "draw_prob": 0.2355,
-    "away_win_prob": 0.3094,
-    "over_25_prob": 0.5978,
-    "value_home": 0.0928,
+    "home_xg": 1.57,
+    "away_xg": 1.03,
+    "home_win_prob": 0.4981,
+    "draw_prob": 0.2529,
+    "away_win_prob": 0.249,
+    "over_25_prob": 0.4809,
+    "value_home": 0.1358,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -7197,13 +6088,13 @@
     "home_odds": 2.2,
     "draw_odds": 3.26,
     "away_odds": 3.15,
-    "home_xg": 2.02,
-    "away_xg": 1.39,
-    "home_win_prob": 0.5193,
-    "draw_prob": 0.2164,
-    "away_win_prob": 0.2643,
-    "over_25_prob": 0.6604,
-    "value_home": 0.0648,
+    "home_xg": 1.72,
+    "away_xg": 1.07,
+    "home_win_prob": 0.525,
+    "draw_prob": 0.2389,
+    "away_win_prob": 0.236,
+    "over_25_prob": 0.5272,
+    "value_home": 0.0705,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -7307,13 +6198,13 @@
     "home_odds": 3.32,
     "draw_odds": 3.45,
     "away_odds": 2.04,
-    "home_xg": 1.19,
-    "away_xg": 0.96,
-    "home_win_prob": 0.4118,
-    "draw_prob": 0.2928,
-    "away_win_prob": 0.2953,
-    "over_25_prob": 0.3637,
-    "value_home": 0.1106,
+    "home_xg": 1.91,
+    "away_xg": 1.81,
+    "home_win_prob": 0.4114,
+    "draw_prob": 0.2165,
+    "away_win_prob": 0.3721,
+    "over_25_prob": 0.7162,
+    "value_home": 0.1102,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -7417,15 +6308,15 @@
     "home_odds": 2.0,
     "draw_odds": 3.26,
     "away_odds": 3.71,
-    "home_xg": 1.24,
-    "away_xg": 1.26,
-    "home_win_prob": 0.3601,
-    "draw_prob": 0.2702,
-    "away_win_prob": 0.3697,
-    "over_25_prob": 0.4558,
+    "home_xg": 1.38,
+    "away_xg": 1.46,
+    "home_win_prob": 0.3566,
+    "draw_prob": 0.2509,
+    "away_win_prob": 0.3925,
+    "over_25_prob": 0.5394,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1001,
+    "value_away": 0.123,
     "details": {
       "h2h": [],
       "home_form": [
@@ -7465,15 +6356,15 @@
     "home_odds": 1.91,
     "draw_odds": 3.34,
     "away_odds": 3.89,
-    "home_xg": 1.62,
-    "away_xg": 1.59,
-    "home_win_prob": 0.3891,
-    "draw_prob": 0.2345,
-    "away_win_prob": 0.3764,
-    "over_25_prob": 0.6211,
+    "home_xg": 1.0,
+    "away_xg": 1.32,
+    "home_win_prob": 0.2829,
+    "draw_prob": 0.2778,
+    "away_win_prob": 0.4394,
+    "over_25_prob": 0.4089,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1194,
+    "value_away": 0.1823,
     "details": {
       "h2h": [
         {
@@ -7545,116 +6436,18 @@
   },
   {
     "league": "SP1",
-    "date": "2026-12-04 00:00",
-    "home_team": "Alaves",
-    "away_team": "Espanol",
-    "home_odds": 1.93,
-    "draw_odds": 3.38,
-    "away_odds": 3.98,
-    "home_xg": 1.33,
-    "away_xg": 1.31,
-    "home_win_prob": 0.3737,
-    "draw_prob": 0.2618,
-    "away_win_prob": 0.3645,
-    "over_25_prob": 0.4911,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1132,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-30",
-          "home": "Espanol",
-          "away": "Alaves",
-          "score": "1–2"
-        },
-        {
-          "date": "2025-11-02",
-          "home": "Alaves",
-          "away": "Espanol",
-          "score": "2–1"
-        },
-        {
-          "date": "2025-02-22",
-          "home": "Alaves",
-          "away": "Espanol",
-          "score": "0–1"
-        },
-        {
-          "date": "2024-09-14",
-          "home": "Espanol",
-          "away": "Alaves",
-          "score": "3–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Vallecano",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Barcelona",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Ath Bilbao",
-          "score": "2–4"
-        },
-        {
-          "opponent": "Mallorca",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Osasuna",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Villarreal",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Osasuna",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Sevilla",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Vallecano",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Barcelona",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Betis",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Mallorca",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP1",
     "date": "2026-12-05 00:00",
     "home_team": "Santander",
     "away_team": "La Coruna",
     "home_odds": 2.3,
     "draw_odds": 3.71,
     "away_odds": 2.77,
-    "home_xg": 1.57,
-    "away_xg": 1.12,
-    "home_win_prob": 0.4769,
-    "draw_prob": 0.2515,
-    "away_win_prob": 0.2716,
-    "over_25_prob": 0.5032,
+    "home_xg": 1.47,
+    "away_xg": 1.31,
+    "home_win_prob": 0.4096,
+    "draw_prob": 0.2532,
+    "away_win_prob": 0.3372,
+    "over_25_prob": 0.5252,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -7747,15 +6540,15 @@
     "home_odds": 1.77,
     "draw_odds": 3.77,
     "away_odds": 4.26,
-    "home_xg": 1.51,
-    "away_xg": 1.48,
-    "home_win_prob": 0.3846,
-    "draw_prob": 0.2439,
-    "away_win_prob": 0.3715,
-    "over_25_prob": 0.5738,
+    "home_xg": 1.48,
+    "away_xg": 0.87,
+    "home_win_prob": 0.5145,
+    "draw_prob": 0.2641,
+    "away_win_prob": 0.2214,
+    "over_25_prob": 0.4167,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1368,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -7833,15 +6626,15 @@
     "home_odds": 1.77,
     "draw_odds": 4.18,
     "away_odds": 3.83,
-    "home_xg": 1.51,
-    "away_xg": 1.3,
-    "home_win_prob": 0.4217,
-    "draw_prob": 0.2511,
-    "away_win_prob": 0.3272,
-    "over_25_prob": 0.5323,
+    "home_xg": 1.49,
+    "away_xg": 1.42,
+    "home_win_prob": 0.3918,
+    "draw_prob": 0.2475,
+    "away_win_prob": 0.3607,
+    "over_25_prob": 0.5557,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0661,
+    "value_away": 0.0996,
     "details": {
       "h2h": [
         {
@@ -7943,15 +6736,15 @@
     "home_odds": 1.15,
     "draw_odds": 8.47,
     "away_odds": 13.31,
-    "home_xg": 1.18,
-    "away_xg": 1.31,
-    "home_win_prob": 0.334,
-    "draw_prob": 0.2702,
-    "away_win_prob": 0.3959,
-    "over_25_prob": 0.4533,
+    "home_xg": 1.26,
+    "away_xg": 1.55,
+    "home_win_prob": 0.31,
+    "draw_prob": 0.2497,
+    "away_win_prob": 0.4403,
+    "over_25_prob": 0.5322,
     "value_home": 0,
-    "value_draw": 0.1521,
-    "value_away": 0.3207,
+    "value_draw": 0.1316,
+    "value_away": 0.3652,
     "details": {
       "h2h": [
         {
@@ -8053,15 +6846,15 @@
     "home_odds": 2.01,
     "draw_odds": 3.41,
     "away_odds": 3.63,
-    "home_xg": 1.91,
-    "away_xg": 1.24,
-    "home_win_prob": 0.5288,
-    "draw_prob": 0.2237,
-    "away_win_prob": 0.2475,
-    "over_25_prob": 0.6081,
+    "home_xg": 1.54,
+    "away_xg": 1.35,
+    "home_win_prob": 0.4185,
+    "draw_prob": 0.2474,
+    "away_win_prob": 0.3341,
+    "over_25_prob": 0.551,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0586,
     "details": {
       "h2h": [
         {
@@ -8139,13 +6932,13 @@
     "home_odds": 5.03,
     "draw_odds": 4.51,
     "away_odds": 1.54,
-    "home_xg": 1.41,
-    "away_xg": 1.37,
-    "home_win_prob": 0.382,
-    "draw_prob": 0.2541,
-    "away_win_prob": 0.3639,
-    "over_25_prob": 0.5252,
-    "value_home": 0.1832,
+    "home_xg": 1.57,
+    "away_xg": 0.87,
+    "home_win_prob": 0.5377,
+    "draw_prob": 0.2539,
+    "away_win_prob": 0.2084,
+    "over_25_prob": 0.44,
+    "value_home": 0.3388,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -8249,12 +7042,12 @@
     "home_odds": 2.44,
     "draw_odds": 2.9,
     "away_odds": 3.16,
-    "home_xg": 1.23,
-    "away_xg": 1.12,
-    "home_win_prob": 0.387,
-    "draw_prob": 0.2797,
-    "away_win_prob": 0.3333,
-    "over_25_prob": 0.4169,
+    "home_xg": 1.61,
+    "away_xg": 1.26,
+    "home_win_prob": 0.455,
+    "draw_prob": 0.2454,
+    "away_win_prob": 0.2996,
+    "over_25_prob": 0.5463,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -8359,15 +7152,15 @@
     "home_odds": 1.6,
     "draw_odds": 4.31,
     "away_odds": 4.77,
-    "home_xg": 1.58,
-    "away_xg": 1.22,
-    "home_win_prob": 0.4566,
-    "draw_prob": 0.2486,
-    "away_win_prob": 0.2949,
-    "over_25_prob": 0.5298,
+    "home_xg": 1.47,
+    "away_xg": 1.48,
+    "home_win_prob": 0.3749,
+    "draw_prob": 0.2458,
+    "away_win_prob": 0.3793,
+    "over_25_prob": 0.5648,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0852,
+    "value_away": 0.1697,
     "details": {
       "h2h": [
         {
@@ -8469,15 +7262,15 @@
     "home_odds": 1.42,
     "draw_odds": 4.51,
     "away_odds": 6.98,
-    "home_xg": 1.5,
-    "away_xg": 1.02,
-    "home_win_prob": 0.4827,
-    "draw_prob": 0.2597,
-    "away_win_prob": 0.2576,
-    "over_25_prob": 0.4608,
+    "home_xg": 1.45,
+    "away_xg": 1.53,
+    "home_win_prob": 0.3604,
+    "draw_prob": 0.2442,
+    "away_win_prob": 0.3955,
+    "over_25_prob": 0.5715,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1143,
+    "value_away": 0.2522,
     "details": {
       "h2h": [],
       "home_form": [
@@ -8542,13 +7335,13 @@
     "home_odds": 2.2,
     "draw_odds": 3.35,
     "away_odds": 2.96,
-    "home_xg": 1.64,
-    "away_xg": 0.97,
-    "home_win_prob": 0.53,
-    "draw_prob": 0.2465,
-    "away_win_prob": 0.2235,
-    "over_25_prob": 0.4832,
-    "value_home": 0.0755,
+    "home_xg": 1.8,
+    "away_xg": 1.49,
+    "home_win_prob": 0.4502,
+    "draw_prob": 0.2286,
+    "away_win_prob": 0.3211,
+    "over_25_prob": 0.6373,
+    "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -8628,12 +7421,12 @@
     "home_odds": 2.62,
     "draw_odds": 3.09,
     "away_odds": 2.58,
-    "home_xg": 1.48,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4037,
-    "draw_prob": 0.251,
-    "away_win_prob": 0.3453,
-    "over_25_prob": 0.537,
+    "home_xg": 1.22,
+    "away_xg": 1.06,
+    "home_win_prob": 0.3975,
+    "draw_prob": 0.2841,
+    "away_win_prob": 0.3184,
+    "over_25_prob": 0.3984,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -8676,15 +7469,15 @@
     "home_odds": 2.12,
     "draw_odds": 3.29,
     "away_odds": 3.16,
-    "home_xg": 1.4,
-    "away_xg": 1.33,
-    "home_win_prob": 0.3877,
-    "draw_prob": 0.2566,
-    "away_win_prob": 0.3557,
-    "over_25_prob": 0.5132,
+    "home_xg": 1.33,
+    "away_xg": 1.76,
+    "home_win_prob": 0.2911,
+    "draw_prob": 0.2338,
+    "away_win_prob": 0.4751,
+    "over_25_prob": 0.5956,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.1587,
     "details": {
       "h2h": [
         {
@@ -8762,13 +7555,13 @@
     "home_odds": 2.05,
     "draw_odds": 3.03,
     "away_odds": 3.59,
-    "home_xg": 1.99,
-    "away_xg": 1.37,
-    "home_win_prob": 0.5173,
-    "draw_prob": 0.2183,
-    "away_win_prob": 0.2644,
-    "over_25_prob": 0.6507,
-    "value_home": 0,
+    "home_xg": 1.82,
+    "away_xg": 1.05,
+    "home_win_prob": 0.5529,
+    "draw_prob": 0.2299,
+    "away_win_prob": 0.2172,
+    "over_25_prob": 0.5458,
+    "value_home": 0.0651,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -8860,13 +7653,13 @@
     "home_odds": 4.03,
     "draw_odds": 3.6,
     "away_odds": 1.76,
-    "home_xg": 1.75,
-    "away_xg": 1.2,
-    "home_win_prob": 0.5018,
-    "draw_prob": 0.2359,
-    "away_win_prob": 0.2623,
-    "over_25_prob": 0.5644,
-    "value_home": 0.2536,
+    "home_xg": 1.4,
+    "away_xg": 1.39,
+    "home_win_prob": 0.3754,
+    "draw_prob": 0.2536,
+    "away_win_prob": 0.3709,
+    "over_25_prob": 0.5276,
+    "value_home": 0.1273,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -8908,15 +7701,15 @@
     "home_odds": 1.69,
     "draw_odds": 3.7,
     "away_odds": 4.36,
-    "home_xg": 1.13,
-    "away_xg": 1.31,
-    "home_win_prob": 0.3204,
-    "draw_prob": 0.2727,
-    "away_win_prob": 0.4068,
-    "over_25_prob": 0.4404,
+    "home_xg": 1.53,
+    "away_xg": 1.15,
+    "home_win_prob": 0.4599,
+    "draw_prob": 0.2542,
+    "away_win_prob": 0.2859,
+    "over_25_prob": 0.5008,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1775,
+    "value_away": 0.0565,
     "details": {
       "h2h": [
         {
@@ -9006,13 +7799,13 @@
     "home_odds": 2.76,
     "draw_odds": 3.38,
     "away_odds": 2.29,
-    "home_xg": 1.66,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4474,
-    "draw_prob": 0.2399,
-    "away_win_prob": 0.3126,
-    "over_25_prob": 0.5781,
-    "value_home": 0.0851,
+    "home_xg": 1.62,
+    "away_xg": 1.79,
+    "home_win_prob": 0.3521,
+    "draw_prob": 0.2261,
+    "away_win_prob": 0.4218,
+    "over_25_prob": 0.6609,
+    "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -9092,15 +7885,15 @@
     "home_odds": 2.23,
     "draw_odds": 3.17,
     "away_odds": 3.02,
-    "home_xg": 1.19,
-    "away_xg": 1.42,
-    "home_win_prob": 0.3157,
-    "draw_prob": 0.2615,
-    "away_win_prob": 0.4228,
-    "over_25_prob": 0.4836,
-    "value_home": 0,
+    "home_xg": 1.59,
+    "away_xg": 0.98,
+    "home_win_prob": 0.5152,
+    "draw_prob": 0.2515,
+    "away_win_prob": 0.2333,
+    "over_25_prob": 0.4733,
+    "value_home": 0.0668,
     "value_draw": 0,
-    "value_away": 0.0916,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -9190,12 +7983,12 @@
     "home_odds": 1.68,
     "draw_odds": 3.7,
     "away_odds": 4.37,
-    "home_xg": 1.59,
-    "away_xg": 0.86,
-    "home_win_prob": 0.5452,
-    "draw_prob": 0.2516,
-    "away_win_prob": 0.2031,
-    "over_25_prob": 0.4426,
+    "home_xg": 2.02,
+    "away_xg": 1.2,
+    "home_win_prob": 0.5615,
+    "draw_prob": 0.215,
+    "away_win_prob": 0.2235,
+    "over_25_prob": 0.6224,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -9276,15 +8069,15 @@
     "home_odds": 1.77,
     "draw_odds": 3.41,
     "away_odds": 4.17,
-    "home_xg": 1.28,
-    "away_xg": 1.34,
-    "home_win_prob": 0.3546,
-    "draw_prob": 0.2628,
-    "away_win_prob": 0.3826,
-    "over_25_prob": 0.4861,
+    "home_xg": 1.3,
+    "away_xg": 1.38,
+    "home_win_prob": 0.3519,
+    "draw_prob": 0.2593,
+    "away_win_prob": 0.3888,
+    "over_25_prob": 0.501,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1427,
+    "value_away": 0.149,
     "details": {
       "h2h": [
         {
@@ -9374,15 +8167,15 @@
     "home_odds": 1.71,
     "draw_odds": 3.86,
     "away_odds": 3.93,
-    "home_xg": 1.33,
-    "away_xg": 1.6,
-    "home_win_prob": 0.3184,
-    "draw_prob": 0.2443,
-    "away_win_prob": 0.4374,
-    "over_25_prob": 0.5602,
+    "home_xg": 1.47,
+    "away_xg": 1.24,
+    "home_win_prob": 0.4246,
+    "draw_prob": 0.2559,
+    "away_win_prob": 0.3194,
+    "over_25_prob": 0.5083,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1829,
+    "value_away": 0.065,
     "details": {
       "h2h": [
         {
