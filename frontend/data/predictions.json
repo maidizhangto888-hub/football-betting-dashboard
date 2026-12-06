@@ -1,644 +1,20 @@
 [
   {
     "league": "D1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Augsburg",
-    "away_team": "FC Koln",
-    "home_odds": 2.0,
-    "draw_odds": 3.9,
-    "away_odds": 3.21,
-    "home_xg": 1.48,
-    "away_xg": 1.48,
-    "home_win_prob": 0.3774,
-    "draw_prob": 0.2453,
-    "away_win_prob": 0.3774,
-    "over_25_prob": 0.567,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.0658,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-27",
-          "home": "Augsburg",
-          "away": "FC Koln",
-          "score": "2–0"
-        },
-        {
-          "date": "2025-10-18",
-          "home": "FC Koln",
-          "away": "Augsburg",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-03-31",
-          "home": "Augsburg",
-          "away": "FC Koln",
-          "score": "1–1"
-        },
-        {
-          "date": "2023-11-04",
-          "home": "FC Koln",
-          "away": "Augsburg",
-          "score": "1–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "M'gladbach",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Ein Frankfurt",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Hoffenheim",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Stuttgart",
-          "score": "2–5"
-        },
-        {
-          "opponent": "FC Koln",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Heidenheim",
-          "score": "1–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Bayern Munich",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Union Berlin",
-          "score": "2–2"
-        },
-        {
-          "opponent": "St Pauli",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Ein Frankfurt",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Hamburg",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Augsburg",
-          "score": "2–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Freiburg",
-    "away_team": "Hoffenheim",
-    "home_odds": 1.82,
-    "draw_odds": 3.93,
-    "away_odds": 3.78,
-    "home_xg": 1.23,
-    "away_xg": 1.16,
-    "home_win_prob": 0.3784,
-    "draw_prob": 0.2772,
-    "away_win_prob": 0.3444,
-    "over_25_prob": 0.4274,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.0799,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-14",
-          "home": "Hoffenheim",
-          "away": "Freiburg",
-          "score": "3–0"
-        },
-        {
-          "date": "2025-09-28",
-          "home": "Freiburg",
-          "away": "Hoffenheim",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-04-19",
-          "home": "Freiburg",
-          "away": "Hoffenheim",
-          "score": "3–2"
-        },
-        {
-          "date": "2024-12-08",
-          "home": "Hoffenheim",
-          "away": "Freiburg",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-01-20",
-          "home": "Freiburg",
-          "away": "Hoffenheim",
-          "score": "3–2"
-        },
-        {
-          "date": "2023-08-19",
-          "home": "Hoffenheim",
-          "away": "Freiburg",
-          "score": "1–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "RB Leipzig",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Wolfsburg",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Heidenheim",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Bayern Munich",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Union Berlin",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Leverkusen",
-          "score": "3–3"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "M'gladbach",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Hamburg",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Augsburg",
-          "score": "2–2"
-        },
-        {
-          "opponent": "RB Leipzig",
-          "score": "5–0"
-        },
-        {
-          "opponent": "Heidenheim",
-          "score": "2–4"
-        },
-        {
-          "opponent": "FC Koln",
-          "score": "2–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Leverkusen",
-    "away_team": "M'gladbach",
-    "home_odds": 1.29,
-    "draw_odds": 6.13,
-    "away_odds": 7.95,
-    "home_xg": 1.47,
-    "away_xg": 1.48,
-    "home_win_prob": 0.3749,
-    "draw_prob": 0.2458,
-    "away_win_prob": 0.3793,
-    "over_25_prob": 0.5648,
-    "value_home": 0,
-    "value_draw": 0.0826,
-    "value_away": 0.2535,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-07",
-          "home": "M'gladbach",
-          "away": "Leverkusen",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-09-21",
-          "home": "Leverkusen",
-          "away": "M'gladbach",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-01-18",
-          "home": "Leverkusen",
-          "away": "M'gladbach",
-          "score": "3–1"
-        },
-        {
-          "date": "2024-08-23",
-          "home": "M'gladbach",
-          "away": "Leverkusen",
-          "score": "2–3"
-        },
-        {
-          "date": "2024-01-27",
-          "home": "Leverkusen",
-          "away": "M'gladbach",
-          "score": "0–0"
-        },
-        {
-          "date": "2023-08-26",
-          "home": "M'gladbach",
-          "away": "Leverkusen",
-          "score": "0–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Hamburg",
-          "score": "1–1"
-        },
-        {
-          "opponent": "RB Leipzig",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Augsburg",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Wolfsburg",
-          "score": "6–3"
-        },
-        {
-          "opponent": "Bayern Munich",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Mainz",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Augsburg",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Wolfsburg",
-          "score": "0–0"
-        },
-        {
-          "opponent": "RB Leipzig",
-          "score": "1–0"
-        },
-        {
-          "opponent": "FC Koln",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Bayern Munich",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Freiburg",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
-    "date": "2026-12-05 00:00",
-    "home_team": "RB Leipzig",
-    "away_team": "Mainz",
-    "home_odds": 1.51,
-    "draw_odds": 4.77,
-    "away_odds": 5.08,
-    "home_xg": 1.74,
-    "away_xg": 1.07,
-    "home_win_prob": 0.5297,
-    "draw_prob": 0.2371,
-    "away_win_prob": 0.2331,
-    "over_25_prob": 0.5319,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-31",
-          "home": "RB Leipzig",
-          "away": "Mainz",
-          "score": "1–2"
-        },
-        {
-          "date": "2025-09-13",
-          "home": "Mainz",
-          "away": "RB Leipzig",
-          "score": "0–1"
-        },
-        {
-          "date": "2025-03-01",
-          "home": "RB Leipzig",
-          "away": "Mainz",
-          "score": "1–2"
-        },
-        {
-          "date": "2024-10-19",
-          "home": "Mainz",
-          "away": "RB Leipzig",
-          "score": "0–2"
-        },
-        {
-          "date": "2024-03-30",
-          "home": "RB Leipzig",
-          "away": "Mainz",
-          "score": "0–0"
-        },
-        {
-          "date": "2023-11-04",
-          "home": "Mainz",
-          "away": "RB Leipzig",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "St Pauli",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Union Berlin",
-          "score": "3–1"
-        },
-        {
-          "opponent": "M'gladbach",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Hoffenheim",
-          "score": "5–0"
-        },
-        {
-          "opponent": "Augsburg",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Dortmund",
-          "score": "2–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Heidenheim",
-          "score": "0–2"
-        },
-        {
-          "opponent": "St Pauli",
-          "score": "1–2"
-        },
-        {
-          "opponent": "M'gladbach",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Hoffenheim",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Werder Bremen",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Leverkusen",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Union Berlin",
-    "away_team": "Hamburg",
-    "home_odds": 2.42,
-    "draw_odds": 3.37,
-    "away_odds": 2.79,
-    "home_xg": 1.35,
-    "away_xg": 1.05,
-    "home_win_prob": 0.4359,
-    "draw_prob": 0.2729,
-    "away_win_prob": 0.2912,
-    "over_25_prob": 0.4299,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-14",
-          "home": "Hamburg",
-          "away": "Union Berlin",
-          "score": "3–2"
-        },
-        {
-          "date": "2025-09-28",
-          "home": "Union Berlin",
-          "away": "Hamburg",
-          "score": "0–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Augsburg",
-          "score": "4–0"
-        },
-        {
-          "opponent": "FC Koln",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Wolfsburg",
-          "score": "1–2"
-        },
-        {
-          "opponent": "St Pauli",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Werder Bremen",
-          "score": "1–4"
-        },
-        {
-          "opponent": "Leverkusen",
-          "score": "1–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Leverkusen",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Ein Frankfurt",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Werder Bremen",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Stuttgart",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Dortmund",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Wolfsburg",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Ein Frankfurt",
-    "away_team": "Werder Bremen",
-    "home_odds": 2.04,
-    "draw_odds": 3.87,
-    "away_odds": 3.12,
-    "home_xg": 1.51,
-    "away_xg": 1.36,
-    "home_win_prob": 0.409,
-    "draw_prob": 0.2488,
-    "away_win_prob": 0.3421,
-    "over_25_prob": 0.5464,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-16",
-          "home": "Werder Bremen",
-          "away": "Ein Frankfurt",
-          "score": "3–3"
-        },
-        {
-          "date": "2025-08-23",
-          "home": "Ein Frankfurt",
-          "away": "Werder Bremen",
-          "score": "4–1"
-        },
-        {
-          "date": "2025-04-05",
-          "home": "Werder Bremen",
-          "away": "Ein Frankfurt",
-          "score": "2–0"
-        },
-        {
-          "date": "2024-11-23",
-          "home": "Ein Frankfurt",
-          "away": "Werder Bremen",
-          "score": "1–0"
-        },
-        {
-          "date": "2024-04-05",
-          "home": "Ein Frankfurt",
-          "away": "Werder Bremen",
-          "score": "1–1"
-        },
-        {
-          "date": "2023-11-12",
-          "home": "Werder Bremen",
-          "away": "Ein Frankfurt",
-          "score": "2–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Stuttgart",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Hamburg",
-          "score": "1–2"
-        },
-        {
-          "opponent": "RB Leipzig",
-          "score": "1–3"
-        },
-        {
-          "opponent": "FC Koln",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Heidenheim",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Freiburg",
-          "score": "2–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Hoffenheim",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Stuttgart",
-          "score": "1–1"
-        },
-        {
-          "opponent": "FC Koln",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Wolfsburg",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Union Berlin",
-          "score": "1–4"
-        },
-        {
-          "opponent": "St Pauli",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D1",
     "date": "2026-12-06 00:00",
     "home_team": "Schalke 04",
     "away_team": "Dortmund",
     "home_odds": 4.8,
     "draw_odds": 4.19,
     "away_odds": 1.61,
-    "home_xg": 0.91,
-    "away_xg": 1.22,
-    "home_win_prob": 0.2752,
-    "draw_prob": 0.2923,
-    "away_win_prob": 0.4325,
-    "over_25_prob": 0.3583,
-    "value_home": 0.0669,
-    "value_draw": 0.0537,
+    "home_xg": 1.61,
+    "away_xg": 1.18,
+    "home_win_prob": 0.4729,
+    "draw_prob": 0.2471,
+    "away_win_prob": 0.2799,
+    "over_25_prob": 0.5274,
+    "value_home": 0.2646,
+    "value_draw": 0,
     "value_away": 0,
     "details": {
       "h2h": [],
@@ -704,13 +80,13 @@
     "home_odds": 3.5,
     "draw_odds": 4.2,
     "away_odds": 1.84,
-    "home_xg": 1.63,
-    "away_xg": 1.37,
-    "home_win_prob": 0.436,
-    "draw_prob": 0.2413,
-    "away_win_prob": 0.3227,
-    "over_25_prob": 0.5759,
-    "value_home": 0.1503,
+    "home_xg": 1.85,
+    "away_xg": 1.15,
+    "home_win_prob": 0.5361,
+    "draw_prob": 0.228,
+    "away_win_prob": 0.2359,
+    "over_25_prob": 0.5755,
+    "value_home": 0.2504,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -771,422 +147,18 @@
   },
   {
     "league": "D2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Kaiserslautern",
-    "away_team": "Greuther Furth",
-    "home_odds": 1.89,
-    "draw_odds": 3.59,
-    "away_odds": 3.55,
-    "home_xg": 1.76,
-    "away_xg": 1.12,
-    "home_win_prob": 0.5226,
-    "draw_prob": 0.2354,
-    "away_win_prob": 0.242,
-    "over_25_prob": 0.5483,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-14",
-          "home": "Kaiserslautern",
-          "away": "Greuther Furth",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-09-14",
-          "home": "Greuther Furth",
-          "away": "Kaiserslautern",
-          "score": "0–3"
-        },
-        {
-          "date": "2025-01-24",
-          "home": "Greuther Furth",
-          "away": "Kaiserslautern",
-          "score": "2–4"
-        },
-        {
-          "date": "2024-08-09",
-          "home": "Kaiserslautern",
-          "away": "Greuther Furth",
-          "score": "2–2"
-        },
-        {
-          "date": "2024-04-12",
-          "home": "Greuther Furth",
-          "away": "Kaiserslautern",
-          "score": "2–1"
-        },
-        {
-          "date": "2023-11-04",
-          "home": "Kaiserslautern",
-          "away": "Greuther Furth",
-          "score": "0–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Bielefeld",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Braunschweig",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Fortuna Dusseldorf",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Karlsruhe",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Paderborn",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Greuther Furth",
-          "score": "1–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Hertha",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Bochum",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Preußen Münster",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Karlsruhe",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Hannover",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Kaiserslautern",
-          "score": "1–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Karlsruhe",
-    "away_team": "Holstein Kiel",
-    "home_odds": 2.57,
-    "draw_odds": 3.53,
-    "away_odds": 2.41,
-    "home_xg": 1.08,
-    "away_xg": 1.13,
-    "home_win_prob": 0.3422,
-    "draw_prob": 0.2905,
-    "away_win_prob": 0.3673,
-    "over_25_prob": 0.3798,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-21",
-          "home": "Karlsruhe",
-          "away": "Holstein Kiel",
-          "score": "3–1"
-        },
-        {
-          "date": "2025-09-21",
-          "home": "Holstein Kiel",
-          "away": "Karlsruhe",
-          "score": "3–0"
-        },
-        {
-          "date": "2024-03-09",
-          "home": "Holstein Kiel",
-          "away": "Karlsruhe",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-09-30",
-          "home": "Karlsruhe",
-          "away": "Holstein Kiel",
-          "score": "0–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Bochum",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Darmstadt",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Hannover",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Bielefeld",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Greuther Furth",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Dresden",
-          "score": "3–3"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Dresden",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Hertha",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Fortuna Dusseldorf",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Bochum",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Darmstadt",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Karlsruhe",
-          "score": "3–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Nurnberg",
-    "away_team": "Bochum",
-    "home_odds": 2.06,
-    "draw_odds": 3.51,
-    "away_odds": 3.13,
-    "home_xg": 1.32,
-    "away_xg": 1.16,
-    "home_win_prob": 0.4029,
-    "draw_prob": 0.2704,
-    "away_win_prob": 0.3267,
-    "over_25_prob": 0.4507,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-20",
-          "home": "Bochum",
-          "away": "Nurnberg",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-09-20",
-          "home": "Nurnberg",
-          "away": "Bochum",
-          "score": "2–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Schalke 04",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Magdeburg",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Dresden",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Kaiserslautern",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Fortuna Dusseldorf",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Karlsruhe",
-          "score": "5–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Karlsruhe",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Bielefeld",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Dresden",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Magdeburg",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Hertha",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Fortuna Dusseldorf",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Hannover",
-    "away_team": "Hertha",
-    "home_odds": 2.83,
-    "draw_odds": 3.5,
-    "away_odds": 2.22,
-    "home_xg": 1.84,
-    "away_xg": 1.15,
-    "home_win_prob": 0.5339,
-    "draw_prob": 0.2288,
-    "away_win_prob": 0.2373,
-    "over_25_prob": 0.5732,
-    "value_home": 0.1805,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-14",
-          "home": "Hertha",
-          "away": "Hannover",
-          "score": "2–3"
-        },
-        {
-          "date": "2025-09-13",
-          "home": "Hannover",
-          "away": "Hertha",
-          "score": "0–3"
-        },
-        {
-          "date": "2025-05-18",
-          "home": "Hertha",
-          "away": "Hannover",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-12-22",
-          "home": "Hannover",
-          "away": "Hertha",
-          "score": "0–0"
-        },
-        {
-          "date": "2024-04-26",
-          "home": "Hertha",
-          "away": "Hannover",
-          "score": "1–1"
-        },
-        {
-          "date": "2023-11-24",
-          "home": "Hannover",
-          "away": "Hertha",
-          "score": "2–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Nurnberg",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Preußen Münster",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Paderborn",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Elversberg",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Braunschweig",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Greuther Furth",
-          "score": "1–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Bielefeld",
-          "score": "6–1"
-        },
-        {
-          "opponent": "Magdeburg",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Braunschweig",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Dresden",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Fortuna Dusseldorf",
-          "score": "2–5"
-        },
-        {
-          "opponent": "Preußen Münster",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "D2",
     "date": "2026-12-06 00:00",
     "home_team": "Darmstadt",
     "away_team": "Braunschweig",
     "home_odds": 2.36,
     "draw_odds": 3.48,
     "away_odds": 2.65,
-    "home_xg": 1.33,
-    "away_xg": 1.23,
-    "home_win_prob": 0.3905,
-    "draw_prob": 0.2661,
-    "away_win_prob": 0.3434,
-    "over_25_prob": 0.4711,
+    "home_xg": 1.64,
+    "away_xg": 1.3,
+    "home_win_prob": 0.4535,
+    "draw_prob": 0.2424,
+    "away_win_prob": 0.3041,
+    "over_25_prob": 0.5624,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -1279,12 +251,12 @@
     "home_odds": 2.09,
     "draw_odds": 3.59,
     "away_odds": 3.02,
-    "home_xg": 1.47,
-    "away_xg": 1.16,
-    "home_win_prob": 0.4424,
-    "draw_prob": 0.2587,
-    "away_win_prob": 0.2989,
-    "over_25_prob": 0.4885,
+    "home_xg": 2.01,
+    "away_xg": 1.48,
+    "home_win_prob": 0.498,
+    "draw_prob": 0.2169,
+    "away_win_prob": 0.2851,
+    "over_25_prob": 0.6755,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -1377,12 +349,12 @@
     "home_odds": 1.72,
     "draw_odds": 3.98,
     "away_odds": 3.87,
-    "home_xg": 1.58,
-    "away_xg": 1.1,
-    "home_win_prob": 0.484,
-    "draw_prob": 0.251,
-    "away_win_prob": 0.265,
-    "over_25_prob": 0.5008,
+    "home_xg": 1.65,
+    "away_xg": 1.27,
+    "home_win_prob": 0.4625,
+    "draw_prob": 0.2424,
+    "away_win_prob": 0.2952,
+    "over_25_prob": 0.5578,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -1444,690 +416,18 @@
   },
   {
     "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Chelsea",
-    "away_team": "Liverpool",
-    "home_odds": 3.26,
-    "draw_odds": 3.79,
-    "away_odds": 2.03,
-    "home_xg": 1.18,
-    "away_xg": 1.24,
-    "home_win_prob": 0.3479,
-    "draw_prob": 0.2753,
-    "away_win_prob": 0.3768,
-    "over_25_prob": 0.4352,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-05-09",
-          "home": "Liverpool",
-          "away": "Chelsea",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-10-04",
-          "home": "Chelsea",
-          "away": "Liverpool",
-          "score": "2–1"
-        },
-        {
-          "date": "2025-05-04",
-          "home": "Chelsea",
-          "away": "Liverpool",
-          "score": "3–1"
-        },
-        {
-          "date": "2024-10-20",
-          "home": "Liverpool",
-          "away": "Chelsea",
-          "score": "2–1"
-        },
-        {
-          "date": "2024-01-31",
-          "home": "Liverpool",
-          "away": "Chelsea",
-          "score": "4–1"
-        },
-        {
-          "date": "2023-08-13",
-          "home": "Chelsea",
-          "away": "Liverpool",
-          "score": "1–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Tottenham",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Nott'm Forest",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Man United",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Man City",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Newcastle",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Burnley",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Aston Villa",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Man United",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Everton",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Brighton",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Wolves",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Nott'm Forest",
-          "score": "0–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Aston Villa",
-    "away_team": "Crystal Palace",
-    "home_odds": 1.67,
-    "draw_odds": 4.09,
-    "away_odds": 4.58,
-    "home_xg": 1.32,
-    "away_xg": 1.6,
-    "home_win_prob": 0.3159,
-    "draw_prob": 0.2446,
-    "away_win_prob": 0.4395,
-    "over_25_prob": 0.5579,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.2212,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-07",
-          "home": "Crystal Palace",
-          "away": "Aston Villa",
-          "score": "0–0"
-        },
-        {
-          "date": "2025-08-31",
-          "home": "Aston Villa",
-          "away": "Crystal Palace",
-          "score": "0–3"
-        },
-        {
-          "date": "2025-02-25",
-          "home": "Crystal Palace",
-          "away": "Aston Villa",
-          "score": "4–1"
-        },
-        {
-          "date": "2024-11-23",
-          "home": "Aston Villa",
-          "away": "Crystal Palace",
-          "score": "2–2"
-        },
-        {
-          "date": "2024-05-19",
-          "home": "Crystal Palace",
-          "away": "Aston Villa",
-          "score": "5–0"
-        },
-        {
-          "date": "2023-09-16",
-          "home": "Aston Villa",
-          "away": "Crystal Palace",
-          "score": "3–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Liverpool",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Tottenham",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Sunderland",
-          "score": "4–3"
-        },
-        {
-          "opponent": "West Ham",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Chelsea",
-          "score": "1–4"
-        },
-        {
-          "opponent": "Leeds",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Brentford",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Man City",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Bournemouth",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Liverpool",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Tottenham",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Man United",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Bournemouth",
-    "away_team": "Hull",
-    "home_odds": 1.38,
-    "draw_odds": 4.92,
-    "away_odds": 7.28,
-    "home_xg": 1.11,
-    "away_xg": 1.09,
-    "home_win_prob": 0.3593,
-    "draw_prob": 0.2914,
-    "away_win_prob": 0.3493,
-    "over_25_prob": 0.3771,
-    "value_home": 0,
-    "value_draw": 0.0881,
-    "value_away": 0.2119,
-    "details": {
-      "h2h": [],
-      "home_form": [
-        {
-          "opponent": "Man City",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Crystal Palace",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Leeds",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Man United",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Brentford",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Sunderland",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Charlton",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Leicester",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Oxford",
-          "score": "1–1"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Wrexham",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Leeds",
-    "away_team": "Ipswich",
-    "home_odds": 1.44,
-    "draw_odds": 4.62,
-    "away_odds": 6.57,
-    "home_xg": 1.7,
-    "away_xg": 0.99,
-    "home_win_prob": 0.5396,
-    "draw_prob": 0.2407,
-    "away_win_prob": 0.2198,
-    "over_25_prob": 0.503,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.0676,
-    "details": {
-      "h2h": [
-        {
-          "date": "2023-12-23",
-          "home": "Leeds",
-          "away": "Ipswich",
-          "score": "4–0"
-        },
-        {
-          "date": "2023-08-26",
-          "home": "Ipswich",
-          "away": "Leeds",
-          "score": "3–4"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Brighton",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Burnley",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Wolves",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Brentford",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Sunderland",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Man City",
-          "score": "0–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Southampton",
-          "score": "2–2"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Charlton",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Portsmouth",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Norwich",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Sheffield Weds",
-          "score": "0–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Man United",
-    "away_team": "Coventry",
-    "home_odds": 1.52,
-    "draw_odds": 4.53,
-    "away_odds": 5.48,
-    "home_xg": 1.14,
-    "away_xg": 1.27,
-    "home_win_prob": 0.3309,
-    "draw_prob": 0.2754,
-    "away_win_prob": 0.3937,
-    "over_25_prob": 0.4326,
-    "value_home": 0,
-    "value_draw": 0.0546,
-    "value_away": 0.2112,
-    "details": {
-      "h2h": [],
-      "home_form": [
-        {
-          "opponent": "Nott'm Forest",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Liverpool",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Brentford",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Leeds",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Aston Villa",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Crystal Palace",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Watford",
-          "score": "0–4"
-        },
-        {
-          "opponent": "Blackburn",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Hull",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Swansea",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Bristol City",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Nott'm Forest",
-    "away_team": "Brighton",
-    "home_odds": 2.86,
-    "draw_odds": 3.38,
-    "away_odds": 2.39,
-    "home_xg": 1.41,
-    "away_xg": 1.44,
-    "home_win_prob": 0.368,
-    "draw_prob": 0.2506,
-    "away_win_prob": 0.3814,
-    "over_25_prob": 0.5417,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-01",
-          "home": "Brighton",
-          "away": "Nott'm Forest",
-          "score": "2–1"
-        },
-        {
-          "date": "2025-11-30",
-          "home": "Nott'm Forest",
-          "away": "Brighton",
-          "score": "0–2"
-        },
-        {
-          "date": "2025-02-01",
-          "home": "Nott'm Forest",
-          "away": "Brighton",
-          "score": "7–0"
-        },
-        {
-          "date": "2024-09-22",
-          "home": "Brighton",
-          "away": "Nott'm Forest",
-          "score": "2–2"
-        },
-        {
-          "date": "2024-03-10",
-          "home": "Brighton",
-          "away": "Nott'm Forest",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-11-25",
-          "home": "Nott'm Forest",
-          "away": "Brighton",
-          "score": "2–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Bournemouth",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Newcastle",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Burnley",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Aston Villa",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Fulham",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Liverpool",
-          "score": "0–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Leeds",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Newcastle",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Tottenham",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Burnley",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Sunderland",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Brentford",
-          "score": "0–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
-    "date": "2026-12-05 00:00",
-    "home_team": "Brentford",
-    "away_team": "Man City",
-    "home_odds": 3.28,
-    "draw_odds": 3.87,
-    "away_odds": 2.0,
-    "home_xg": 1.28,
-    "away_xg": 1.27,
-    "home_win_prob": 0.3688,
-    "draw_prob": 0.2671,
-    "away_win_prob": 0.3641,
-    "over_25_prob": 0.4686,
-    "value_home": 0.0639,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-05-09",
-          "home": "Man City",
-          "away": "Brentford",
-          "score": "3–0"
-        },
-        {
-          "date": "2025-10-05",
-          "home": "Brentford",
-          "away": "Man City",
-          "score": "0–1"
-        },
-        {
-          "date": "2025-01-14",
-          "home": "Brentford",
-          "away": "Man City",
-          "score": "2–2"
-        },
-        {
-          "date": "2024-09-14",
-          "home": "Man City",
-          "away": "Brentford",
-          "score": "2–1"
-        },
-        {
-          "date": "2024-02-20",
-          "home": "Man City",
-          "away": "Brentford",
-          "score": "1–0"
-        },
-        {
-          "date": "2024-02-05",
-          "home": "Brentford",
-          "away": "Man City",
-          "score": "1–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Crystal Palace",
-          "score": "2–2"
-        },
-        {
-          "opponent": "West Ham",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Fulham",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Everton",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Wolves",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Brighton",
-          "score": "0–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Bournemouth",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Everton",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Burnley",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Chelsea",
-          "score": "0–3"
-        },
-        {
-          "opponent": "West Ham",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Leeds",
-          "score": "0–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E0",
     "date": "2026-12-06 00:00",
     "home_team": "Everton",
     "away_team": "Fulham",
     "home_odds": 2.31,
     "draw_odds": 3.31,
     "away_odds": 3.02,
-    "home_xg": 1.47,
-    "away_xg": 1.39,
-    "home_win_prob": 0.3929,
-    "draw_prob": 0.2499,
-    "away_win_prob": 0.3572,
-    "over_25_prob": 0.5441,
+    "home_xg": 1.37,
+    "away_xg": 1.25,
+    "home_win_prob": 0.3967,
+    "draw_prob": 0.2624,
+    "away_win_prob": 0.3409,
+    "over_25_prob": 0.4861,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -2232,12 +532,12 @@
     "home_odds": 1.76,
     "draw_odds": 3.74,
     "away_odds": 4.35,
-    "home_xg": 1.33,
-    "away_xg": 0.99,
-    "home_win_prob": 0.4445,
-    "draw_prob": 0.2772,
-    "away_win_prob": 0.2783,
-    "over_25_prob": 0.4089,
+    "home_xg": 2.12,
+    "away_xg": 1.25,
+    "home_win_prob": 0.5707,
+    "draw_prob": 0.2083,
+    "away_win_prob": 0.221,
+    "over_25_prob": 0.6522,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -2318,13 +618,13 @@
     "home_odds": 3.83,
     "draw_odds": 3.46,
     "away_odds": 1.94,
-    "home_xg": 1.62,
-    "away_xg": 1.06,
-    "home_win_prob": 0.5033,
-    "draw_prob": 0.248,
-    "away_win_prob": 0.2487,
-    "over_25_prob": 0.5007,
-    "value_home": 0.2422,
+    "home_xg": 1.75,
+    "away_xg": 1.24,
+    "home_win_prob": 0.4927,
+    "draw_prob": 0.2356,
+    "away_win_prob": 0.2717,
+    "over_25_prob": 0.5735,
+    "value_home": 0.2316,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -2422,976 +722,21 @@
   },
   {
     "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Bolton",
-    "away_team": "Blackburn",
-    "home_odds": 2.31,
-    "draw_odds": 3.56,
-    "away_odds": 2.84,
-    "home_xg": 1.94,
-    "away_xg": 1.09,
-    "home_win_prob": 0.5699,
-    "draw_prob": 0.2199,
-    "away_win_prob": 0.2102,
-    "over_25_prob": 0.5818,
-    "value_home": 0.137,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [
-        {
-          "opponent": "Luton",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Huddersfield",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Stevenage",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Stockport",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Doncaster",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Wycombe",
-          "score": "3–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Sheffield United",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Southampton",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Stoke",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Birmingham",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Millwall",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Oxford",
-          "score": "1–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Bristol City",
-    "away_team": "Swansea",
-    "home_odds": 2.63,
-    "draw_odds": 3.38,
-    "away_odds": 2.56,
-    "home_xg": 1.76,
-    "away_xg": 1.15,
-    "home_win_prob": 0.5156,
-    "draw_prob": 0.2354,
-    "away_win_prob": 0.249,
-    "over_25_prob": 0.5553,
-    "value_home": 0.1354,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-21",
-          "home": "Swansea",
-          "away": "Bristol City",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-11-22",
-          "home": "Bristol City",
-          "away": "Swansea",
-          "score": "3–0"
-        },
-        {
-          "date": "2025-02-09",
-          "home": "Bristol City",
-          "away": "Swansea",
-          "score": "0–1"
-        },
-        {
-          "date": "2024-09-29",
-          "home": "Swansea",
-          "away": "Bristol City",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-03-10",
-          "home": "Bristol City",
-          "away": "Swansea",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-09-02",
-          "home": "Swansea",
-          "away": "Bristol City",
-          "score": "1–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Stoke",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Norwich",
-          "score": "2–4"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "1–0"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Coventry",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Watford",
-          "score": "1–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Norwich",
-          "score": "1–1"
-        },
-        {
-          "opponent": "QPR",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Leicester",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Wrexham",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Portsmouth",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Middlesbrough",
-    "away_team": "Derby",
-    "home_odds": 1.23,
-    "draw_odds": 6.2,
-    "away_odds": 10.27,
-    "home_xg": 1.45,
-    "away_xg": 1.42,
-    "home_win_prob": 0.3819,
-    "draw_prob": 0.2496,
-    "away_win_prob": 0.3685,
-    "over_25_prob": 0.5464,
-    "value_home": 0,
-    "value_draw": 0.0883,
-    "value_away": 0.2712,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-01",
-          "home": "Derby",
-          "away": "Middlesbrough",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-11-29",
-          "home": "Middlesbrough",
-          "away": "Derby",
-          "score": "2–1"
-        },
-        {
-          "date": "2025-03-01",
-          "home": "Middlesbrough",
-          "away": "Derby",
-          "score": "1–0"
-        },
-        {
-          "date": "2024-08-17",
-          "home": "Derby",
-          "away": "Middlesbrough",
-          "score": "1–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Watford",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Sheffield Weds",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Portsmouth",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Millwall",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Bristol City",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Charlton",
-          "score": "0–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "QPR",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Norwich",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Southampton",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Coventry",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Portsmouth",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Millwall",
-          "score": "1–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Watford",
-    "away_team": "Millwall",
-    "home_odds": 2.89,
-    "draw_odds": 3.43,
-    "away_odds": 2.32,
-    "home_xg": 1.63,
-    "away_xg": 1.06,
-    "home_win_prob": 0.5058,
-    "draw_prob": 0.2471,
-    "away_win_prob": 0.2471,
-    "over_25_prob": 0.5031,
-    "value_home": 0.1598,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-17",
-          "home": "Watford",
-          "away": "Millwall",
-          "score": "0–2"
-        },
-        {
-          "date": "2025-09-22",
-          "home": "Millwall",
-          "away": "Watford",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-03-08",
-          "home": "Watford",
-          "away": "Millwall",
-          "score": "1–2"
-        },
-        {
-          "date": "2024-08-10",
-          "home": "Millwall",
-          "away": "Watford",
-          "score": "2–3"
-        },
-        {
-          "date": "2024-03-02",
-          "home": "Millwall",
-          "away": "Watford",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-10-28",
-          "home": "Watford",
-          "away": "Millwall",
-          "score": "2–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Coventry",
-          "score": "0–4"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Charlton",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Leicester",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Wrexham",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "0–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Leicester",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Stoke",
-          "score": "1–3"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Middlesbrough",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Hull",
-          "score": "1–3"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Cardiff",
-    "away_team": "Lincoln",
-    "home_odds": 1.72,
-    "draw_odds": 4.16,
-    "away_odds": 4.07,
-    "home_xg": 1.65,
-    "away_xg": 1.63,
-    "home_win_prob": 0.3883,
-    "draw_prob": 0.2317,
-    "away_win_prob": 0.3799,
-    "over_25_prob": 0.6354,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1342,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-07",
-          "home": "Cardiff",
-          "away": "Lincoln",
-          "score": "0–2"
-        },
-        {
-          "date": "2025-12-20",
-          "home": "Lincoln",
-          "away": "Cardiff",
-          "score": "2–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Northampton",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Port Vale",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Bolton",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Blackpool",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Wycombe",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Lincoln",
-          "score": "0–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Port Vale",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Doncaster",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Stevenage",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Reading",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Huddersfield",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Exeter",
-          "score": "0–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Charlton",
-    "away_team": "Birmingham",
-    "home_odds": 3.87,
-    "draw_odds": 3.52,
-    "away_odds": 1.9,
-    "home_xg": 1.72,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4615,
-    "draw_prob": 0.2361,
-    "away_win_prob": 0.3024,
-    "over_25_prob": 0.5913,
-    "value_home": 0.2031,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-07",
-          "home": "Charlton",
-          "away": "Birmingham",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-12-13",
-          "home": "Birmingham",
-          "away": "Charlton",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-02-15",
-          "home": "Birmingham",
-          "away": "Charlton",
-          "score": "1–0"
-        },
-        {
-          "date": "2024-10-05",
-          "home": "Charlton",
-          "away": "Birmingham",
-          "score": "1–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Hull",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Preston",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Bristol City",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Norwich",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Birmingham",
-          "score": "1–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Portsmouth",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Hull",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Derby",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Charlton",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Millwall",
-          "score": "3–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Norwich",
-    "away_team": "Wrexham",
-    "home_odds": 1.76,
-    "draw_odds": 3.75,
-    "away_odds": 4.26,
-    "home_xg": 1.49,
-    "away_xg": 0.92,
-    "home_win_prob": 0.5045,
-    "draw_prob": 0.2624,
-    "away_win_prob": 0.2331,
-    "over_25_prob": 0.4324,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-17",
-          "home": "Wrexham",
-          "away": "Norwich",
-          "score": "1–2"
-        },
-        {
-          "date": "2025-09-20",
-          "home": "Norwich",
-          "away": "Wrexham",
-          "score": "2–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Swansea",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Derby",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Portsmouth",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Preston",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Coventry",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Oxford",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Birmingham",
-          "score": "2–0"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Watford",
-          "score": "3–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Portsmouth",
-    "away_team": "West Brom",
-    "home_odds": 3.13,
-    "draw_odds": 3.26,
-    "away_odds": 2.26,
-    "home_xg": 1.67,
-    "away_xg": 1.1,
-    "home_win_prob": 0.506,
-    "draw_prob": 0.2432,
-    "away_win_prob": 0.2508,
-    "over_25_prob": 0.5225,
-    "value_home": 0.1865,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-31",
-          "home": "Portsmouth",
-          "away": "West Brom",
-          "score": "3–0"
-        },
-        {
-          "date": "2025-08-23",
-          "home": "West Brom",
-          "away": "Portsmouth",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-01-25",
-          "home": "West Brom",
-          "away": "Portsmouth",
-          "score": "5–1"
-        },
-        {
-          "date": "2024-09-15",
-          "home": "Portsmouth",
-          "away": "West Brom",
-          "score": "0–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Birmingham",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Leicester",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Oxford",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Derby",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Swansea",
-          "score": "1–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Sheffield Weds",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Preston",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Blackburn",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Bristol City",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Sheffield United",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Oxford",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Stoke",
-    "away_team": "QPR",
-    "home_odds": 2.5,
-    "draw_odds": 3.04,
-    "away_odds": 2.93,
-    "home_xg": 1.6,
-    "away_xg": 1.48,
-    "home_win_prob": 0.4062,
-    "draw_prob": 0.2395,
-    "away_win_prob": 0.3544,
-    "over_25_prob": 0.5936,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-17",
-          "home": "Stoke",
-          "away": "QPR",
-          "score": "0–0"
-        },
-        {
-          "date": "2025-09-20",
-          "home": "QPR",
-          "away": "Stoke",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-03-29",
-          "home": "Stoke",
-          "away": "QPR",
-          "score": "3–1"
-        },
-        {
-          "date": "2024-11-23",
-          "home": "QPR",
-          "away": "Stoke",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-02-14",
-          "home": "Stoke",
-          "away": "QPR",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-11-28",
-          "home": "QPR",
-          "away": "Stoke",
-          "score": "4–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Portsmouth",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Millwall",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Blackburn",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Sheffield Weds",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Watford",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Ipswich",
-          "score": "3–3"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Ipswich",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Millwall",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Preston",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Leicester",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Birmingham",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Southampton",
-          "score": "5–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Wolves",
-    "away_team": "Southampton",
-    "home_odds": 1.81,
-    "draw_odds": 3.78,
-    "away_odds": 3.97,
-    "home_xg": 1.33,
-    "away_xg": 1.38,
-    "home_win_prob": 0.3596,
-    "draw_prob": 0.2578,
-    "away_win_prob": 0.3826,
-    "over_25_prob": 0.5083,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1307,
-    "details": {
-      "h2h": [
-        {
-          "date": "2025-03-15",
-          "home": "Southampton",
-          "away": "Wolves",
-          "score": "1–2"
-        },
-        {
-          "date": "2024-11-09",
-          "home": "Wolves",
-          "away": "Southampton",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Fulham",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Sunderland",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Tottenham",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Liverpool",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Aston Villa",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Arsenal",
-          "score": "2–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Preston",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Swansea",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Wrexham",
-          "score": "1–5"
-        },
-        {
-          "opponent": "Coventry",
-          "score": "1–2"
-        },
-        {
-          "opponent": "West Brom",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Sheffield Weds",
-          "score": "1–3"
-        }
-      ]
-    }
-  },
-  {
-    "league": "E1",
     "date": "2026-12-06 00:00",
     "home_team": "Burnley",
     "away_team": "Preston",
     "home_odds": 1.67,
     "draw_odds": 3.97,
     "away_odds": 4.55,
-    "home_xg": 1.5,
-    "away_xg": 1.11,
-    "home_win_prob": 0.4615,
-    "draw_prob": 0.2577,
-    "away_win_prob": 0.2808,
-    "over_25_prob": 0.4835,
+    "home_xg": 1.31,
+    "away_xg": 1.51,
+    "home_win_prob": 0.3297,
+    "draw_prob": 0.2507,
+    "away_win_prob": 0.4196,
+    "over_25_prob": 0.5347,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.061,
+    "value_away": 0.1998,
     "details": {
       "h2h": [
         {
@@ -3462,569 +807,6 @@
     }
   },
   {
-    "league": "E2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Peterboro",
-    "away_team": "Oxford",
-    "home_odds": 2.75,
-    "draw_odds": 3.61,
-    "away_odds": 2.3,
-    "home_xg": 1.65,
-    "away_xg": 1.14,
-    "home_win_prob": 0.4919,
-    "draw_prob": 0.2445,
-    "away_win_prob": 0.2636,
-    "over_25_prob": 0.5273,
-    "value_home": 0.1282,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2024-04-13",
-          "home": "Oxford",
-          "away": "Peterboro",
-          "score": "5–0"
-        },
-        {
-          "date": "2023-12-09",
-          "home": "Peterboro",
-          "away": "Oxford",
-          "score": "3–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Doncaster",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Mansfield",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Burton",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Port Vale",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Cardiff",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Rotherham",
-          "score": "5–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Millwall",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Derby",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Portsmouth",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Southampton",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Preston",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Stoke",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Lille",
-    "away_team": "Auxerre",
-    "home_odds": 1.45,
-    "draw_odds": 4.33,
-    "away_odds": 6.65,
-    "home_xg": 1.34,
-    "away_xg": 1.16,
-    "home_win_prob": 0.4083,
-    "draw_prob": 0.2689,
-    "away_win_prob": 0.3228,
-    "over_25_prob": 0.4558,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1724,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-05-17",
-          "home": "Lille",
-          "away": "Auxerre",
-          "score": "0–2"
-        },
-        {
-          "date": "2025-12-14",
-          "home": "Auxerre",
-          "away": "Lille",
-          "score": "3–4"
-        },
-        {
-          "date": "2025-04-20",
-          "home": "Lille",
-          "away": "Auxerre",
-          "score": "3–1"
-        },
-        {
-          "date": "2025-01-10",
-          "home": "Auxerre",
-          "away": "Lille",
-          "score": "0–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Auxerre",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Le Havre",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Nice",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Lens",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Lorient",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Nantes",
-          "score": "1–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Lille",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Lyon",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Monaco",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Le Havre",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Marseille",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Lorient",
-          "score": "2–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Lens",
-    "away_team": "Le Havre",
-    "home_odds": 1.31,
-    "draw_odds": 5.43,
-    "away_odds": 8.13,
-    "home_xg": 1.44,
-    "away_xg": 1.25,
-    "home_win_prob": 0.4148,
-    "draw_prob": 0.2576,
-    "away_win_prob": 0.3275,
-    "over_25_prob": 0.5034,
-    "value_home": 0,
-    "value_draw": 0.0735,
-    "value_away": 0.2045,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-30",
-          "home": "Lens",
-          "away": "Le Havre",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-08-24",
-          "home": "Le Havre",
-          "away": "Lens",
-          "score": "1–2"
-        },
-        {
-          "date": "2025-03-01",
-          "home": "Lens",
-          "away": "Le Havre",
-          "score": "3–4"
-        },
-        {
-          "date": "2025-01-12",
-          "home": "Le Havre",
-          "away": "Lens",
-          "score": "1–2"
-        },
-        {
-          "date": "2024-04-06",
-          "home": "Lens",
-          "away": "Le Havre",
-          "score": "1–1"
-        },
-        {
-          "date": "2023-10-20",
-          "home": "Le Havre",
-          "away": "Lens",
-          "score": "0–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Paris SG",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Nantes",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Toulouse",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Angers",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Metz",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Monaco",
-          "score": "2–3"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Lorient",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Lille",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Angers",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Nice",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Paris FC",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Brest",
-          "score": "2–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Monaco",
-    "away_team": "Angers",
-    "home_odds": 1.25,
-    "draw_odds": 5.95,
-    "away_odds": 9.97,
-    "home_xg": 1.51,
-    "away_xg": 1.31,
-    "home_win_prob": 0.4196,
-    "draw_prob": 0.2507,
-    "away_win_prob": 0.3297,
-    "over_25_prob": 0.5347,
-    "value_home": 0,
-    "value_draw": 0.0826,
-    "value_away": 0.2294,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-02-28",
-          "home": "Monaco",
-          "away": "Angers",
-          "score": "2–0"
-        },
-        {
-          "date": "2025-10-18",
-          "home": "Angers",
-          "away": "Monaco",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-03-15",
-          "home": "Angers",
-          "away": "Monaco",
-          "score": "0–2"
-        },
-        {
-          "date": "2024-11-01",
-          "home": "Monaco",
-          "away": "Angers",
-          "score": "0–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Lille",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Auxerre",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Marseille",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Brest",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Angers",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Nantes",
-          "score": "3–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Brest",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Auxerre",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Rennes",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Lens",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Nantes",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Monaco",
-          "score": "2–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Paris FC",
-    "away_team": "Le Mans",
-    "home_odds": 1.44,
-    "draw_odds": 4.61,
-    "away_odds": 6.31,
-    "home_xg": 1.34,
-    "away_xg": 1.27,
-    "home_win_prob": 0.3846,
-    "draw_prob": 0.2634,
-    "away_win_prob": 0.352,
-    "over_25_prob": 0.4836,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1935,
-    "details": {
-      "h2h": [],
-      "home_form": [
-        {
-          "opponent": "Paris SG",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Brest",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Lille",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Monaco",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Le Havre",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Nice",
-          "score": "1–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Bastia",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Grenoble",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Boulogne",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Amiens",
-          "score": "3–4"
-        },
-        {
-          "opponent": "Nancy",
-          "score": "2–4"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "0–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Strasbourg",
-    "away_team": "Lorient",
-    "home_odds": 2.03,
-    "draw_odds": 3.36,
-    "away_odds": 3.58,
-    "home_xg": 1.1,
-    "away_xg": 1.26,
-    "home_win_prob": 0.3218,
-    "draw_prob": 0.2784,
-    "away_win_prob": 0.3998,
-    "over_25_prob": 0.4195,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1204,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-26",
-          "home": "Lorient",
-          "away": "Strasbourg",
-          "score": "2–3"
-        },
-        {
-          "date": "2025-12-14",
-          "home": "Strasbourg",
-          "away": "Lorient",
-          "score": "0–0"
-        },
-        {
-          "date": "2024-02-18",
-          "home": "Strasbourg",
-          "away": "Lorient",
-          "score": "1–3"
-        },
-        {
-          "date": "2023-12-17",
-          "home": "Lorient",
-          "away": "Strasbourg",
-          "score": "1–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Monaco",
-          "score": "5–4"
-        },
-        {
-          "opponent": "Toulouse",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Rennes",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Nice",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Paris FC",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Lens",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Metz",
-          "score": "0–4"
-        },
-        {
-          "opponent": "Paris SG",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Lyon",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Toulouse",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Lille",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Nice",
-          "score": "3–3"
-        }
-      ]
-    }
-  },
-  {
     "league": "F1",
     "date": "2026-12-06 00:00",
     "home_team": "Troyes",
@@ -4032,13 +814,13 @@
     "home_odds": 3.67,
     "draw_odds": 3.55,
     "away_odds": 1.94,
-    "home_xg": 1.83,
-    "away_xg": 1.29,
-    "home_win_prob": 0.4998,
-    "draw_prob": 0.2294,
-    "away_win_prob": 0.2707,
-    "over_25_prob": 0.6019,
-    "value_home": 0.2274,
+    "home_xg": 1.38,
+    "away_xg": 1.34,
+    "home_win_prob": 0.3805,
+    "draw_prob": 0.2573,
+    "away_win_prob": 0.3622,
+    "over_25_prob": 0.5107,
+    "value_home": 0.108,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -4105,12 +887,12 @@
     "home_odds": 2.0,
     "draw_odds": 3.61,
     "away_odds": 3.41,
-    "home_xg": 1.29,
-    "away_xg": 1.16,
-    "home_win_prob": 0.3948,
-    "draw_prob": 0.2727,
-    "away_win_prob": 0.3325,
-    "over_25_prob": 0.443,
+    "home_xg": 1.67,
+    "away_xg": 1.04,
+    "home_win_prob": 0.5203,
+    "draw_prob": 0.2435,
+    "away_win_prob": 0.2362,
+    "over_25_prob": 0.5079,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -4215,15 +997,15 @@
     "home_odds": 1.96,
     "draw_odds": 3.78,
     "away_odds": 3.39,
-    "home_xg": 1.53,
-    "away_xg": 1.33,
-    "home_win_prob": 0.4203,
-    "draw_prob": 0.2487,
-    "away_win_prob": 0.331,
-    "over_25_prob": 0.544,
+    "home_xg": 1.48,
+    "away_xg": 1.36,
+    "home_win_prob": 0.4016,
+    "draw_prob": 0.2506,
+    "away_win_prob": 0.3478,
+    "over_25_prob": 0.5394,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0528,
     "details": {
       "h2h": [
         {
@@ -4319,203 +1101,19 @@
   },
   {
     "league": "F2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Dunkerque",
-    "away_team": "Red Star",
-    "home_odds": 2.68,
-    "draw_odds": 3.35,
-    "away_odds": 2.36,
-    "home_xg": 1.53,
-    "away_xg": 0.93,
-    "home_win_prob": 0.5124,
-    "draw_prob": 0.258,
-    "away_win_prob": 0.2296,
-    "over_25_prob": 0.4453,
-    "value_home": 0.1393,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-14",
-          "home": "Red Star",
-          "away": "Dunkerque",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-10-28",
-          "home": "Dunkerque",
-          "away": "Red Star",
-          "score": "3–0"
-        },
-        {
-          "date": "2025-05-10",
-          "home": "Red Star",
-          "away": "Dunkerque",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-10-25",
-          "home": "Dunkerque",
-          "away": "Red Star",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Grenoble",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Laval",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Rodez",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Reims",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Bastia",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Guingamp",
-          "score": "0–0"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Amiens",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Reims",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Clermont",
-          "score": "0–1"
-        },
-        {
-          "opponent": "St Etienne",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Annecy",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Rodez",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
-    "date": "2026-12-05 00:00",
-    "home_team": "St Etienne",
-    "away_team": "Nancy",
-    "home_odds": 1.75,
-    "draw_odds": 3.44,
-    "away_odds": 4.31,
-    "home_xg": 1.41,
-    "away_xg": 1.29,
-    "home_win_prob": 0.3986,
-    "draw_prob": 0.2579,
-    "away_win_prob": 0.3435,
-    "over_25_prob": 0.5059,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1115,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-04",
-          "home": "Nancy",
-          "away": "St Etienne",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-11-22",
-          "home": "St Etienne",
-          "away": "Nancy",
-          "score": "2–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Amiens",
-          "score": "5–0"
-        },
-        {
-          "opponent": "Troyes",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Dunkerque",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Annecy",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Laval",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Pau FC",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Reims",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Clermont",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Boulogne",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Laval",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Red Star",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "F2",
     "date": "2026-12-07 00:00",
     "home_team": "Rodez",
     "away_team": "Reims",
     "home_odds": 2.89,
     "draw_odds": 3.44,
     "away_odds": 2.16,
-    "home_xg": 1.67,
-    "away_xg": 1.25,
-    "home_win_prob": 0.4717,
-    "draw_prob": 0.2413,
-    "away_win_prob": 0.287,
-    "over_25_prob": 0.5578,
-    "value_home": 0.1256,
+    "home_xg": 1.68,
+    "away_xg": 1.44,
+    "home_win_prob": 0.4331,
+    "draw_prob": 0.2364,
+    "away_win_prob": 0.3304,
+    "over_25_prob": 0.6022,
+    "value_home": 0.0871,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -4589,303 +1187,21 @@
   },
   {
     "league": "I1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Monza",
-    "away_team": "Como",
-    "home_odds": 7.02,
-    "draw_odds": 4.92,
-    "away_odds": 1.39,
-    "home_xg": 1.58,
-    "away_xg": 1.09,
-    "home_win_prob": 0.4864,
-    "draw_prob": 0.2512,
-    "away_win_prob": 0.2625,
-    "over_25_prob": 0.4983,
-    "value_home": 0.3439,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2025-04-05",
-          "home": "Monza",
-          "away": "Como",
-          "score": "1–3"
-        },
-        {
-          "date": "2024-11-30",
-          "home": "Como",
-          "away": "Monza",
-          "score": "1–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Empoli",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Atalanta",
-          "score": "0–4"
-        },
-        {
-          "opponent": "Napoli",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Como",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Parma",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Torino",
-          "score": "0–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Cremonese",
-          "score": "1–4"
-        },
-        {
-          "opponent": "Verona",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Genoa",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Sassuolo",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Udinese",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Cagliari",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "I1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Frosinone",
-    "away_team": "Inter",
-    "home_odds": 5.16,
-    "draw_odds": 5.04,
-    "away_odds": 1.49,
-    "home_xg": 1.65,
-    "away_xg": 1.34,
-    "home_win_prob": 0.4472,
-    "draw_prob": 0.2408,
-    "away_win_prob": 0.312,
-    "over_25_prob": 0.5737,
-    "value_home": 0.2534,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2024-05-10",
-          "home": "Frosinone",
-          "away": "Inter",
-          "score": "0–5"
-        },
-        {
-          "date": "2023-11-12",
-          "home": "Inter",
-          "away": "Frosinone",
-          "score": "2–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Udinese",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Inter",
-          "score": "0–5"
-        },
-        {
-          "opponent": "Salernitana",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Bologna",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Lazio",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Lecce",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Bologna",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Lazio",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Torino",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Como",
-          "score": "3–4"
-        },
-        {
-          "opponent": "Fiorentina",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Milan",
-          "score": "1–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "I1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Napoli",
-    "away_team": "Lecce",
-    "home_odds": 1.33,
-    "draw_odds": 5.28,
-    "away_odds": 8.08,
-    "home_xg": 1.71,
-    "away_xg": 1.29,
-    "home_win_prob": 0.4723,
-    "draw_prob": 0.2378,
-    "away_win_prob": 0.2899,
-    "over_25_prob": 0.5758,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1662,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-14",
-          "home": "Napoli",
-          "away": "Lecce",
-          "score": "2–1"
-        },
-        {
-          "date": "2025-10-28",
-          "home": "Lecce",
-          "away": "Napoli",
-          "score": "0–1"
-        },
-        {
-          "date": "2025-05-03",
-          "home": "Lecce",
-          "away": "Napoli",
-          "score": "0–1"
-        },
-        {
-          "date": "2024-10-26",
-          "home": "Napoli",
-          "away": "Lecce",
-          "score": "1–0"
-        },
-        {
-          "date": "2024-05-26",
-          "home": "Napoli",
-          "away": "Lecce",
-          "score": "0–0"
-        },
-        {
-          "date": "2023-09-30",
-          "home": "Lecce",
-          "away": "Napoli",
-          "score": "0–4"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Udinese",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Bologna",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Cremonese",
-          "score": "4–0"
-        },
-        {
-          "opponent": "Lazio",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Milan",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Lecce",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Sassuolo",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Pisa",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Verona",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Bologna",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Roma",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Napoli",
-          "score": "2–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "I1",
     "date": "2026-12-06 00:00",
     "home_team": "Genoa",
     "away_team": "Torino",
     "home_odds": 2.23,
     "draw_odds": 3.11,
     "away_odds": 3.41,
-    "home_xg": 1.53,
+    "home_xg": 1.32,
     "away_xg": 1.28,
-    "home_win_prob": 0.431,
-    "draw_prob": 0.2504,
-    "away_win_prob": 0.3186,
-    "over_25_prob": 0.5323,
+    "home_win_prob": 0.3773,
+    "draw_prob": 0.2641,
+    "away_win_prob": 0.3586,
+    "over_25_prob": 0.4812,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0654,
     "details": {
       "h2h": [
         {
@@ -4987,12 +1303,12 @@
     "home_odds": 1.97,
     "draw_odds": 3.83,
     "away_odds": 3.37,
-    "home_xg": 1.94,
-    "away_xg": 1.47,
-    "home_win_prob": 0.4852,
-    "draw_prob": 0.221,
-    "away_win_prob": 0.2938,
-    "over_25_prob": 0.6606,
+    "home_xg": 1.4,
+    "away_xg": 1.23,
+    "home_win_prob": 0.4088,
+    "draw_prob": 0.2613,
+    "away_win_prob": 0.3299,
+    "over_25_prob": 0.4886,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -5097,15 +1413,15 @@
     "home_odds": 1.42,
     "draw_odds": 4.49,
     "away_odds": 7.11,
-    "home_xg": 1.73,
-    "away_xg": 1.35,
-    "home_win_prob": 0.4638,
-    "draw_prob": 0.2354,
-    "away_win_prob": 0.3007,
-    "over_25_prob": 0.5934,
+    "home_xg": 1.87,
+    "away_xg": 1.4,
+    "home_win_prob": 0.4848,
+    "draw_prob": 0.2259,
+    "away_win_prob": 0.2893,
+    "over_25_prob": 0.6331,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1601,
+    "value_away": 0.1487,
     "details": {
       "h2h": [
         {
@@ -5207,15 +1523,15 @@
     "home_odds": 1.21,
     "draw_odds": 6.55,
     "away_odds": 12.38,
-    "home_xg": 1.38,
-    "away_xg": 1.58,
-    "home_win_prob": 0.3341,
-    "draw_prob": 0.244,
-    "away_win_prob": 0.4219,
-    "over_25_prob": 0.567,
+    "home_xg": 1.69,
+    "away_xg": 1.33,
+    "home_win_prob": 0.4588,
+    "draw_prob": 0.2384,
+    "away_win_prob": 0.3027,
+    "over_25_prob": 0.5803,
     "value_home": 0,
-    "value_draw": 0.0913,
-    "value_away": 0.3412,
+    "value_draw": 0.0858,
+    "value_away": 0.222,
     "details": {
       "h2h": [
         {
@@ -5305,13 +1621,13 @@
     "home_odds": 2.17,
     "draw_odds": 3.44,
     "away_odds": 3.16,
-    "home_xg": 1.77,
-    "away_xg": 1.06,
-    "home_win_prob": 0.5391,
-    "draw_prob": 0.2344,
-    "away_win_prob": 0.2265,
-    "over_25_prob": 0.5365,
-    "value_home": 0.0782,
+    "home_xg": 1.48,
+    "away_xg": 1.25,
+    "home_win_prob": 0.425,
+    "draw_prob": 0.2549,
+    "away_win_prob": 0.3201,
+    "over_25_prob": 0.5131,
+    "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -5378,15 +1694,15 @@
     "home_odds": 1.65,
     "draw_odds": 3.96,
     "away_odds": 4.85,
-    "home_xg": 1.71,
-    "away_xg": 1.0,
-    "home_win_prob": 0.5395,
-    "draw_prob": 0.2397,
-    "away_win_prob": 0.2208,
-    "over_25_prob": 0.5078,
+    "home_xg": 1.28,
+    "away_xg": 1.01,
+    "home_win_prob": 0.4259,
+    "draw_prob": 0.2812,
+    "away_win_prob": 0.2929,
+    "over_25_prob": 0.401,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.0867,
     "details": {
       "h2h": [
         {
@@ -5482,113 +1798,21 @@
   },
   {
     "league": "N1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Willem II",
-    "away_team": "Feyenoord",
-    "home_odds": 11.28,
-    "draw_odds": 7.18,
-    "away_odds": 1.18,
-    "home_xg": 1.72,
-    "away_xg": 0.96,
-    "home_win_prob": 0.5517,
-    "draw_prob": 0.2385,
-    "away_win_prob": 0.2098,
-    "over_25_prob": 0.5004,
-    "value_home": 0.463,
-    "value_draw": 0.0992,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "N1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Sparta Rotterdam",
-    "away_team": "Nijmegen",
-    "home_odds": 3.1,
-    "draw_odds": 3.87,
-    "away_odds": 2.02,
-    "home_xg": 1.44,
-    "away_xg": 1.42,
-    "home_win_prob": 0.3794,
-    "draw_prob": 0.2501,
-    "away_win_prob": 0.3705,
-    "over_25_prob": 0.5441,
-    "value_home": 0.0569,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "N1",
-    "date": "2026-12-05 00:00",
-    "home_team": "AZ Alkmaar",
-    "away_team": "PSV Eindhoven",
-    "home_odds": 2.76,
-    "draw_odds": 3.81,
-    "away_odds": 2.21,
-    "home_xg": 1.42,
-    "away_xg": 1.22,
-    "home_win_prob": 0.4162,
-    "draw_prob": 0.2603,
-    "away_win_prob": 0.3235,
-    "over_25_prob": 0.4911,
-    "value_home": 0.0539,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "N1",
-    "date": "2026-12-05 00:00",
-    "home_team": "For Sittard",
-    "away_team": "Zwolle",
-    "home_odds": 2.13,
-    "draw_odds": 3.53,
-    "away_odds": 3.1,
-    "home_xg": 1.88,
-    "away_xg": 1.06,
-    "home_win_prob": 0.5639,
-    "draw_prob": 0.2247,
-    "away_win_prob": 0.2114,
-    "over_25_prob": 0.5618,
-    "value_home": 0.0944,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": []
-    }
-  },
-  {
-    "league": "N1",
     "date": "2026-12-06 00:00",
     "home_team": "Heerenveen",
     "away_team": "Cambuur",
     "home_odds": 1.54,
     "draw_odds": 4.55,
     "away_odds": 4.83,
-    "home_xg": 1.78,
-    "away_xg": 1.06,
-    "home_win_prob": 0.5414,
-    "draw_prob": 0.2335,
-    "away_win_prob": 0.2251,
-    "over_25_prob": 0.5389,
+    "home_xg": 1.29,
+    "away_xg": 1.17,
+    "home_win_prob": 0.3926,
+    "draw_prob": 0.2722,
+    "away_win_prob": 0.3352,
+    "over_25_prob": 0.4456,
     "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
+    "value_draw": 0.0524,
+    "value_away": 0.1282,
     "details": {
       "h2h": [],
       "home_form": [],
@@ -5603,15 +1827,15 @@
     "home_odds": 1.31,
     "draw_odds": 5.69,
     "away_odds": 7.27,
-    "home_xg": 1.03,
-    "away_xg": 1.3,
-    "home_win_prob": 0.2948,
-    "draw_prob": 0.2784,
-    "away_win_prob": 0.4268,
-    "over_25_prob": 0.4116,
+    "home_xg": 1.6,
+    "away_xg": 1.13,
+    "home_win_prob": 0.482,
+    "draw_prob": 0.2488,
+    "away_win_prob": 0.2692,
+    "over_25_prob": 0.513,
     "value_home": 0,
-    "value_draw": 0.1026,
-    "value_away": 0.2892,
+    "value_draw": 0.0731,
+    "value_away": 0.1317,
     "details": {
       "h2h": [],
       "home_form": [],
@@ -5626,13 +1850,13 @@
     "home_odds": 4.71,
     "draw_odds": 4.44,
     "away_odds": 1.56,
-    "home_xg": 1.42,
-    "away_xg": 0.87,
-    "home_win_prob": 0.4985,
-    "draw_prob": 0.2709,
-    "away_win_prob": 0.2305,
-    "over_25_prob": 0.4009,
-    "value_home": 0.2862,
+    "home_xg": 1.66,
+    "away_xg": 1.36,
+    "home_win_prob": 0.4453,
+    "draw_prob": 0.2397,
+    "away_win_prob": 0.315,
+    "over_25_prob": 0.5804,
+    "value_home": 0.233,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -5649,12 +1873,12 @@
     "home_odds": 2.32,
     "draw_odds": 3.53,
     "away_odds": 2.75,
-    "home_xg": 1.55,
-    "away_xg": 1.21,
-    "home_win_prob": 0.4514,
-    "draw_prob": 0.2511,
-    "away_win_prob": 0.2976,
-    "over_25_prob": 0.5203,
+    "home_xg": 1.5,
+    "away_xg": 1.22,
+    "home_win_prob": 0.4366,
+    "draw_prob": 0.2545,
+    "away_win_prob": 0.3089,
+    "over_25_prob": 0.5107,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -5666,325 +1890,19 @@
   },
   {
     "league": "P1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Nacional",
-    "away_team": "Benfica",
-    "home_odds": 14.19,
-    "draw_odds": 7.8,
-    "away_odds": 1.14,
-    "home_xg": 1.39,
-    "away_xg": 1.47,
-    "home_win_prob": 0.3572,
-    "draw_prob": 0.2499,
-    "away_win_prob": 0.3929,
-    "over_25_prob": 0.5441,
-    "value_home": 0.2867,
-    "value_draw": 0.1217,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-12",
-          "home": "Benfica",
-          "away": "Nacional",
-          "score": "2–0"
-        },
-        {
-          "date": "2025-11-29",
-          "home": "Nacional",
-          "away": "Benfica",
-          "score": "1–2"
-        },
-        {
-          "date": "2025-03-08",
-          "home": "Benfica",
-          "away": "Nacional",
-          "score": "3–0"
-        },
-        {
-          "date": "2024-12-19",
-          "home": "Nacional",
-          "away": "Benfica",
-          "score": "0–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Guimaraes",
-          "score": "2–0"
-        },
-        {
-          "opponent": "AVS",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Alverca",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Estrela",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Estoril",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Sp Braga",
-          "score": "1–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Estoril",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Famalicao",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Sp Lisbon",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Casa Pia",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Arouca",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Gil Vicente",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "P1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Santa Clara",
-    "away_team": "Porto",
-    "home_odds": 7.34,
-    "draw_odds": 4.24,
-    "away_odds": 1.42,
-    "home_xg": 1.57,
-    "away_xg": 1.59,
-    "home_win_prob": 0.3775,
-    "draw_prob": 0.2365,
-    "away_win_prob": 0.386,
-    "over_25_prob": 0.6107,
-    "value_home": 0.2412,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-05-16",
-          "home": "Porto",
-          "away": "Santa Clara",
-          "score": "1–0"
-        },
-        {
-          "date": "2026-01-04",
-          "home": "Santa Clara",
-          "away": "Porto",
-          "score": "0–1"
-        },
-        {
-          "date": "2025-01-26",
-          "home": "Porto",
-          "away": "Santa Clara",
-          "score": "1–1"
-        },
-        {
-          "date": "2024-08-16",
-          "home": "Santa Clara",
-          "away": "Porto",
-          "score": "0–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Nacional",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Sp Braga",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Rio Ave",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Gil Vicente",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Guimaraes",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Benfica",
-          "score": "1–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "AVS",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Estrela",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Estoril",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Sp Braga",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Benfica",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Nacional",
-          "score": "0–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "P1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Sp Braga",
-    "away_team": "Arouca",
-    "home_odds": 1.55,
-    "draw_odds": 3.91,
-    "away_odds": 5.55,
-    "home_xg": 1.56,
-    "away_xg": 1.44,
-    "home_win_prob": 0.4047,
-    "draw_prob": 0.243,
-    "away_win_prob": 0.3523,
-    "over_25_prob": 0.576,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1721,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-12",
-          "home": "Sp Braga",
-          "away": "Arouca",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-12-01",
-          "home": "Arouca",
-          "away": "Sp Braga",
-          "score": "0–4"
-        },
-        {
-          "date": "2025-03-29",
-          "home": "Sp Braga",
-          "away": "Arouca",
-          "score": "2–1"
-        },
-        {
-          "date": "2024-11-03",
-          "home": "Arouca",
-          "away": "Sp Braga",
-          "score": "1–2"
-        },
-        {
-          "date": "2024-04-06",
-          "home": "Sp Braga",
-          "away": "Arouca",
-          "score": "0–3"
-        },
-        {
-          "date": "2023-11-12",
-          "home": "Arouca",
-          "away": "Sp Braga",
-          "score": "0–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Estrela",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Estoril",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Famalicao",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Arouca",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Porto",
-          "score": "1–2"
-        },
-        {
-          "opponent": "Sp Lisbon",
-          "score": "2–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Gil Vicente",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Alverca",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Sp Braga",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Moreirense",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Famalicao",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Porto",
-          "score": "3–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "P1",
     "date": "2026-12-06 00:00",
     "home_team": "Estrela",
     "away_team": "Gil Vicente",
     "home_odds": 2.76,
     "draw_odds": 3.21,
     "away_odds": 2.46,
-    "home_xg": 1.59,
-    "away_xg": 1.33,
-    "home_win_prob": 0.4349,
-    "draw_prob": 0.2449,
-    "away_win_prob": 0.3201,
-    "over_25_prob": 0.5579,
-    "value_home": 0.0726,
+    "home_xg": 1.55,
+    "away_xg": 1.36,
+    "home_win_prob": 0.4188,
+    "draw_prob": 0.2464,
+    "away_win_prob": 0.3347,
+    "over_25_prob": 0.5556,
+    "value_home": 0.0565,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6088,13 +2006,13 @@
     "home_odds": 2.2,
     "draw_odds": 3.26,
     "away_odds": 3.15,
-    "home_xg": 1.89,
-    "away_xg": 1.32,
-    "home_win_prob": 0.5066,
-    "draw_prob": 0.2251,
-    "away_win_prob": 0.2683,
-    "over_25_prob": 0.6207,
-    "value_home": 0.052,
+    "home_xg": 1.67,
+    "away_xg": 1.29,
+    "home_win_prob": 0.4628,
+    "draw_prob": 0.2406,
+    "away_win_prob": 0.2966,
+    "over_25_prob": 0.5669,
+    "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6198,13 +2116,13 @@
     "home_odds": 3.32,
     "draw_odds": 3.45,
     "away_odds": 2.04,
-    "home_xg": 1.39,
-    "away_xg": 0.94,
-    "home_win_prob": 0.473,
-    "draw_prob": 0.2727,
-    "away_win_prob": 0.2543,
-    "over_25_prob": 0.4115,
-    "value_home": 0.1718,
+    "home_xg": 1.41,
+    "away_xg": 1.42,
+    "home_win_prob": 0.372,
+    "draw_prob": 0.2516,
+    "away_win_prob": 0.3765,
+    "over_25_prob": 0.5371,
+    "value_home": 0.0708,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -6308,15 +2226,15 @@
     "home_odds": 2.0,
     "draw_odds": 3.26,
     "away_odds": 3.71,
-    "home_xg": 1.45,
-    "away_xg": 1.4,
-    "home_win_prob": 0.3859,
-    "draw_prob": 0.2505,
-    "away_win_prob": 0.3636,
-    "over_25_prob": 0.5417,
-    "value_home": 0,
+    "home_xg": 1.91,
+    "away_xg": 1.14,
+    "home_win_prob": 0.5517,
+    "draw_prob": 0.223,
+    "away_win_prob": 0.2253,
+    "over_25_prob": 0.5864,
+    "value_home": 0.0517,
     "value_draw": 0,
-    "value_away": 0.094,
+    "value_away": 0,
     "details": {
       "h2h": [],
       "home_form": [
@@ -6356,15 +2274,15 @@
     "home_odds": 1.91,
     "draw_odds": 3.34,
     "away_odds": 3.89,
-    "home_xg": 1.57,
-    "away_xg": 1.32,
-    "home_win_prob": 0.4322,
-    "draw_prob": 0.2465,
-    "away_win_prob": 0.3213,
-    "over_25_prob": 0.551,
+    "home_xg": 1.84,
+    "away_xg": 1.06,
+    "home_win_prob": 0.555,
+    "draw_prob": 0.2282,
+    "away_win_prob": 0.2168,
+    "over_25_prob": 0.5527,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0642,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -6436,425 +2354,21 @@
   },
   {
     "league": "SP1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Santander",
-    "away_team": "La Coruna",
-    "home_odds": 2.3,
-    "draw_odds": 3.71,
-    "away_odds": 2.77,
-    "home_xg": 1.24,
-    "away_xg": 1.23,
-    "home_win_prob": 0.3663,
-    "draw_prob": 0.2721,
-    "away_win_prob": 0.3615,
-    "over_25_prob": 0.4481,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-25",
-          "home": "La Coruna",
-          "away": "Santander",
-          "score": "0–1"
-        },
-        {
-          "date": "2025-10-19",
-          "home": "Santander",
-          "away": "La Coruna",
-          "score": "2–1"
-        },
-        {
-          "date": "2025-04-27",
-          "home": "Santander",
-          "away": "La Coruna",
-          "score": "2–1"
-        },
-        {
-          "date": "2024-10-27",
-          "home": "La Coruna",
-          "away": "Santander",
-          "score": "1–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Cadiz",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Valladolid",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Huesca",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Almeria",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Sp Gijon",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Albacete",
-          "score": "0–4"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Valladolid",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Cadiz",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Burgos",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Huesca",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Sp Gijon",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Ceuta",
-          "score": "1–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Vallecano",
-    "away_team": "Levante",
-    "home_odds": 1.77,
-    "draw_odds": 3.77,
-    "away_odds": 4.26,
-    "home_xg": 1.27,
-    "away_xg": 1.28,
-    "home_win_prob": 0.3641,
-    "draw_prob": 0.2671,
-    "away_win_prob": 0.3688,
-    "over_25_prob": 0.4686,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.1341,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-16",
-          "home": "Vallecano",
-          "away": "Levante",
-          "score": "1–1"
-        },
-        {
-          "date": "2025-10-19",
-          "home": "Levante",
-          "away": "Vallecano",
-          "score": "0–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Villarreal",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Girona",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Sociedad",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Espanol",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Elche",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Levante",
-          "score": "1–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Betis",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Celta",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Villarreal",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Espanol",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Sociedad",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Vallecano",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Villarreal",
-    "away_team": "Sociedad",
-    "home_odds": 1.77,
-    "draw_odds": 4.18,
-    "away_odds": 3.83,
-    "home_xg": 1.7,
-    "away_xg": 1.17,
-    "home_win_prob": 0.4969,
-    "draw_prob": 0.2401,
-    "away_win_prob": 0.263,
-    "over_25_prob": 0.5461,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-03-20",
-          "home": "Villarreal",
-          "away": "Sociedad",
-          "score": "3–1"
-        },
-        {
-          "date": "2025-11-30",
-          "home": "Sociedad",
-          "away": "Villarreal",
-          "score": "2–3"
-        },
-        {
-          "date": "2025-04-20",
-          "home": "Villarreal",
-          "away": "Sociedad",
-          "score": "2–2"
-        },
-        {
-          "date": "2025-01-13",
-          "home": "Sociedad",
-          "away": "Villarreal",
-          "score": "1–0"
-        },
-        {
-          "date": "2024-02-23",
-          "home": "Sociedad",
-          "away": "Villarreal",
-          "score": "1–3"
-        },
-        {
-          "date": "2023-12-09",
-          "home": "Villarreal",
-          "away": "Sociedad",
-          "score": "0–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Ath Madrid",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Sevilla",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Levante",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Celta",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Sociedad",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Elche",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Espanol",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Girona",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Sevilla",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Vallecano",
-          "score": "3–3"
-        },
-        {
-          "opponent": "Villarreal",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Ath Madrid",
-          "score": "3–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP1",
-    "date": "2026-12-05 00:00",
-    "home_team": "Barcelona",
-    "away_team": "Celta",
-    "home_odds": 1.15,
-    "draw_odds": 8.47,
-    "away_odds": 13.31,
-    "home_xg": 1.68,
-    "away_xg": 1.5,
-    "home_win_prob": 0.4208,
-    "draw_prob": 0.2347,
-    "away_win_prob": 0.3444,
-    "over_25_prob": 0.6149,
-    "value_home": 0,
-    "value_draw": 0.1167,
-    "value_away": 0.2693,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-04-22",
-          "home": "Barcelona",
-          "away": "Celta",
-          "score": "1–0"
-        },
-        {
-          "date": "2025-11-09",
-          "home": "Celta",
-          "away": "Barcelona",
-          "score": "2–4"
-        },
-        {
-          "date": "2025-04-19",
-          "home": "Barcelona",
-          "away": "Celta",
-          "score": "4–3"
-        },
-        {
-          "date": "2024-11-23",
-          "home": "Celta",
-          "away": "Barcelona",
-          "score": "2–2"
-        },
-        {
-          "date": "2024-02-17",
-          "home": "Celta",
-          "away": "Barcelona",
-          "score": "1–2"
-        },
-        {
-          "date": "2023-09-23",
-          "home": "Barcelona",
-          "away": "Celta",
-          "score": "3–2"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Betis",
-          "score": "3–1"
-        },
-        {
-          "opponent": "Real Madrid",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Celta",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Espanol",
-          "score": "4–1"
-        },
-        {
-          "opponent": "Vallecano",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Sevilla",
-          "score": "5–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Ath Bilbao",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Ath Madrid",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Villarreal",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Barcelona",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Valencia",
-          "score": "2–3"
-        },
-        {
-          "opponent": "Betis",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP1",
     "date": "2026-12-06 00:00",
     "home_team": "Osasuna",
     "away_team": "Elche",
     "home_odds": 2.01,
     "draw_odds": 3.41,
     "away_odds": 3.63,
-    "home_xg": 1.59,
-    "away_xg": 0.97,
-    "home_win_prob": 0.5177,
-    "draw_prob": 0.2515,
-    "away_win_prob": 0.2308,
-    "over_25_prob": 0.4708,
+    "home_xg": 1.07,
+    "away_xg": 1.17,
+    "home_win_prob": 0.3312,
+    "draw_prob": 0.2878,
+    "away_win_prob": 0.381,
+    "over_25_prob": 0.3878,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.1055,
     "details": {
       "h2h": [
         {
@@ -6932,13 +2446,13 @@
     "home_odds": 5.03,
     "draw_odds": 4.51,
     "away_odds": 1.54,
-    "home_xg": 2.05,
-    "away_xg": 1.69,
-    "home_win_prob": 0.4636,
-    "draw_prob": 0.2131,
-    "away_win_prob": 0.3233,
-    "over_25_prob": 0.7193,
-    "value_home": 0.2648,
+    "home_xg": 1.71,
+    "away_xg": 1.49,
+    "home_win_prob": 0.4298,
+    "draw_prob": 0.2335,
+    "away_win_prob": 0.3367,
+    "over_25_prob": 0.619,
+    "value_home": 0.231,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -7042,15 +2556,15 @@
     "home_odds": 2.44,
     "draw_odds": 2.9,
     "away_odds": 3.16,
-    "home_xg": 1.46,
-    "away_xg": 1.43,
-    "home_win_prob": 0.3824,
-    "draw_prob": 0.2486,
-    "away_win_prob": 0.369,
-    "over_25_prob": 0.551,
-    "value_home": 0,
+    "home_xg": 1.91,
+    "away_xg": 1.27,
+    "home_win_prob": 0.5221,
+    "draw_prob": 0.2238,
+    "away_win_prob": 0.2542,
+    "over_25_prob": 0.6144,
+    "value_home": 0.1122,
     "value_draw": 0,
-    "value_away": 0.0526,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -7152,15 +2666,15 @@
     "home_odds": 1.6,
     "draw_odds": 4.31,
     "away_odds": 4.77,
-    "home_xg": 1.59,
-    "away_xg": 1.63,
-    "home_win_prob": 0.3745,
-    "draw_prob": 0.234,
-    "away_win_prob": 0.3914,
-    "over_25_prob": 0.6232,
+    "home_xg": 1.43,
+    "away_xg": 1.42,
+    "home_win_prob": 0.3769,
+    "draw_prob": 0.2506,
+    "away_win_prob": 0.3725,
+    "over_25_prob": 0.5417,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1818,
+    "value_away": 0.1628,
     "details": {
       "h2h": [
         {
@@ -7262,15 +2776,15 @@
     "home_odds": 1.42,
     "draw_odds": 4.51,
     "away_odds": 6.98,
-    "home_xg": 1.59,
-    "away_xg": 1.11,
-    "home_win_prob": 0.4842,
-    "draw_prob": 0.25,
-    "away_win_prob": 0.2659,
-    "over_25_prob": 0.5057,
+    "home_xg": 2.08,
+    "away_xg": 1.52,
+    "home_win_prob": 0.5042,
+    "draw_prob": 0.2128,
+    "away_win_prob": 0.283,
+    "over_25_prob": 0.6953,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.1226,
+    "value_away": 0.1397,
     "details": {
       "h2h": [],
       "home_form": [
@@ -7329,337 +2843,19 @@
   },
   {
     "league": "SP2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Sociedad B",
-    "away_team": "Leganes",
-    "home_odds": 2.2,
-    "draw_odds": 3.35,
-    "away_odds": 2.96,
-    "home_xg": 1.67,
-    "away_xg": 1.22,
-    "home_win_prob": 0.4784,
-    "draw_prob": 0.2418,
-    "away_win_prob": 0.2798,
-    "over_25_prob": 0.5508,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2026-01-24",
-          "home": "Leganes",
-          "away": "Sociedad B",
-          "score": "2–0"
-        },
-        {
-          "date": "2025-11-08",
-          "home": "Sociedad B",
-          "away": "Leganes",
-          "score": "2–1"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Cultural Leonesa",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Mirandes",
-          "score": "2–2"
-        },
-        {
-          "opponent": "Burgos",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Santander",
-          "score": "1–3"
-        },
-        {
-          "opponent": "Eibar",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Granada",
-          "score": "0–2"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Cadiz",
-          "score": "3–0"
-        },
-        {
-          "opponent": "La Coruna",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Las Palmas",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Almeria",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Malaga",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Valladolid",
-          "score": "3–2"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Sabadell",
-    "away_team": "Eibar",
-    "home_odds": 2.62,
-    "draw_odds": 3.09,
-    "away_odds": 2.58,
-    "home_xg": 1.85,
-    "away_xg": 1.31,
-    "home_win_prob": 0.4999,
-    "draw_prob": 0.2279,
-    "away_win_prob": 0.2722,
-    "over_25_prob": 0.6104,
-    "value_home": 0.1182,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [],
-      "home_form": [],
-      "away_form": [
-        {
-          "opponent": "Castellon",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Cultural Leonesa",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Mirandes",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Albacete",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Valladolid",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Sociedad B",
-          "score": "0–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Andorra",
-    "away_team": "Oviedo",
-    "home_odds": 2.12,
-    "draw_odds": 3.29,
-    "away_odds": 3.16,
-    "home_xg": 1.55,
-    "away_xg": 1.27,
-    "home_win_prob": 0.4381,
-    "draw_prob": 0.2494,
-    "away_win_prob": 0.3125,
-    "over_25_prob": 0.5346,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0,
-    "details": {
-      "h2h": [
-        {
-          "date": "2024-05-26",
-          "home": "Oviedo",
-          "away": "Andorra",
-          "score": "3–0"
-        },
-        {
-          "date": "2023-09-18",
-          "home": "Andorra",
-          "away": "Oviedo",
-          "score": "1–0"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Ceuta",
-          "score": "0–2"
-        },
-        {
-          "opponent": "Las Palmas",
-          "score": "5–1"
-        },
-        {
-          "opponent": "Albacete",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Valladolid",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Santander",
-          "score": "6–2"
-        },
-        {
-          "opponent": "Malaga",
-          "score": "3–3"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Mallorca",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Real Madrid",
-          "score": "2–0"
-        },
-        {
-          "opponent": "Betis",
-          "score": "3–0"
-        },
-        {
-          "opponent": "Celta",
-          "score": "0–3"
-        },
-        {
-          "opponent": "Levante",
-          "score": "4–2"
-        },
-        {
-          "opponent": "Espanol",
-          "score": "1–1"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP2",
-    "date": "2026-12-05 00:00",
-    "home_team": "Tenerife",
-    "away_team": "Eldense",
-    "home_odds": 2.05,
-    "draw_odds": 3.03,
-    "away_odds": 3.59,
-    "home_xg": 1.75,
-    "away_xg": 1.56,
-    "home_win_prob": 0.4247,
-    "draw_prob": 0.2296,
-    "away_win_prob": 0.3457,
-    "over_25_prob": 0.6414,
-    "value_home": 0,
-    "value_draw": 0,
-    "value_away": 0.0671,
-    "details": {
-      "h2h": [
-        {
-          "date": "2025-01-25",
-          "home": "Tenerife",
-          "away": "Eldense",
-          "score": "0–1"
-        },
-        {
-          "date": "2024-08-19",
-          "home": "Eldense",
-          "away": "Tenerife",
-          "score": "2–1"
-        },
-        {
-          "date": "2024-02-19",
-          "home": "Tenerife",
-          "away": "Eldense",
-          "score": "1–0"
-        },
-        {
-          "date": "2023-12-02",
-          "home": "Eldense",
-          "away": "Tenerife",
-          "score": "0–3"
-        }
-      ],
-      "home_form": [
-        {
-          "opponent": "Oviedo",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Ferrol",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Eibar",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Burgos",
-          "score": "0–0"
-        },
-        {
-          "opponent": "Granada",
-          "score": "2–1"
-        },
-        {
-          "opponent": "Cadiz",
-          "score": "2–1"
-        }
-      ],
-      "away_form": [
-        {
-          "opponent": "Huesca",
-          "score": "3–2"
-        },
-        {
-          "opponent": "Castellon",
-          "score": "1–1"
-        },
-        {
-          "opponent": "Almeria",
-          "score": "5–0"
-        },
-        {
-          "opponent": "Ferrol",
-          "score": "1–0"
-        },
-        {
-          "opponent": "Cartagena",
-          "score": "0–1"
-        },
-        {
-          "opponent": "Elche",
-          "score": "2–0"
-        }
-      ]
-    }
-  },
-  {
-    "league": "SP2",
     "date": "2026-12-06 00:00",
     "home_team": "Celta B",
     "away_team": "Mallorca",
     "home_odds": 4.03,
     "draw_odds": 3.6,
     "away_odds": 1.76,
-    "home_xg": 1.46,
-    "away_xg": 1.29,
-    "home_win_prob": 0.4113,
-    "draw_prob": 0.2547,
-    "away_win_prob": 0.334,
-    "over_25_prob": 0.518,
-    "value_home": 0.1632,
+    "home_xg": 1.32,
+    "away_xg": 1.68,
+    "home_win_prob": 0.3021,
+    "draw_prob": 0.2393,
+    "away_win_prob": 0.4586,
+    "over_25_prob": 0.5759,
+    "value_home": 0.0539,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -7701,15 +2897,15 @@
     "home_odds": 1.69,
     "draw_odds": 3.7,
     "away_odds": 4.36,
-    "home_xg": 1.74,
-    "away_xg": 1.03,
-    "home_win_prob": 0.5393,
-    "draw_prob": 0.237,
-    "away_win_prob": 0.2237,
-    "over_25_prob": 0.5223,
+    "home_xg": 1.16,
+    "away_xg": 1.43,
+    "home_win_prob": 0.3061,
+    "draw_prob": 0.2619,
+    "away_win_prob": 0.432,
+    "over_25_prob": 0.4786,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.2027,
     "details": {
       "h2h": [
         {
@@ -7799,13 +2995,13 @@
     "home_odds": 2.76,
     "draw_odds": 3.38,
     "away_odds": 2.29,
-    "home_xg": 1.52,
-    "away_xg": 1.57,
-    "home_win_prob": 0.3695,
-    "draw_prob": 0.2394,
-    "away_win_prob": 0.3911,
-    "over_25_prob": 0.5958,
-    "value_home": 0,
+    "home_xg": 1.81,
+    "away_xg": 1.13,
+    "home_win_prob": 0.5317,
+    "draw_prob": 0.2312,
+    "away_win_prob": 0.237,
+    "over_25_prob": 0.562,
+    "value_home": 0.1694,
     "value_draw": 0,
     "value_away": 0,
     "details": {
@@ -7885,12 +3081,12 @@
     "home_odds": 2.23,
     "draw_odds": 3.17,
     "away_odds": 3.02,
-    "home_xg": 1.44,
-    "away_xg": 1.32,
-    "home_win_prob": 0.3999,
-    "draw_prob": 0.2547,
-    "away_win_prob": 0.3454,
-    "over_25_prob": 0.5204,
+    "home_xg": 1.65,
+    "away_xg": 1.43,
+    "home_win_prob": 0.4282,
+    "draw_prob": 0.2384,
+    "away_win_prob": 0.3334,
+    "over_25_prob": 0.5936,
     "value_home": 0,
     "value_draw": 0,
     "value_away": 0,
@@ -7983,15 +3179,15 @@
     "home_odds": 1.68,
     "draw_odds": 3.7,
     "away_odds": 4.37,
-    "home_xg": 1.72,
-    "away_xg": 1.06,
-    "home_win_prob": 0.5274,
-    "draw_prob": 0.2389,
-    "away_win_prob": 0.2337,
-    "over_25_prob": 0.5248,
+    "home_xg": 1.56,
+    "away_xg": 1.43,
+    "home_win_prob": 0.4068,
+    "draw_prob": 0.2434,
+    "away_win_prob": 0.3499,
+    "over_25_prob": 0.5738,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0,
+    "value_away": 0.121,
     "details": {
       "h2h": [
         {
@@ -8069,15 +3265,15 @@
     "home_odds": 1.77,
     "draw_odds": 3.41,
     "away_odds": 4.17,
-    "home_xg": 1.51,
-    "away_xg": 1.32,
-    "home_win_prob": 0.4175,
-    "draw_prob": 0.2503,
-    "away_win_prob": 0.3322,
-    "over_25_prob": 0.537,
+    "home_xg": 1.73,
+    "away_xg": 1.21,
+    "home_win_prob": 0.4948,
+    "draw_prob": 0.2374,
+    "away_win_prob": 0.2678,
+    "over_25_prob": 0.5622,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0924,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
@@ -8167,15 +3363,15 @@
     "home_odds": 1.71,
     "draw_odds": 3.86,
     "away_odds": 3.93,
-    "home_xg": 1.64,
-    "away_xg": 1.4,
-    "home_win_prob": 0.4321,
-    "draw_prob": 0.2398,
-    "away_win_prob": 0.3281,
-    "over_25_prob": 0.5848,
+    "home_xg": 1.31,
+    "away_xg": 1.06,
+    "home_win_prob": 0.4226,
+    "draw_prob": 0.2761,
+    "away_win_prob": 0.3013,
+    "over_25_prob": 0.4221,
     "value_home": 0,
     "value_draw": 0,
-    "value_away": 0.0736,
+    "value_away": 0,
     "details": {
       "h2h": [
         {
