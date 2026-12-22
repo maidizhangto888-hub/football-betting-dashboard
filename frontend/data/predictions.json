@@ -1,1 +1,258 @@
-[]
+[
+  {
+    "league": "E2",
+    "date": "2026-12-22 00:00",
+    "home_team": "Mansfield",
+    "away_team": "Leyton Orient",
+    "home_odds": 2.03,
+    "draw_odds": 3.55,
+    "away_odds": 3.32,
+    "home_xg": 1.69,
+    "away_xg": 1.46,
+    "home_win_prob": 0.4313,
+    "draw_prob": 0.2353,
+    "away_win_prob": 0.3333,
+    "over_25_prob": 0.6085,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-04-14",
+          "home": "Leyton Orient",
+          "away": "Mansfield",
+          "score": "0–0"
+        },
+        {
+          "date": "2025-08-23",
+          "home": "Mansfield",
+          "away": "Leyton Orient",
+          "score": "4–1"
+        },
+        {
+          "date": "2025-04-08",
+          "home": "Mansfield",
+          "away": "Leyton Orient",
+          "score": "2–3"
+        },
+        {
+          "date": "2025-02-11",
+          "home": "Leyton Orient",
+          "away": "Mansfield",
+          "score": "3–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Cardiff",
+          "score": "5–4"
+        },
+        {
+          "opponent": "Luton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Burton",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Northampton",
+          "score": "4–1"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Reading",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Blackpool",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Wigan",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Exeter",
+          "score": "0–0"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "2–4"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "1–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "P1",
+    "date": "2026-12-22 00:00",
+    "home_team": "Sp Braga",
+    "away_team": "Academico Viseu",
+    "home_odds": 1.44,
+    "draw_odds": 4.5,
+    "away_odds": 6.46,
+    "home_xg": 1.71,
+    "away_xg": 1.55,
+    "home_win_prob": 0.4177,
+    "draw_prob": 0.2318,
+    "away_win_prob": 0.3506,
+    "over_25_prob": 0.6314,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1958,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Estrela",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Estoril",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Famalicao",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Arouca",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Porto",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Sp Lisbon",
+          "score": "2–2"
+        }
+      ],
+      "away_form": []
+    }
+  },
+  {
+    "league": "P1",
+    "date": "2026-12-22 00:00",
+    "home_team": "Sp Lisbon",
+    "away_team": "Estoril",
+    "home_odds": 1.17,
+    "draw_odds": 7.26,
+    "away_odds": 12.41,
+    "home_xg": 1.28,
+    "away_xg": 1.26,
+    "home_win_prob": 0.3709,
+    "draw_prob": 0.2677,
+    "away_win_prob": 0.3614,
+    "over_25_prob": 0.466,
+    "value_home": 0,
+    "value_draw": 0.13,
+    "value_away": 0.2808,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-27",
+          "home": "Sp Lisbon",
+          "away": "Estoril",
+          "score": "3–0"
+        },
+        {
+          "date": "2025-09-27",
+          "home": "Estoril",
+          "away": "Sp Lisbon",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-03-03",
+          "home": "Sp Lisbon",
+          "away": "Estoril",
+          "score": "3–1"
+        },
+        {
+          "date": "2024-09-27",
+          "home": "Estoril",
+          "away": "Sp Lisbon",
+          "score": "0–3"
+        },
+        {
+          "date": "2024-05-11",
+          "home": "Estoril",
+          "away": "Sp Lisbon",
+          "score": "0–1"
+        },
+        {
+          "date": "2024-01-05",
+          "home": "Sp Lisbon",
+          "away": "Estoril",
+          "score": "5–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Gil Vicente",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Guimaraes",
+          "score": "5–1"
+        },
+        {
+          "opponent": "Tondela",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Benfica",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Santa Clara",
+          "score": "4–2"
+        },
+        {
+          "opponent": "Estoril",
+          "score": "3–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Alverca",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Sp Braga",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Moreirense",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Arouca",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Nacional",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Sp Lisbon",
+          "score": "3–0"
+        }
+      ]
+    }
+  }
+]
