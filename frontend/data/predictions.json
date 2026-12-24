@@ -1,1 +1,3545 @@
-[]
+[
+  {
+    "league": "B1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Club Brugge",
+    "away_team": "Charleroi",
+    "home_odds": 1.37,
+    "draw_odds": 5.11,
+    "away_odds": 6.32,
+    "home_xg": 1.89,
+    "away_xg": 1.22,
+    "home_win_prob": 0.5289,
+    "draw_prob": 0.2251,
+    "away_win_prob": 0.2459,
+    "over_25_prob": 0.5995,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.0877,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Kortrijk",
+    "away_team": "Cercle Brugge",
+    "home_odds": 2.39,
+    "draw_odds": 3.49,
+    "away_odds": 2.63,
+    "home_xg": 1.39,
+    "away_xg": 1.18,
+    "home_win_prob": 0.4171,
+    "draw_prob": 0.2642,
+    "away_win_prob": 0.3187,
+    "over_25_prob": 0.4736,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Oud-Heverlee Leuven",
+    "away_team": "Westerlo",
+    "home_odds": 1.91,
+    "draw_odds": 3.72,
+    "away_odds": 3.43,
+    "home_xg": 1.97,
+    "away_xg": 1.54,
+    "home_win_prob": 0.4771,
+    "draw_prob": 0.2187,
+    "away_win_prob": 0.3042,
+    "over_25_prob": 0.6793,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-26 00:00",
+    "home_team": "RAAL La Louviere",
+    "away_team": "Beveren",
+    "home_odds": 2.74,
+    "draw_odds": 3.36,
+    "away_odds": 2.37,
+    "home_xg": 1.8,
+    "away_xg": 1.37,
+    "home_win_prob": 0.4756,
+    "draw_prob": 0.2306,
+    "away_win_prob": 0.2938,
+    "over_25_prob": 0.6126,
+    "value_home": 0.1106,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Standard",
+    "away_team": "St. Gilloise",
+    "home_odds": 5.65,
+    "draw_odds": 4.26,
+    "away_odds": 1.49,
+    "home_xg": 1.45,
+    "away_xg": 1.12,
+    "home_win_prob": 0.4463,
+    "draw_prob": 0.2616,
+    "away_win_prob": 0.2921,
+    "over_25_prob": 0.4735,
+    "value_home": 0.2693,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-27 00:00",
+    "home_team": "Anderlecht",
+    "away_team": "St Truiden",
+    "home_odds": 1.82,
+    "draw_odds": 3.85,
+    "away_odds": 3.65,
+    "home_xg": 1.58,
+    "away_xg": 1.37,
+    "home_win_prob": 0.424,
+    "draw_prob": 0.2443,
+    "away_win_prob": 0.3317,
+    "over_25_prob": 0.5647,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.0577,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-27 00:00",
+    "home_team": "Genk",
+    "away_team": "Lommel SK",
+    "home_odds": 1.35,
+    "draw_odds": 5.11,
+    "away_odds": 6.82,
+    "home_xg": 1.28,
+    "away_xg": 1.11,
+    "home_win_prob": 0.4031,
+    "draw_prob": 0.2762,
+    "away_win_prob": 0.3207,
+    "over_25_prob": 0.4274,
+    "value_home": 0,
+    "value_draw": 0.0805,
+    "value_away": 0.1741,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-27 00:00",
+    "home_team": "Gent",
+    "away_team": "Antwerp",
+    "home_odds": 1.68,
+    "draw_odds": 3.77,
+    "away_odds": 4.5,
+    "home_xg": 1.96,
+    "away_xg": 1.14,
+    "home_win_prob": 0.5625,
+    "draw_prob": 0.219,
+    "away_win_prob": 0.2185,
+    "over_25_prob": 0.5971,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "B1",
+    "date": "2026-12-27 00:00",
+    "home_team": "Mechelen",
+    "away_team": "Waregem",
+    "home_odds": 2.81,
+    "draw_odds": 3.38,
+    "away_odds": 2.31,
+    "home_xg": 1.46,
+    "away_xg": 1.21,
+    "home_win_prob": 0.4287,
+    "draw_prob": 0.2578,
+    "away_win_prob": 0.3136,
+    "over_25_prob": 0.4985,
+    "value_home": 0.0728,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": []
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Aston Villa",
+    "away_team": "Leeds",
+    "home_odds": 2.16,
+    "draw_odds": 3.45,
+    "away_odds": 3.2,
+    "home_xg": 1.81,
+    "away_xg": 1.34,
+    "home_win_prob": 0.4843,
+    "draw_prob": 0.2304,
+    "away_win_prob": 0.2853,
+    "over_25_prob": 0.6083,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-21",
+          "home": "Aston Villa",
+          "away": "Leeds",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-11-23",
+          "home": "Leeds",
+          "away": "Aston Villa",
+          "score": "1–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Liverpool",
+          "score": "4–2"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "4–3"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "1–4"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "1–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "West Ham",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Man United",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Everton",
+    "away_team": "Sunderland",
+    "home_odds": 1.85,
+    "draw_odds": 3.43,
+    "away_odds": 4.3,
+    "home_xg": 1.39,
+    "away_xg": 1.5,
+    "home_win_prob": 0.3514,
+    "draw_prob": 0.2482,
+    "away_win_prob": 0.4004,
+    "over_25_prob": 0.551,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1678,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-05-17",
+          "home": "Everton",
+          "away": "Sunderland",
+          "score": "1–3"
+        },
+        {
+          "date": "2025-11-03",
+          "home": "Sunderland",
+          "away": "Everton",
+          "score": "1–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Sunderland",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Man City",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Liverpool",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Man United",
+          "score": "0–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Everton",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "4–3"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Fulham",
+    "away_team": "Brighton",
+    "home_odds": 3.88,
+    "draw_odds": 3.62,
+    "away_odds": 1.88,
+    "home_xg": 1.14,
+    "away_xg": 1.13,
+    "home_win_prob": 0.3595,
+    "draw_prob": 0.286,
+    "away_win_prob": 0.3545,
+    "over_25_prob": 0.3958,
+    "value_home": 0.1017,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-24",
+          "home": "Fulham",
+          "away": "Brighton",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-08-16",
+          "home": "Brighton",
+          "away": "Fulham",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-03-08",
+          "home": "Brighton",
+          "away": "Fulham",
+          "score": "2–1"
+        },
+        {
+          "date": "2024-12-05",
+          "home": "Fulham",
+          "away": "Brighton",
+          "score": "3–1"
+        },
+        {
+          "date": "2024-03-02",
+          "home": "Fulham",
+          "away": "Brighton",
+          "score": "3–0"
+        },
+        {
+          "date": "2023-10-29",
+          "home": "Brighton",
+          "away": "Fulham",
+          "score": "1–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Newcastle",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "3–1"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "2–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Leeds",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "0–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Ipswich",
+    "away_team": "Brentford",
+    "home_odds": 4.47,
+    "draw_odds": 4.08,
+    "away_odds": 1.68,
+    "home_xg": 1.34,
+    "away_xg": 1.58,
+    "home_win_prob": 0.3244,
+    "draw_prob": 0.2453,
+    "away_win_prob": 0.4304,
+    "over_25_prob": 0.5579,
+    "value_home": 0.1007,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2025-05-10",
+          "home": "Ipswich",
+          "away": "Brentford",
+          "score": "0–1"
+        },
+        {
+          "date": "2024-10-26",
+          "home": "Brentford",
+          "away": "Ipswich",
+          "score": "4–3"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "QPR",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Middlesbrough",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Birmingham",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Leicester",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Hull",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Liverpool",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Man City",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Man United",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "3–4"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Tottenham",
+    "away_team": "Bournemouth",
+    "home_odds": 2.22,
+    "draw_odds": 3.5,
+    "away_odds": 3.02,
+    "home_xg": 1.7,
+    "away_xg": 1.48,
+    "home_win_prob": 0.4295,
+    "draw_prob": 0.2343,
+    "away_win_prob": 0.3362,
+    "over_25_prob": 0.6149,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-07",
+          "home": "Bournemouth",
+          "away": "Tottenham",
+          "score": "3–2"
+        },
+        {
+          "date": "2025-08-30",
+          "home": "Tottenham",
+          "away": "Bournemouth",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-03-09",
+          "home": "Tottenham",
+          "away": "Bournemouth",
+          "score": "2–2"
+        },
+        {
+          "date": "2024-12-05",
+          "home": "Bournemouth",
+          "away": "Tottenham",
+          "score": "1–0"
+        },
+        {
+          "date": "2023-12-31",
+          "home": "Tottenham",
+          "away": "Bournemouth",
+          "score": "3–1"
+        },
+        {
+          "date": "2023-08-26",
+          "home": "Bournemouth",
+          "away": "Tottenham",
+          "score": "0–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Everton",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "1–4"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Nott'm Forest",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Fulham",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "0–0"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "0–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Hull",
+    "away_team": "Liverpool",
+    "home_odds": 5.44,
+    "draw_odds": 4.42,
+    "away_odds": 1.52,
+    "home_xg": 1.61,
+    "away_xg": 1.31,
+    "home_win_prob": 0.4441,
+    "draw_prob": 0.2442,
+    "away_win_prob": 0.3117,
+    "over_25_prob": 0.5579,
+    "value_home": 0.2603,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Norwich",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Birmingham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Coventry",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Sheffield Weds",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Derby",
+          "score": "4–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Aston Villa",
+          "score": "4–2"
+        },
+        {
+          "opponent": "Man United",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Everton",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "0–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-26 00:00",
+    "home_team": "Newcastle",
+    "away_team": "Man City",
+    "home_odds": 3.72,
+    "draw_odds": 3.94,
+    "away_odds": 1.84,
+    "home_xg": 1.36,
+    "away_xg": 0.7,
+    "home_win_prob": 0.5265,
+    "draw_prob": 0.2811,
+    "away_win_prob": 0.1924,
+    "over_25_prob": 0.3392,
+    "value_home": 0.2577,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-21",
+          "home": "Man City",
+          "away": "Newcastle",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-11-22",
+          "home": "Newcastle",
+          "away": "Man City",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-02-15",
+          "home": "Man City",
+          "away": "Newcastle",
+          "score": "4–0"
+        },
+        {
+          "date": "2024-09-28",
+          "home": "Newcastle",
+          "away": "Man City",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-01-13",
+          "home": "Newcastle",
+          "away": "Man City",
+          "score": "2–3"
+        },
+        {
+          "date": "2023-08-19",
+          "home": "Man City",
+          "away": "Newcastle",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "West Ham",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Man United",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Everton",
+          "score": "2–3"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Bournemouth",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Everton",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Burnley",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "0–3"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "0–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-27 00:00",
+    "home_team": "Coventry",
+    "away_team": "Chelsea",
+    "home_odds": 4.62,
+    "draw_odds": 4.27,
+    "away_odds": 1.63,
+    "home_xg": 1.79,
+    "away_xg": 1.55,
+    "home_win_prob": 0.4357,
+    "draw_prob": 0.2279,
+    "away_win_prob": 0.3364,
+    "over_25_prob": 0.6473,
+    "value_home": 0.2193,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Wrexham",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Portsmouth",
+          "score": "5–1"
+        },
+        {
+          "opponent": "Sheffield Weds",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Derby",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Southampton",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Preston",
+          "score": "3–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Sunderland",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Liverpool",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Everton",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "1–4"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-27 00:00",
+    "home_team": "Man United",
+    "away_team": "Nott'm Forest",
+    "home_odds": 2.0,
+    "draw_odds": 3.68,
+    "away_odds": 3.38,
+    "home_xg": 1.63,
+    "away_xg": 1.07,
+    "home_win_prob": 0.5034,
+    "draw_prob": 0.247,
+    "away_win_prob": 0.2496,
+    "over_25_prob": 0.5056,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-05-17",
+          "home": "Man United",
+          "away": "Nott'm Forest",
+          "score": "3–2"
+        },
+        {
+          "date": "2025-11-01",
+          "home": "Nott'm Forest",
+          "away": "Man United",
+          "score": "2–2"
+        },
+        {
+          "date": "2025-04-01",
+          "home": "Nott'm Forest",
+          "away": "Man United",
+          "score": "1–0"
+        },
+        {
+          "date": "2024-12-07",
+          "home": "Man United",
+          "away": "Nott'm Forest",
+          "score": "2–3"
+        },
+        {
+          "date": "2023-12-30",
+          "home": "Nott'm Forest",
+          "away": "Man United",
+          "score": "2–1"
+        },
+        {
+          "date": "2023-08-26",
+          "home": "Man United",
+          "away": "Nott'm Forest",
+          "score": "3–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Nott'm Forest",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Liverpool",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Brentford",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Crystal Palace",
+          "score": "2–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Man United",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "0–5"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Man City",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E0",
+    "date": "2026-12-27 00:00",
+    "home_team": "Crystal Palace",
+    "away_team": "Arsenal",
+    "home_odds": 6.69,
+    "draw_odds": 4.76,
+    "away_odds": 1.41,
+    "home_xg": 1.77,
+    "away_xg": 1.32,
+    "home_win_prob": 0.4796,
+    "draw_prob": 0.2333,
+    "away_win_prob": 0.2871,
+    "over_25_prob": 0.5955,
+    "value_home": 0.3301,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-05-24",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "score": "1–2"
+        },
+        {
+          "date": "2025-10-26",
+          "home": "Arsenal",
+          "away": "Crystal Palace",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-04-23",
+          "home": "Arsenal",
+          "away": "Crystal Palace",
+          "score": "2–2"
+        },
+        {
+          "date": "2024-12-21",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "score": "1–5"
+        },
+        {
+          "date": "2024-01-20",
+          "home": "Arsenal",
+          "away": "Crystal Palace",
+          "score": "5–0"
+        },
+        {
+          "date": "2023-08-21",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "score": "0–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Arsenal",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Everton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Newcastle",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Crystal Palace",
+          "score": "1–2"
+        },
+        {
+          "opponent": "West Ham",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Man City",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Brighton",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "1–4"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "2–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Bolton",
+    "away_team": "Burnley",
+    "home_odds": 2.24,
+    "draw_odds": 3.6,
+    "away_odds": 2.88,
+    "home_xg": 1.74,
+    "away_xg": 1.67,
+    "home_win_prob": 0.401,
+    "draw_prob": 0.2268,
+    "away_win_prob": 0.3722,
+    "over_25_prob": 0.6609,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Luton",
+          "score": "2–3"
+        },
+        {
+          "opponent": "Huddersfield",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "5–1"
+        },
+        {
+          "opponent": "Stockport",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Doncaster",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Wycombe",
+          "score": "3–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Arsenal",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Leeds",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Nott'm Forest",
+          "score": "4–1"
+        },
+        {
+          "opponent": "Fulham",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Everton",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Chelsea",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Sheffield United",
+    "away_team": "Middlesbrough",
+    "home_odds": 3.16,
+    "draw_odds": 3.46,
+    "away_odds": 2.16,
+    "home_xg": 1.74,
+    "away_xg": 1.45,
+    "home_win_prob": 0.4449,
+    "draw_prob": 0.2328,
+    "away_win_prob": 0.3223,
+    "over_25_prob": 0.6169,
+    "value_home": 0.1285,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-09",
+          "home": "Sheffield United",
+          "away": "Middlesbrough",
+          "score": "1–2"
+        },
+        {
+          "date": "2025-08-30",
+          "home": "Middlesbrough",
+          "away": "Sheffield United",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-02-12",
+          "home": "Sheffield United",
+          "away": "Middlesbrough",
+          "score": "3–1"
+        },
+        {
+          "date": "2024-10-23",
+          "home": "Middlesbrough",
+          "away": "Sheffield United",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Preston",
+          "score": "2–3"
+        },
+        {
+          "opponent": "Blackburn",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Hull",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Swansea",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Wrexham",
+          "score": "1–2"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "1–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Wrexham",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Ipswich",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Swansea",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Blackburn",
+          "score": "0–0"
+        },
+        {
+          "opponent": "QPR",
+          "score": "0–4"
+        },
+        {
+          "opponent": "Birmingham",
+          "score": "1–3"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Blackburn",
+    "away_team": "Birmingham",
+    "home_odds": 3.4,
+    "draw_odds": 3.52,
+    "away_odds": 2.04,
+    "home_xg": 1.56,
+    "away_xg": 1.16,
+    "home_win_prob": 0.4652,
+    "draw_prob": 0.2515,
+    "away_win_prob": 0.2833,
+    "over_25_prob": 0.5106,
+    "value_home": 0.171,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-04-03",
+          "home": "Birmingham",
+          "away": "Blackburn",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-08-16",
+          "home": "Blackburn",
+          "away": "Birmingham",
+          "score": "1–2"
+        },
+        {
+          "date": "2024-02-13",
+          "home": "Birmingham",
+          "away": "Blackburn",
+          "score": "1–0"
+        },
+        {
+          "date": "2023-11-29",
+          "home": "Blackburn",
+          "away": "Birmingham",
+          "score": "4–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Leicester",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Coventry",
+          "score": "1–1"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Middlesbrough",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Portsmouth",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Bristol City",
+          "score": "1–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Portsmouth",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Hull",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Ipswich",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Derby",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Charlton",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "3–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Cardiff",
+    "away_team": "Millwall",
+    "home_odds": 2.07,
+    "draw_odds": 3.82,
+    "away_odds": 3.08,
+    "home_xg": 1.58,
+    "away_xg": 1.25,
+    "home_win_prob": 0.4499,
+    "draw_prob": 0.2478,
+    "away_win_prob": 0.3023,
+    "over_25_prob": 0.5369,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2025-01-21",
+          "home": "Millwall",
+          "away": "Cardiff",
+          "score": "2–2"
+        },
+        {
+          "date": "2024-10-01",
+          "home": "Cardiff",
+          "away": "Millwall",
+          "score": "1–0"
+        },
+        {
+          "date": "2024-04-13",
+          "home": "Millwall",
+          "away": "Cardiff",
+          "score": "3–1"
+        },
+        {
+          "date": "2023-12-09",
+          "home": "Cardiff",
+          "away": "Millwall",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Northampton",
+          "score": "5–1"
+        },
+        {
+          "opponent": "Port Vale",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Bolton",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Blackpool",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Wycombe",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "0–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Leicester",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Stoke",
+          "score": "1–3"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Middlesbrough",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Ipswich",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Hull",
+          "score": "1–3"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Charlton",
+    "away_team": "Southampton",
+    "home_odds": 3.66,
+    "draw_odds": 3.72,
+    "away_odds": 1.89,
+    "home_xg": 1.64,
+    "away_xg": 1.36,
+    "home_win_prob": 0.4405,
+    "draw_prob": 0.2409,
+    "away_win_prob": 0.3185,
+    "over_25_prob": 0.5759,
+    "value_home": 0.1673,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-21",
+          "home": "Southampton",
+          "away": "Charlton",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-11-22",
+          "home": "Charlton",
+          "away": "Southampton",
+          "score": "1–5"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Hull",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Ipswich",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Preston",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Bristol City",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Norwich",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Birmingham",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Preston",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Swansea",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Wrexham",
+          "score": "1–5"
+        },
+        {
+          "opponent": "Coventry",
+          "score": "1–2"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Sheffield Weds",
+          "score": "1–3"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Lincoln",
+    "away_team": "West Brom",
+    "home_odds": 3.92,
+    "draw_odds": 3.32,
+    "away_odds": 1.94,
+    "home_xg": 1.78,
+    "away_xg": 1.26,
+    "home_win_prob": 0.4952,
+    "draw_prob": 0.2332,
+    "away_win_prob": 0.2716,
+    "over_25_prob": 0.5846,
+    "value_home": 0.2401,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Wycombe",
+          "score": "4–3"
+        },
+        {
+          "opponent": "Leyton Orient",
+          "score": "2–1"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Rotherham",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Stockport",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Blackpool",
+          "score": "4–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Sheffield Weds",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Preston",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Blackburn",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Bristol City",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Sheffield United",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Oxford",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Portsmouth",
+    "away_team": "Watford",
+    "home_odds": 1.91,
+    "draw_odds": 3.43,
+    "away_odds": 3.89,
+    "home_xg": 1.28,
+    "away_xg": 1.6,
+    "home_win_prob": 0.3062,
+    "draw_prob": 0.2456,
+    "away_win_prob": 0.4482,
+    "over_25_prob": 0.5486,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1911,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-21",
+          "home": "Watford",
+          "away": "Portsmouth",
+          "score": "1–1"
+        },
+        {
+          "date": "2025-10-01",
+          "home": "Portsmouth",
+          "away": "Watford",
+          "score": "2–2"
+        },
+        {
+          "date": "2025-04-21",
+          "home": "Portsmouth",
+          "away": "Watford",
+          "score": "1–0"
+        },
+        {
+          "date": "2024-12-26",
+          "home": "Watford",
+          "away": "Portsmouth",
+          "score": "2–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Birmingham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Leicester",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Ipswich",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Oxford",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Derby",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Swansea",
+          "score": "1–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Middlesbrough",
+          "score": "5–1"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Oxford",
+          "score": "2–0"
+        },
+        {
+          "opponent": "QPR",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Stoke",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Sheffield Weds",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Preston",
+    "away_team": "Derby",
+    "home_odds": 2.4,
+    "draw_odds": 3.28,
+    "away_odds": 2.86,
+    "home_xg": 1.4,
+    "away_xg": 1.14,
+    "home_win_prob": 0.4287,
+    "draw_prob": 0.265,
+    "away_win_prob": 0.3063,
+    "over_25_prob": 0.466,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-17",
+          "home": "Preston",
+          "away": "Derby",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-09-20",
+          "home": "Derby",
+          "away": "Preston",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-04-02",
+          "home": "Derby",
+          "away": "Preston",
+          "score": "2–0"
+        },
+        {
+          "date": "2024-11-23",
+          "home": "Preston",
+          "away": "Derby",
+          "score": "1–1"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Southampton",
+          "score": "1–3"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "0–2"
+        },
+        {
+          "opponent": "QPR",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Stoke",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Oxford",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "0–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "QPR",
+          "score": "2–3"
+        },
+        {
+          "opponent": "Norwich",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Southampton",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Coventry",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Portsmouth",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "1–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "QPR",
+    "away_team": "Bristol City",
+    "home_odds": 1.66,
+    "draw_odds": 3.94,
+    "away_odds": 4.67,
+    "home_xg": 1.74,
+    "away_xg": 1.23,
+    "home_win_prob": 0.4927,
+    "draw_prob": 0.2364,
+    "away_win_prob": 0.2709,
+    "over_25_prob": 0.569,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.0568,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-04-11",
+          "home": "QPR",
+          "away": "Bristol City",
+          "score": "0–0"
+        },
+        {
+          "date": "2025-10-04",
+          "home": "Bristol City",
+          "away": "QPR",
+          "score": "1–2"
+        },
+        {
+          "date": "2025-04-12",
+          "home": "QPR",
+          "away": "Bristol City",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-12-14",
+          "home": "Bristol City",
+          "away": "QPR",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-02-17",
+          "home": "Bristol City",
+          "away": "QPR",
+          "score": "0–1"
+        },
+        {
+          "date": "2023-11-11",
+          "home": "QPR",
+          "away": "Bristol City",
+          "score": "0–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Derby",
+          "score": "2–3"
+        },
+        {
+          "opponent": "Swansea",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Bristol City",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Watford",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Portsmouth",
+          "score": "6–1"
+        },
+        {
+          "opponent": "Middlesbrough",
+          "score": "0–4"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Birmingham",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Southampton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "QPR",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Charlton",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Middlesbrough",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Leicester",
+          "score": "2–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Stoke",
+    "away_team": "Wrexham",
+    "home_odds": 2.23,
+    "draw_odds": 3.04,
+    "away_odds": 3.43,
+    "home_xg": 1.37,
+    "away_xg": 1.16,
+    "home_win_prob": 0.4163,
+    "draw_prob": 0.2666,
+    "away_win_prob": 0.3172,
+    "over_25_prob": 0.4635,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-04-18",
+          "home": "Wrexham",
+          "away": "Stoke",
+          "score": "2–0"
+        },
+        {
+          "date": "2025-10-18",
+          "home": "Stoke",
+          "away": "Wrexham",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Portsmouth",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Blackburn",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Sheffield Weds",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Watford",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Ipswich",
+          "score": "3–3"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Coventry",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Oxford",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Birmingham",
+          "score": "2–0"
+        },
+        {
+          "opponent": "West Brom",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Sheffield United",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Watford",
+          "score": "3–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "West Ham",
+    "away_team": "Norwich",
+    "home_odds": 1.7,
+    "draw_odds": 3.95,
+    "away_odds": 4.35,
+    "home_xg": 1.5,
+    "away_xg": 0.96,
+    "home_win_prob": 0.4973,
+    "draw_prob": 0.2608,
+    "away_win_prob": 0.242,
+    "over_25_prob": 0.4453,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Leeds",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Everton",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Wolves",
+          "score": "4–0"
+        },
+        {
+          "opponent": "Man City",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Bournemouth",
+          "score": "0–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Hull",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Bristol City",
+          "score": "2–4"
+        },
+        {
+          "opponent": "Millwall",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Charlton",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Southampton",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Leicester",
+          "score": "0–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E1",
+    "date": "2026-12-26 00:00",
+    "home_team": "Wolves",
+    "away_team": "Swansea",
+    "home_odds": 1.52,
+    "draw_odds": 4.26,
+    "away_odds": 5.63,
+    "home_xg": 1.76,
+    "away_xg": 1.37,
+    "home_win_prob": 0.4664,
+    "draw_prob": 0.2332,
+    "away_win_prob": 0.3004,
+    "over_25_prob": 0.6042,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1228,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Fulham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Sunderland",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Tottenham",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Liverpool",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Aston Villa",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Arsenal",
+          "score": "2–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Norwich",
+          "score": "1–1"
+        },
+        {
+          "opponent": "QPR",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Leicester",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Sheffield United",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Wrexham",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Portsmouth",
+          "score": "1–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Bradford",
+    "away_team": "Stockport",
+    "home_odds": 3.13,
+    "draw_odds": 3.42,
+    "away_odds": 2.16,
+    "home_xg": 1.73,
+    "away_xg": 1.23,
+    "home_win_prob": 0.4903,
+    "draw_prob": 0.2372,
+    "away_win_prob": 0.2725,
+    "over_25_prob": 0.5668,
+    "value_home": 0.1708,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-17",
+          "home": "Bradford",
+          "away": "Stockport",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-08-19",
+          "home": "Stockport",
+          "away": "Bradford",
+          "score": "1–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Bolton",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Plymouth",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Northampton",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Mansfield",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Leyton Orient",
+          "score": "2–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Barnsley",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Exeter",
+          "score": "3–3"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Bolton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Luton",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "3–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Burton",
+    "away_team": "Sheffield Weds",
+    "home_odds": 3.36,
+    "draw_odds": 3.56,
+    "away_odds": 2.01,
+    "home_xg": 1.02,
+    "away_xg": 1.33,
+    "home_win_prob": 0.2866,
+    "draw_prob": 0.276,
+    "away_win_prob": 0.4374,
+    "over_25_prob": 0.4169,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Exeter",
+          "score": "1–1"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Bradford",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Reading",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "0–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Oxford",
+          "score": "4–1"
+        },
+        {
+          "opponent": "Middlesbrough",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Coventry",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Stoke",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Hull",
+          "score": "3–1"
+        },
+        {
+          "opponent": "Derby",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Doncaster",
+    "away_team": "Wigan",
+    "home_odds": 2.13,
+    "draw_odds": 3.42,
+    "away_odds": 3.18,
+    "home_xg": 1.09,
+    "away_xg": 1.36,
+    "home_win_prob": 0.3003,
+    "draw_prob": 0.2704,
+    "away_win_prob": 0.4294,
+    "over_25_prob": 0.4429,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1149,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-24",
+          "home": "Doncaster",
+          "away": "Wigan",
+          "score": "3–3"
+        },
+        {
+          "date": "2025-09-13",
+          "home": "Wigan",
+          "away": "Doncaster",
+          "score": "3–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Stevenage",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Reading",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Mansfield",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Port Vale",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Blackpool",
+          "score": "2–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Stevenage",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Port Vale",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Northampton",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Reading",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Blackpool",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Huddersfield",
+    "away_team": "Blackpool",
+    "home_odds": 1.34,
+    "draw_odds": 5.09,
+    "away_odds": 7.31,
+    "home_xg": 1.22,
+    "away_xg": 1.21,
+    "home_win_prob": 0.365,
+    "draw_prob": 0.2747,
+    "away_win_prob": 0.3602,
+    "over_25_prob": 0.4378,
+    "value_home": 0,
+    "value_draw": 0.0783,
+    "value_away": 0.2234,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-07",
+          "home": "Huddersfield",
+          "away": "Blackpool",
+          "score": "2–2"
+        },
+        {
+          "date": "2025-08-16",
+          "home": "Blackpool",
+          "away": "Huddersfield",
+          "score": "3–2"
+        },
+        {
+          "date": "2025-01-18",
+          "home": "Blackpool",
+          "away": "Huddersfield",
+          "score": "2–2"
+        },
+        {
+          "date": "2024-09-24",
+          "home": "Huddersfield",
+          "away": "Blackpool",
+          "score": "0–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Mansfield",
+          "score": "1–4"
+        },
+        {
+          "opponent": "Cardiff",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Wycombe",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Reading",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Rotherham",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Reading",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Wycombe",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Cardiff",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Doncaster",
+          "score": "2–1"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "4–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Leicester",
+    "away_team": "AFC Wimbledon",
+    "home_odds": 1.28,
+    "draw_odds": 5.61,
+    "away_odds": 8.59,
+    "home_xg": 1.46,
+    "away_xg": 1.25,
+    "home_win_prob": 0.4199,
+    "draw_prob": 0.2563,
+    "away_win_prob": 0.3238,
+    "over_25_prob": 0.5083,
+    "value_home": 0,
+    "value_draw": 0.078,
+    "value_away": 0.2074,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Millwall",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Hull",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Swansea",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Preston",
+          "score": "2–2"
+        },
+        {
+          "opponent": "QPR",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Bristol City",
+          "score": "2–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Wigan",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Burton",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Stockport",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Mansfield",
+          "score": "2–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Luton",
+    "away_team": "Bromley",
+    "home_odds": 1.23,
+    "draw_odds": 6.25,
+    "away_odds": 9.73,
+    "home_xg": 1.62,
+    "away_xg": 1.18,
+    "home_win_prob": 0.4754,
+    "draw_prob": 0.2463,
+    "away_win_prob": 0.2783,
+    "over_25_prob": 0.5298,
+    "value_home": 0,
+    "value_draw": 0.0863,
+    "value_away": 0.1755,
+    "details": {
+      "h2h": [],
+      "home_form": [
+        {
+          "opponent": "Barnsley",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Northampton",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Peterboro",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Stockport",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Exeter",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Reading",
+          "score": "2–3"
+        }
+      ],
+      "away_form": []
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Mansfield",
+    "away_team": "Barnsley",
+    "home_odds": 1.97,
+    "draw_odds": 3.75,
+    "away_odds": 3.3,
+    "home_xg": 1.49,
+    "away_xg": 1.25,
+    "home_win_prob": 0.4275,
+    "draw_prob": 0.2542,
+    "away_win_prob": 0.3183,
+    "over_25_prob": 0.5155,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-03-14",
+          "home": "Mansfield",
+          "away": "Barnsley",
+          "score": "2–2"
+        },
+        {
+          "date": "2025-12-26",
+          "home": "Barnsley",
+          "away": "Mansfield",
+          "score": "2–3"
+        },
+        {
+          "date": "2025-03-15",
+          "home": "Mansfield",
+          "away": "Barnsley",
+          "score": "2–1"
+        },
+        {
+          "date": "2024-08-09",
+          "home": "Barnsley",
+          "away": "Mansfield",
+          "score": "1–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Cardiff",
+          "score": "5–4"
+        },
+        {
+          "opponent": "Luton",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Burton",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Northampton",
+          "score": "4–1"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Reading",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Northampton",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Luton",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Port Vale",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Rotherham",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Burton",
+          "score": "1–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Milton Keynes Dons",
+    "away_team": "Leyton Orient",
+    "home_odds": 1.82,
+    "draw_odds": 3.66,
+    "away_odds": 3.89,
+    "home_xg": 1.41,
+    "away_xg": 1.1,
+    "home_win_prob": 0.4404,
+    "draw_prob": 0.2657,
+    "away_win_prob": 0.2939,
+    "over_25_prob": 0.4583,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": [
+        {
+          "opponent": "Blackpool",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Wigan",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Exeter",
+          "score": "0–0"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "2–4"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "1–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Notts County",
+    "away_team": "Cambridge",
+    "home_odds": 1.88,
+    "draw_odds": 3.42,
+    "away_odds": 3.97,
+    "home_xg": 1.62,
+    "away_xg": 1.21,
+    "home_win_prob": 0.4686,
+    "draw_prob": 0.2458,
+    "away_win_prob": 0.2856,
+    "over_25_prob": 0.5369,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": [
+        {
+          "opponent": "Burton",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Huddersfield",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Shrewsbury",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Blackpool",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Wigan",
+          "score": "1–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Oxford",
+    "away_team": "Plymouth",
+    "home_odds": 1.88,
+    "draw_odds": 3.63,
+    "away_odds": 3.7,
+    "home_xg": 1.49,
+    "away_xg": 1.59,
+    "home_win_prob": 0.3586,
+    "draw_prob": 0.2396,
+    "away_win_prob": 0.4018,
+    "over_25_prob": 0.5936,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1315,
+    "details": {
+      "h2h": [
+        {
+          "date": "2025-01-14",
+          "home": "Plymouth",
+          "away": "Oxford",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-12-29",
+          "home": "Oxford",
+          "away": "Plymouth",
+          "score": "2–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Sheffield Weds",
+          "score": "4–1"
+        },
+        {
+          "opponent": "Wrexham",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Watford",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Hull",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Charlton",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Blackburn",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Northampton",
+          "score": "2–3"
+        },
+        {
+          "opponent": "Bradford",
+          "score": "1–1"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "0–3"
+        },
+        {
+          "opponent": "Reading",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Wigan",
+          "score": "0–3"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Peterboro",
+    "away_team": "Wycombe",
+    "home_odds": 2.63,
+    "draw_odds": 3.63,
+    "away_odds": 2.38,
+    "home_xg": 1.63,
+    "away_xg": 1.36,
+    "home_win_prob": 0.4382,
+    "draw_prob": 0.2416,
+    "away_win_prob": 0.3203,
+    "over_25_prob": 0.5737,
+    "value_home": 0.0579,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-01-24",
+          "home": "Wycombe",
+          "away": "Peterboro",
+          "score": "0–2"
+        },
+        {
+          "date": "2025-09-13",
+          "home": "Peterboro",
+          "away": "Wycombe",
+          "score": "2–1"
+        },
+        {
+          "date": "2025-03-08",
+          "home": "Peterboro",
+          "away": "Wycombe",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-10-19",
+          "home": "Wycombe",
+          "away": "Peterboro",
+          "score": "3–1"
+        },
+        {
+          "date": "2024-02-10",
+          "home": "Wycombe",
+          "away": "Peterboro",
+          "score": "5–2"
+        },
+        {
+          "date": "2023-10-21",
+          "home": "Peterboro",
+          "away": "Wycombe",
+          "score": "2–2"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Doncaster",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Mansfield",
+          "score": "0–0"
+        },
+        {
+          "opponent": "Burton",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Port Vale",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Cardiff",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Rotherham",
+          "score": "5–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Lincoln",
+          "score": "4–3"
+        },
+        {
+          "opponent": "Huddersfield",
+          "score": "3–3"
+        },
+        {
+          "opponent": "Stockport",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Leyton Orient",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Cardiff",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Bolton",
+          "score": "3–2"
+        }
+      ]
+    }
+  },
+  {
+    "league": "E2",
+    "date": "2026-12-26 00:00",
+    "home_team": "Stevenage",
+    "away_team": "Reading",
+    "home_odds": 3.29,
+    "draw_odds": 3.48,
+    "away_odds": 2.06,
+    "home_xg": 1.29,
+    "away_xg": 1.25,
+    "home_win_prob": 0.3756,
+    "draw_prob": 0.2677,
+    "away_win_prob": 0.3567,
+    "over_25_prob": 0.466,
+    "value_home": 0.0717,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-03-21",
+          "home": "Stevenage",
+          "away": "Reading",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-11-06",
+          "home": "Reading",
+          "away": "Stevenage",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-03-15",
+          "home": "Reading",
+          "away": "Stevenage",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-11-09",
+          "home": "Stevenage",
+          "away": "Reading",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-02-06",
+          "home": "Stevenage",
+          "away": "Reading",
+          "score": "0–1"
+        },
+        {
+          "date": "2023-08-19",
+          "home": "Reading",
+          "away": "Stevenage",
+          "score": "2–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Wigan",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Barnsley",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Lincoln",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Blackpool",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Reading",
+          "score": "1–0"
+        },
+        {
+          "opponent": "AFC Wimbledon",
+          "score": "1–0"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Rotherham",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Doncaster",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Huddersfield",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Stevenage",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Burton",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Mansfield",
+          "score": "1–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "P1",
+    "date": "2026-12-27 00:00",
+    "home_team": "Santa Clara",
+    "away_team": "Estrela",
+    "home_odds": 1.97,
+    "draw_odds": 3.37,
+    "away_odds": 3.65,
+    "home_xg": 1.35,
+    "away_xg": 1.46,
+    "home_win_prob": 0.3491,
+    "draw_prob": 0.2522,
+    "away_win_prob": 0.3987,
+    "over_25_prob": 0.5323,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0.1247,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-07",
+          "home": "Estrela",
+          "away": "Santa Clara",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-08-31",
+          "home": "Santa Clara",
+          "away": "Estrela",
+          "score": "0–0"
+        },
+        {
+          "date": "2025-02-23",
+          "home": "Estrela",
+          "away": "Santa Clara",
+          "score": "0–0"
+        },
+        {
+          "date": "2024-09-21",
+          "home": "Santa Clara",
+          "away": "Estrela",
+          "score": "1–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Nacional",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Sp Braga",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Rio Ave",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Gil Vicente",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Guimaraes",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Benfica",
+          "score": "1–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Sp Braga",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Moreirense",
+          "score": "3–2"
+        },
+        {
+          "opponent": "Arouca",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Nacional",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Rio Ave",
+          "score": "2–1"
+        },
+        {
+          "opponent": "AVS",
+          "score": "0–0"
+        }
+      ]
+    }
+  },
+  {
+    "league": "P1",
+    "date": "2026-12-28 00:00",
+    "home_team": "Maritimo",
+    "away_team": "Sp Braga",
+    "home_odds": 4.95,
+    "draw_odds": 3.72,
+    "away_odds": 1.64,
+    "home_xg": 1.47,
+    "away_xg": 1.34,
+    "home_win_prob": 0.4033,
+    "draw_prob": 0.252,
+    "away_win_prob": 0.3447,
+    "over_25_prob": 0.5323,
+    "value_home": 0.2013,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [],
+      "home_form": [],
+      "away_form": [
+        {
+          "opponent": "Benfica",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Santa Clara",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Casa Pia",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Moreirense",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Nacional",
+          "score": "1–2"
+        },
+        {
+          "opponent": "Gil Vicente",
+          "score": "2–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "P1",
+    "date": "2026-12-28 00:00",
+    "home_team": "Gil Vicente",
+    "away_team": "Arouca",
+    "home_odds": 2.04,
+    "draw_odds": 3.28,
+    "away_odds": 3.52,
+    "home_xg": 1.3,
+    "away_xg": 1.16,
+    "home_win_prob": 0.3975,
+    "draw_prob": 0.272,
+    "away_win_prob": 0.3305,
+    "over_25_prob": 0.4455,
+    "value_home": 0,
+    "value_draw": 0,
+    "value_away": 0,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-05-11",
+          "home": "Gil Vicente",
+          "away": "Arouca",
+          "score": "1–3"
+        },
+        {
+          "date": "2025-12-28",
+          "home": "Arouca",
+          "away": "Gil Vicente",
+          "score": "2–2"
+        },
+        {
+          "date": "2025-05-10",
+          "home": "Gil Vicente",
+          "away": "Arouca",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-12-27",
+          "home": "Arouca",
+          "away": "Gil Vicente",
+          "score": "1–1"
+        },
+        {
+          "date": "2024-04-26",
+          "home": "Gil Vicente",
+          "away": "Arouca",
+          "score": "2–2"
+        },
+        {
+          "date": "2023-12-16",
+          "home": "Arouca",
+          "away": "Gil Vicente",
+          "score": "3–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Arouca",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Casa Pia",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Guimaraes",
+          "score": "0–1"
+        },
+        {
+          "opponent": "AVS",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Alverca",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Benfica",
+          "score": "1–2"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Gil Vicente",
+          "score": "1–3"
+        },
+        {
+          "opponent": "Alverca",
+          "score": "2–1"
+        },
+        {
+          "opponent": "Sp Braga",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Moreirense",
+          "score": "0–1"
+        },
+        {
+          "opponent": "Famalicao",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Porto",
+          "score": "3–1"
+        }
+      ]
+    }
+  },
+  {
+    "league": "P1",
+    "date": "2026-12-28 00:00",
+    "home_team": "Porto",
+    "away_team": "Nacional",
+    "home_odds": 1.09,
+    "draw_odds": 9.53,
+    "away_odds": 20.22,
+    "home_xg": 1.75,
+    "away_xg": 1.05,
+    "home_win_prob": 0.5368,
+    "draw_prob": 0.2362,
+    "away_win_prob": 0.227,
+    "over_25_prob": 0.5295,
+    "value_home": 0,
+    "value_draw": 0.1313,
+    "value_away": 0.1775,
+    "details": {
+      "h2h": [
+        {
+          "date": "2026-02-15",
+          "home": "Nacional",
+          "away": "Porto",
+          "score": "0–1"
+        },
+        {
+          "date": "2025-09-13",
+          "home": "Porto",
+          "away": "Nacional",
+          "score": "1–0"
+        },
+        {
+          "date": "2025-05-17",
+          "home": "Porto",
+          "away": "Nacional",
+          "score": "3–0"
+        },
+        {
+          "date": "2025-01-12",
+          "home": "Nacional",
+          "away": "Porto",
+          "score": "2–0"
+        }
+      ],
+      "home_form": [
+        {
+          "opponent": "Santa Clara",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Alverca",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Tondela",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Famalicao",
+          "score": "2–2"
+        },
+        {
+          "opponent": "Moreirense",
+          "score": "3–0"
+        },
+        {
+          "opponent": "Arouca",
+          "score": "3–1"
+        }
+      ],
+      "away_form": [
+        {
+          "opponent": "Santa Clara",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Tondela",
+          "score": "0–2"
+        },
+        {
+          "opponent": "Benfica",
+          "score": "2–0"
+        },
+        {
+          "opponent": "Famalicao",
+          "score": "1–0"
+        },
+        {
+          "opponent": "Moreirense",
+          "score": "1–1"
+        },
+        {
+          "opponent": "Arouca",
+          "score": "3–0"
+        }
+      ]
+    }
+  }
+]
